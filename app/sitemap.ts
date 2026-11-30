@@ -59,7 +59,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       post.slug === "google-ai-restore-giant-kelp-forests" ||
       post.slug === "watch-duty-gemini-wildfire-alerts" ||
       post.slug === "meta-muse-charm-300-ai-gadget" ||
-      post.slug === "google-fake-internet-chrome-ai-agents";
+      post.slug === "google-fake-internet-chrome-ai-agents" ||
+      post.slug === "what-ai-cant-do-yet";
     return {
       path: `/blog/${post.slug}`,
       changeFrequency: (isPillar || post.featured) ? ("daily" as const) : ("weekly" as const),

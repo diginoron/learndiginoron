@@ -41,6 +41,7 @@ import { aiMarketingVsBackOfficeTranslation } from "./blog/AiMarketingVsBackOffi
 import { xpengIronHumanoidRobotTranslation } from "./blog/XpengIronHumanoidRobot";
 import { aiSkillsGapWorkersTranslation } from "./blog/AiSkillsGapWorkers";
 import { metaSmartGlassesCrackdownTranslation } from "./blog/MetaSmartGlassesCrackdown";
+import { whatAiCantDoYetTranslation } from "./blog/WhatAiCantDoYet";
 
 export interface BlogTranslation {
   title: string;
@@ -94,6 +95,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "xpeng-iron-humanoid-robot-home": xpengIronHumanoidRobotTranslation,
   "ai-skills-gap-workers": aiSkillsGapWorkersTranslation,
   "meta-smart-glasses-global-crackdown": metaSmartGlassesCrackdownTranslation,
+  "what-ai-cant-do-yet": whatAiCantDoYetTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
