@@ -167,6 +167,12 @@ export default async function KidsAndTeensServicePage({ params }: PageProps) {
       group2F1: "Writing clean, functional Python code for automation",
       group2F2: "Building smart vision classification and chatbot applications",
       group2F3: "Digital ethics, safety protocols, and portfolio building",
+      group3Badge: "Ages 10 to 18",
+      group3Title: "AI Entrepreneurship: Build Real Ventures",
+      group3Desc: "Project-driven AI entrepreneurship course where youth create real AI-powered ventures — from foundational AI concepts and prompt engineering to Vibe Coding, AI agents, app/web development, data analysis, and digital marketing — culminating in a real-world business project.",
+      group3F1: "AI entrepreneurship, prompter engineering & Vibe Coding",
+      group3F2: "Building AI agents, multi-agents, apps & websites",
+      group3F3: "Data analysis, digital marketing & real venture project",
       coursesSectionTitle: "Active Youth & Teens Programs",
     },
     fa: {
@@ -228,6 +234,12 @@ export default async function KidsAndTeensServicePage({ params }: PageProps) {
       group2F1: "برنامه‌نویسی ساختاریافته به زبان پایتون",
       group2F2: "ساخت چت‌بات‌های اختصاصی و پردازش زبان طبیعی",
       group2F3: "آشنایی با مبانی امنیت، اخلاق هوش مصنوعی و پروژه‌های تیمی",
+      group3Badge: "گروه سنی ۱۰ تا ۱۸ سال",
+      group3Title: "کارآفرینی هوش مصنوعی: ساخت پروژه واقعی",
+      group3Desc: "دوره پروژه‌محور کارآفرینی هوش مصنوعی برای کودکان و نوجوانان — از مفاهیم پایه هوش مصنوعی و پرامپت‌نویسی حرفه‌ای تا وایب کدینگ، ساخت ایجنت، توسعه اپ و وب، تحلیل داده و بازاریابی دیجیتال، با پایانی یک پروژه کارآفرینی واقعی.",
+      group3F1: "کارآفرینی هوش مصنوعی، پرامپت‌نویسی حرفه‌ای و وایب کدینگ",
+      group3F2: "ساخت ایجنت، مولتی‌ایجنت، اپ و وب‌سایت",
+      group3F3: "تحلیل داده، بازاریابی دیجیتال و پروژه کارآفرینی واقعی",
       coursesSectionTitle: "دوره‌های فعال دپارتمان کودکان و نوجوانان",
     },
     ar: {
@@ -289,6 +301,12 @@ export default async function KidsAndTeensServicePage({ params }: PageProps) {
       group2F1: "كتابة شيفرات بايثون وتطوير الحلول البرمجية",
       group2F2: "بناء بوتات محادثة ونماذج معالجة اللغة الطبيعية",
       group2F3: "أخلاقيات التكنولوجيا والأمان الرقمي وإعداد المشاريع",
+      group3Badge: "الأعمار من ١٠ إلى ١٨ عاماً",
+      group3Title: "ريادة الأعمال بالذكاء الاصطناعي: بناء مشروع حقيقي",
+      group3Desc: "دورة تدريبية قائمة على المشاريع في ريادة الأعمال بالذكاء الاصطناعي للأطفال واليافعون — إتقان المفاهيم الأساسية للذكاء الاصطناعي، هندسة الأوامر الاحترافية، البرمجة الإبداعية، بناء الوكلاء الأذكياء، تطوير التطبيقات والمواقع، تحليل البيانات والتسويق الرقمي، وصولاً إلى مشروع تجاري حقيقي.",
+      group3F1: "ريادة الأعمال بالذكاء الاصطناعي، هندسة الأوامر الاحترافية والبرمجة الإبداعية",
+      group3F2: "بناء الوكلاء الأذكياء، الأنظمة متعددة الوكلاء، التطبيقات والمواقع",
+      group3F3: "تحليل البيانات، التسويق الرقمي ومشروع تجاري حقيقي",
       coursesSectionTitle: "الدورات المتاحة لأكاديمية اليافعين",
     },
   };
@@ -424,7 +442,7 @@ export default async function KidsAndTeensServicePage({ params }: PageProps) {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           
           {/* 8-12 Years */}
           <div className="glass-panel bg-white p-8 rounded-3xl border border-cyan-300 relative shadow-xs">
@@ -482,6 +500,36 @@ export default async function KidsAndTeensServicePage({ params }: PageProps) {
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-blue-600" />
                 <span>{t.group2F3}</span>
+              </li>
+            </ul>
+          </div>
+
+          {/* 10-18 Years: AI Entrepreneurship */}
+          <div className="glass-panel bg-white p-8 rounded-3xl border border-indigo-300 relative shadow-xs">
+            <div className="flex items-center justify-between mb-4">
+              <span className="px-3 py-1 bg-indigo-100 text-indigo-800 font-bold text-xs rounded-full border border-indigo-300">
+                {t.group3Badge}
+              </span>
+              <Rocket className="w-8 h-8 text-indigo-600" />
+            </div>
+
+            <h3 className="text-xl font-bold text-slate-900 mb-3">{t.group3Title}</h3>
+            <p className="text-xs text-slate-600 leading-relaxed mb-4">
+              {t.group3Desc}
+            </p>
+
+            <ul className="space-y-2 text-xs text-slate-700">
+              <li className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-indigo-600" />
+                <span>{t.group3F1}</span>
+              </li>
+              <li className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-indigo-600" />
+                <span>{t.group3F2}</span>
+              </li>
+              <li className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-indigo-600" />
+                <span>{t.group3F3}</span>
               </li>
             </ul>
           </div>
