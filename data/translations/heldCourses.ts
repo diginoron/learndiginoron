@@ -661,6 +661,87 @@ export const HELD_COURSES_TRANSLATIONS: Record<string, Record<Locale, Partial<He
       ],
     },
   },
+  "held-ai-commerce-managers": {
+    en: {
+      title: "Applied AI Course for Commercial Managers & Sales Leaders",
+      categoryName: "Commerce & Sales",
+      date: "November–December 2026",
+      year: "2026",
+      location: "DigiNoron Academy Training Hall (On-Premise)",
+      city: "Tehran / In-Person",
+      instructor: "Dr. Mehran Shirzad",
+      audience: "Commercial Managers, Sales Heads, Marketing Specialists & Trade Unit Staff",
+      shortDesc: "Practical AI course for commerce, sales & market research — from specialized agent & multi-agent design to organizational intelligence transformation methodology.",
+      fullDesc: "This specialized hands-on program was delivered to empower commercial managers, sales leaders, and marketing specialists in organizations. Participants learned the practical applications of AI in commerce and sales, and explored intelligent approaches to marketing research and market studies. The curriculum covered designing specialized commerce agents, building multi-agent intelligent systems for commerce workflows, and presenting an organizational smartification methodology for the commerce division — enabling organizations to make faster decisions, forecast markets more accurately, and optimize commercial strategies.",
+      topics: [
+        "Practical AI applications in commerce & sales",
+        "AI in marketing research & market studies",
+        "Designing specialized commerce agents",
+        "Designing specialized multi-agent systems for commerce",
+        "Organizational smartification methodology for commerce",
+      ],
+      achievements: [
+        "Empowering commercial managers to leverage AI tools in sales strategy",
+        "Designing and deploying intelligent agents for automating commerce processes",
+        "Using AI for marketing data analysis and strategic decision-making",
+        "Preparing an organizational smartification roadmap for the commerce division",
+      ],
+      keyPoints: [
+        {
+          title: "AI in Commerce & Sales",
+          desc: "Practical AI applications in market analysis, sales forecasting, and commercial strategy optimization."
+        },
+        {
+          title: "Specialized Commerce Agents & Multi-Agents",
+          desc: "Designing autonomous assistants to automate and support commerce workflows."
+        },
+        {
+          title: "Organizational Smartification for Commerce",
+          desc: "Methodology for deploying AI in commerce divisions and boosting sales team productivity."
+        }
+      ]
+    },
+    fa: {},
+    ar: {
+      title: "دورة تدريبية عملية في الذكاء الاصطناعي لمديري التجارة والمبيعات",
+      categoryName: "التجارة والمبيعات",
+      date: "نوفمبر–ديسمبر ٢٠٢٦",
+      year: "٢٠٢٦",
+      location: "قاعة تدريب أكاديمية ديجي نورون (حضورياً وتطبيقياً)",
+      city: "طهران / حضوري",
+      instructor: "د. مهران شيرزاد",
+      audience: "مديرو المبيعات، مسؤولو التجارة، متخصصو التسويق وكوادر الوحدات التجارية",
+      shortDesc: "دورة عملية في الذكاء الاصطناعي للتجارة والمبيعات وأبحاث السوق — من تصميم الوكلاء المتخصصين إلى مناهج التحول الذكي التنظيمي في قطاع التجارة.",
+      fullDesc: "برنامج تدريبي متخصص وعملي بهدف تمكين مديري التجارة وقادة المبيعات ومتخصصي التسويق في المؤسسات. تعرف المشاركون على التطبيقات العملية للذكاء الاصطناعي في مجالات التجارة والمبيعات، وتعلموا مناهج ذكية في أبحاث السوق ودراسات السوق. تضمنت الدورة تصميم وكلاء تجاريين متخصصين، وبناء أنظمة متعددة الوكلاء الذكية لسير العمل التجاري، وتقديم منهجية التحول الذكي التنظيمي لقطاع التجارة — مما يمكن المؤسسات من اتخاذ قرارات أسرع، والتنبؤ بدقة أكبر بالسوق، وتحسين الاستراتيجيات التجارية.",
+      topics: [
+        "التطبيقات العملية للذكاء الاصطناعي في التجارة والمبيعات",
+        "الذكاء الاصطناعي في أبحاث السوق ودراسات السوق",
+        "تصميم وكلاء تجاريين متخصصين",
+        "تصميم أنظمة متعددة الوكلاء الذكية للتجارة",
+        "منهجية التحول الذكي التنظيمي لقطاع التجارة",
+      ],
+      achievements: [
+        "تمكين مديري التجارة من الاستفادة من أدوات الذكاء الاصطناعي في استراتيجيات المبيعات",
+        "تصميم ونشر وكلاء ذكيين لأتمتة العمليات التجارية",
+        "استخدام الذكاء الاصطناعي في تحليل بيانات التسويق واتخاذ القرارات الاستراتيجية",
+        "إعداد خارطة طريق للتحول الذكي التنظيمي لقطاع التجارة",
+      ],
+      keyPoints: [
+        {
+          title: "الذكاء الاصطناعي في التجارة والمبيعات",
+          desc: "التطبيقات العملية للذكاء الاصطناعي في تحليل السوق، التنبؤ بالمبيعات وتحسين الاستراتيجيات التجارية."
+        },
+        {
+          title: "الوكلاء التجاريون المتخصصون ومتعددو الوكلاء",
+          desc: "تصميم مساعدين ذكيين مستقلين لأتمتة ودعم سير العمل التجاري."
+        },
+        {
+          title: "التحول الذكي التنظيمي لقطاع التجارة",
+          desc: "منهجية نشر الذكاء الاصطناعي في أقسام التجارة وزيادة إنتاجية فرق المبيعات."
+        }
+      ]
+    },
+  },
 };
 
 export function getLocalizedHeldCourse(course: HeldCourse, locale: Locale): HeldCourse {
