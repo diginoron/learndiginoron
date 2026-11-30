@@ -99,7 +99,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Section 7 -->
   <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">کی در دسترس است، چقدر می‌شود — و سوابق شکنندهٔ آمازون</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-sky-600">
-    Quick Docs از دسامبر ۲۰۲۶ در پیش‌نمایش است و Quick Sheets و Quick Slides از ژانویه ۲۰۲۷؛ بدون هزینهٔ اضافه داخل قیمت فعلی Quick — ۲۰ دلار کاربر/ماه حرفه‌ای و ۴۰ دلار سازمانی — با وارد و صادر کردن فایل از Word، Excel و PowerPoint.
+    Quick Docs از دسامبر ۲۰۲۶ در پیش‌نمایش است و Quick Sheets و Quick Slides از ژانویه ۲۰۲۷؛ بدون هزینهٔ اضافه داخل <a href="https://aws.amazon.com/quick-suite/" target="_blank" rel="noopener noreferrer" class="text-sky-700 underline font-semibold">قیمت فعلی Quick</a> — ۲۰ دلار کاربر/ماه حرفه‌ای و ۴۰ دلار سازمانی — با وارد و صادر کردن فایل از Word، Excel و PowerPoint.
   </p>
   <p>
     اما آمازون در نرم‌افزار محیط کار سابقهٔ ترکیبی دارد و منصفانه است که بگوییم: WorkDocs را در ۲۰۲۵ بست، Chime را امسال، و WorkMail را از ۲۰۲۷ جمع می‌کند؛ موفقیت بزرگ اپلیکیشنی‌اش اما Amazon Connect است که به کسب‌وکار میلیارد دلاری رسیده. آمازون خودش مشتری بزرگ Microsoft 365 است — قراردادی که Business Insider ۱ میلیارد دلار در پنج سال گزارش کرده — و وقتی GeekWire پرسید آیا کارمندانش را از M365 بیرون می‌کشد، سیواسوبرامانیان گفت کارمندان آمازون همیشه حق انتخاب ابزار داشته‌اند و با تجربهٔ ساخت DynamoDB مقایسه کرد: «چوب‌جادویی تکان ندادم که همه از Oracle به Dynamo کوچ کنند». جمع‌بندی ما: این اپ‌ها جدی‌اند، اما بلوغشان را با زمان بسنجید؛ خروجی‌پذیری به Word/Excel را در قرارداد مهاجرت خود قید کنید و برای انتخاب مسیر درست، با <a href="/fa/services/corporate" class="text-sky-700 underline font-semibold">آموزش سازمانی دیجی نورون</a> شروع کنید.
