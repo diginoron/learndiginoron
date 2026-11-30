@@ -42,6 +42,7 @@ import { xpengIronHumanoidRobotTranslation } from "./blog/XpengIronHumanoidRobot
 import { aiSkillsGapWorkersTranslation } from "./blog/AiSkillsGapWorkers";
 import { metaSmartGlassesCrackdownTranslation } from "./blog/MetaSmartGlassesCrackdown";
 import { whatAiCantDoYetTranslation } from "./blog/WhatAiCantDoYet";
+import { awsQuickAiOfficeAppsTranslation } from "./blog/AwsQuickAiOfficeApps";
 
 export interface BlogTranslation {
   title: string;
@@ -96,9 +97,11 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "ai-skills-gap-workers": aiSkillsGapWorkersTranslation,
   "meta-smart-glasses-global-crackdown": metaSmartGlassesCrackdownTranslation,
   "what-ai-cant-do-yet": whatAiCantDoYetTranslation,
+  "aws-quick-ai-office-apps": awsQuickAiOfficeAppsTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۱۰ آذر ۱۴۰۵": { en: "December 1, 2026", fa: "۱۰ آذر ۱۴۰۵", ar: "١ ديسمبر ٢٠٢٦" },
   "۹ آذر ۱۴۰۵": { en: "November 30, 2026", fa: "۹ آذر ۱۴۰۵", ar: "٣٠ نوفمبر ٢٠٢٦" },
   "۸ آذر ۱۴۰۵": { en: "November 29, 2026", fa: "۸ آذر ۱۴۰۵", ar: "٢٩ نوفمبر ٢٠٢٦" },
   "۶ آذر ۱۴۰۵": { en: "November 27, 2026", fa: "۶ آذر ۱۴۰۵", ar: "٢٧ نوفمبر ٢٠٢٦" },

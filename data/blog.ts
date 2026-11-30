@@ -21,6 +21,274 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "43",
+    slug: "aws-quick-ai-office-apps",
+    title: "آمازون به جنگ آفیس رفت؛ اسناد و صفحات‌گستردهٔ AI-نیتیو در AWS Quick چقدر جدی است؟",
+    excerpt: "آمازون Quick Docs، Quick Sheets و Quick Slides را در AWS Quick معرفی کرد؛ رقابت مستقیم با Microsoft 365 و Google Workspace. جزئیات، قیمت‌ها و پیامد برای سازمان‌ها.",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <!-- Hero Answer -->
+  <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-sky-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>آمازون سه اپلیکیشن هوش مصنوعی‌محور — Quick Docs، Quick Sheets و Quick Slides — را داخل دستیار کاری AWS Quick معرفی کرده است؛ حملهٔ مستقیم به قلعهٔ چند ده‌سالهٔ Microsoft 365 و Google Workspace.</strong> طبق گزارش <a href="https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/" target="_blank" rel="noopener noreferrer" class="text-sky-700 underline font-semibold">GeekWire (۳۰ نوامبر ۲۰۲۶)</a>، تفاوت اصلی این ابزارها با آفیسِ + Copilot در یک جمله است: اینجا هوش مصنوعی به یک محصول قدیمی «چسبانده نشده»، بلکه فایل‌ها از پایه برای همکاری هم‌زمان انسان و ایجنت طراحی شده‌اند — ایجنت در همان فایلِ شما کار می‌کند، تغییراتش به‌صورت پیشنهادی ثبت می‌شود و شما تأیید می‌کنید. سؤال واقعی اما — همان‌طور که تحلیلگر گارتنر می‌گوید — این است: آیا کارکنان شما آمادگی کار با یک «هم‌تیمیِ» هوش مصنوعی را دارند؟
+    </p>
+  </div>
+
+  <!-- CTA 1 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">ابزار عوض می‌شود، اما آمادگی سازمان شما عوض نمی‌شود مگر با آموزش. برای آماده‌سازی تیم‌هایتان برای کار با ایجنت‌های هوش مصنوعی، با متخصصان دیجی نورون مشورت کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Section 1 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">AWS Quick چیست و آمازون دقیقاً چه چیزی را معرفی کرد؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-sky-600">
+    AWS Quick، دستیار کاری هوش مصنوعی آمازون است که حالا سه اپلیکیشن بومی هم دارد: Quick Docs برای اسناد، Quick Sheets برای صفحات‌گسترده و Quick Slides برای ارائه. این سه، شاهکارِ کنفرانس re:Invent امسال‌اند و به‌همراه Quick موجود، رقیب مستقیم Microsoft 365 و Google Workspace به‌شمار می‌روند.
+  </p>
+  <p>
+    روایت از زبان سواامی سیواسوبرامانیان، معاون هوش مصنوعی ایجنت‌محور AWS، شنیدنی است: مشتریان Quick مدام خروجی‌ها را به Word یا Excel برده، فایل را جابه‌جا می‌کردند و تغییرات را برمی‌گرداندند — همان چیزی که سرعت کار انسان و ایجنت را می‌کُشت. راه‌حل آمازون ساختن اپ‌ها «از پایه برای همکاری انسان و ایجنت» بود، نه «چسباندن AI به یک تجربهٔ قدیمی». Quick خودش مسیر پرپیچ‌وخمی داشته: اکتبر ۲۰۲۵ با نام Amazon Quick Suite شروع کرد، به Amazon Quick تبدیل شد و همین ماه به AWS Quick تغییر نام داد؛ به ایمیل، تقویم، Slack و Salesforce وصل است، اپ دسکتاپ را آوریل گذاشت، ایجنت‌های پس‌زمینه را در ژوئن افزود و در مرداد همان سال افزونه‌های Word، Excel، PowerPoint و Outlook را عرضه کرد.
+  </p>
+
+  <!-- Section 2 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">«AI-نیتیو» یعنی چه و چه فرق عملی با Copilot دارد؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-sky-600">
+    در Quick، ایجنت در همان فایلِ شما کار می‌کند، تقریباً مثل یک هم‌تیمی: کار می‌گیرد، پیشنهاد ویرایش می‌دهد و نشان می‌دهد کجا مشغول است. در آفیس، کاربر فایل را برای AI می‌فرستد؛ در Quick، AI وارد فایل می‌شود. هر تغییر ثبت می‌کند که انسان ساخته یا ایجنت.
+  </p>
+  <p>
+    جزئیات دموی گزارش‌گران ارزشمند است: جوز کوناکهل، مدیر محصول Quick، در یک فایل Quick Docs برای همکار خودش و برای خودِ Quick کامنت گذاشت؛ Quick بخشی را با «صدای» او بازنویسی کرد — با تکیه بر ایمیل‌ها، پیام‌های Slack و محتوای SharePoint‌ای که به آن وصل است — و ویرایش‌ها به‌شکل تغییرات پیگیری‌شده (Tracked Changes) ظاهر شدند تا او بپذیرد یا رد کند. هر تغییر هم ثبت می‌کند که توسط انسان ساخته شده یا ایجنت. اسناد به‌صورت پیش‌فرض خصوصی‌اند و Quick کرسرِ خودش را دارد تا همیشه ببینید ایجنت کجای فایل کار می‌کند. همین سند حتی می‌تواند یک‌کلیکی به ارائه در Quick Slides تبدیل شود. این «شفافیتِ محل کار ایجنت» ظریف‌ترین بخش طراحی است و دقیقاً همان چیزی است که در <a href="/fa/blog/google-fake-internet-chrome-ai-agents" class="text-sky-700 underline font-semibold">آموزش و تست ایجنت‌ها</a> به آن تکیه می‌کنیم: اعتماد باید دیده‌شدنی باشد، نه فرض‌شدنی.
+  </p>
+
+  <!-- Section 3 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">اعداد واقعی: این ابزارها چقدر وقت کم می‌کنند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-sky-600">
+    سه عدد AWS: تیم مالی خودش زمان تعیین هدف برای هر مشتری بزرگ را از ۶ ساعت به حدود ۱۰ دقیقه رساند؛ GoDaddy سالانه حدود ۳۵ هزار ساعت صرفه‌جویی می‌کند؛ و فناوری اپ اسناد ماهانه توسط بیش از ۱۵۰ هزار کارمند آمازون استفاده می‌شود.
+  </p>
+  <p>
+    این اعداد را باید با احتیاط خواند، اما ریشهٔ اعتبارشان جالب است: تیم مالی AWS مدل‌های مالی غول‌پیکر می‌سازد و موتور محاسباتی Quick Sheets دقیقاً برای همین روی موتور زبان Rust نوشته شده — بخش اصلی‌اش را خودِ ایجنت‌های AI کدنویسی کرده‌اند! داستان درونی آمازون هم گویاست: نسخهٔ داخلی اپ اسناد ظرف چند هفته به ده‌ها هزار کارمند رسید و سیواسوبرامانیان می‌گوید «مظنونم این به‌شکل طبیعی در ابعاد بزرگ بگیرد». یک نمونهٔ انسانی‌تر: تیم او نیمه‌شب در Slack پای یک بحث فنی ماند و قرار شد ۸ صبح ادامه دهند؛ ساعت ۴:۳۰ بامداد Quick سه مقالهٔ پژوهشی مرتبط پیدا کرده و اسلایدی خلاصه از آن‌ها آماده کرده بود. دستیار پیش‌فعالِ در حال توسعه دقیقاً همین کار را به‌شکل سیستماتیک انجام می‌دهد: تغییرات مؤثر بر کار شما را می‌پاید و پیگیری را آماده می‌کند.
+  </p>
+
+  <!-- Section 4 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">میدان نبرد: مایکروسافت، گوگل و نخ مشترک Anthropic</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-sky-600">
+    مایکروسافت از جولای بیش از ۳۰ میلیون صندلی پرداخت‌شدهٔ Copilot دارد — فقط حدود ۷٪ از ۴۵۰ میلیون کاربر تجاری Microsoft 365 — و گوگل Gemini را داخل Workspace می‌سازد. نکتهٔ طلا: مدل‌های Anthropic هم بخشی از Copilot را تغذیه می‌کنند و هم بخشی از Quick را؛ و آمازون میلیاردها دلار در همین شرکت سرمایه‌گذاری کرده است.
+  </p>
+  <p>
+    این نخ مشترک، پیچیدگی بازار AI اداری را نشان می‌دهد: رقیب شما هم‌زمان تأمین‌کنندهٔ مدل شماست و مستقیم هم محصول می‌فروشد. زمان‌بندی آمازون هم بی‌تصادف نیست: این خبر فقط چند هفته پس از قطعی جهانی Microsoft 365 در بیش از ۷۰ کشور و قطع Outlook منتشر شد؛ درست در لحظه‌ای که اعتماد به «یک‌ vendor واحد» زخمی است. مایکروسافت در مارس Copilot Cowork را — ساخته‌شده روی فناوری Claude Cowork انترپیک — همراه ردهٔ قیمتی ۹۹ دلاری معرفی کرد. پس صحنه سه‌ضلعی است: مایکروسافت با پایگاه نصب عظیم، گوگل با یکپارچگی Workspace، و آمازون با جسارت بازطراحیِ از پایه. آنچه هنوز مشخص نیست این است که در <a href="/fa/services/enterprise-ai" class="text-sky-700 underline font-semibold">هوشمندسازی سازمانی</a>، کدام معمار این سه‌ضلعی را می‌تواند به معماری واقعی سازمان شما ترجمه کند.
+  </p>
+
+  <!-- Section 5 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">دیدگاه گارتنر: چرا سازمان‌های بزرگ عوض نمی‌شوند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-sky-600">
+    جیسون ونگ، تحلیلگر گارتنر که از این خبر باخبر شده بود، می‌گوید شرکت‌های بزرگ Quick یا ابزارهای مشابه Anthropic، OpenAI و Zoom را به‌زودی جایگزین Microsoft 365 یا Google Workspace نمی‌کنند؛ کسب‌وکارهای کوچک‌تر شاید. پرسش بزرگ‌تر شرکت‌ها این است: آیا کارکنانشان آمادهٔ کار با AI به‌مثابهٔ هم‌تیمی هستند؟
+  </p>
+  <p>
+    استدلال ونگ دو لایه دارد. لایهٔ فنی: محصولات اداریِ جاافتاده ده‌ها سال امکانات حاکمیت، امنیت و مدیریت در مقیاس جمع کرده‌اند که ابزارهای نوظهور ندارند. لایهٔ مفهومی: او ایدهٔ «بازسازی نرم‌افزار اداری برای AI» را یک ساده‌انگاری می‌داند و پیش‌بینی می‌کند — مثل مهاجرت از مین‌فریم به SaaS — همین اپ‌ها باقی بمانند اما «شیوهٔ اصلی تعامل با آن‌ها قطعاً عوض شود». این دقیقاً همان درسی است که در <a href="/fa/blog/ai-skills-gap-workers" class="text-sky-700 underline font-semibold">شکاف مهارت AI کارکنان</a> هم دیدیم: ۷۹٪ کسب‌وکارها نیروی کار با مهارت متوسط AI می‌خواهند، اما کمتر از نیمی از جوانان خود را واجد شرایط می‌دانند. ورق‌بازی غول‌ها سر ابزار است؛ برد و باخت شما سر مهارت تیم است. برای همین <a href="/fa/blog/executive-ai-training-for-managers" class="text-sky-700 underline font-semibold">آموزش هوش مصنوعی مدیران</a> را پیش‌نیاز هر پروژهٔ ایجنت‌محور می‌دانیم، نه پیوستِ اختیاری آن.
+  </p>
+
+  <!-- Section 6 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">زیر کاپوت: کارخانهٔ نرم‌افزاری «Swarmi» و آیندهٔ ساخت اپ‌ها</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-sky-600">
+    این اپ‌ها را یک «کارخانهٔ نرم‌افزاری» ساخت: ازدحامی از ایجنت‌های AI که بخش عمدهٔ کد را می‌نویسند و توسط یک مشت مهندس، یک مدیر محصول و یک مدیر UX هدایت می‌شوند. تیم به افتخار نام کوچک سیواسوبرامانیان، اسمش را «Swarmi» گذاشته است.
+  </p>
+  <p>
+    این شاید مهم‌ترین بخش خبر برای متخصصان باشد. صحنه‌ای که سیواسوبرامانیان تعریف می‌کند: صبح شنبهٔ زود به دفتر می‌رسد و می‌بیند کوناکهل دارد با ایجنت‌ها دعوا می‌کند که المان طراحی اپ صفحه‌گسترده را درست نگرفته‌اند — «همان‌طور که با یک همکار بحث می‌کند». Quick Sheets با بیش از ۵۰۰ تابع، lookup و جدول محوری روی موتور محاسباتی Rust اجرا می‌شود که هسته‌اش را ایجنت‌ها نوشته‌اند. خبرهای دیگر: از ۲۰۲۷ Quick روی لپ‌تاپ‌های منتخب HP AI می‌آید تا بخشی از کار هوش مصنوعی روی خودِ دستگاه اجرا شود؛ گزارش باگ و ترد Slack را به spec برای ایجنت کدنویسی Kiro تبدیل می‌کند؛ حالت صوتی می‌گیرد؛ و کاتالوگ ایجنت‌های تخصصی برای هفت حوزه — از خدمات مالی و حقوقی تا علوم زیستی — منتشر می‌شود. پیام روشن است: روشِ «گلهٔ ایجنت + مهندس کمانه‌کن» دارد به الگوی پیش‌فرض تولید نرم‌افزار تبدیل می‌شود.
+  </p>
+
+  <!-- Section 7 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">کی در دسترس است، چقدر می‌شود — و سوابق شکنندهٔ آمازون</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-sky-600">
+    Quick Docs از دسامبر ۲۰۲۶ در پیش‌نمایش است و Quick Sheets و Quick Slides از ژانویه ۲۰۲۷؛ بدون هزینهٔ اضافه داخل قیمت فعلی Quick — ۲۰ دلار کاربر/ماه حرفه‌ای و ۴۰ دلار سازمانی — با وارد و صادر کردن فایل از Word، Excel و PowerPoint.
+  </p>
+  <p>
+    اما آمازون در نرم‌افزار محیط کار سابقهٔ ترکیبی دارد و منصفانه است که بگوییم: WorkDocs را در ۲۰۲۵ بست، Chime را امسال، و WorkMail را از ۲۰۲۷ جمع می‌کند؛ موفقیت بزرگ اپلیکیشنی‌اش اما Amazon Connect است که به کسب‌وکار میلیارد دلاری رسیده. آمازون خودش مشتری بزرگ Microsoft 365 است — قراردادی که Business Insider ۱ میلیارد دلار در پنج سال گزارش کرده — و وقتی GeekWire پرسید آیا کارمندانش را از M365 بیرون می‌کشد، سیواسوبرامانیان گفت کارمندان آمازون همیشه حق انتخاب ابزار داشته‌اند و با تجربهٔ ساخت DynamoDB مقایسه کرد: «چوب‌جادویی تکان ندادم که همه از Oracle به Dynamo کوچ کنند». جمع‌بندی ما: این اپ‌ها جدی‌اند، اما بلوغشان را با زمان بسنجید؛ خروجی‌پذیری به Word/Excel را در قرارداد مهاجرت خود قید کنید و برای انتخاب مسیر درست، با <a href="/fa/services/corporate" class="text-sky-700 underline font-semibold">آموزش سازمانی دیجی نورون</a> شروع کنید.
+  </p>
+
+  <!-- Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: AWS Quick در برابر Microsoft 365 Copilot و Google Workspace</h2>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-sky-900 text-white">
+          <th class="p-3 text-left">معیار</th>
+          <th class="p-3 text-left">AWS Quick</th>
+          <th class="p-3 text-left">Microsoft 365 Copilot</th>
+          <th class="p-3 text-left">Google Workspace + Gemini</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-200 bg-white">
+        <tr>
+          <td class="p-3 font-bold">رویکرد AI</td>
+          <td class="p-3">AI-نیتیو: اپ‌ها از پایه برای همکاری انسان + ایجنت در یک فایل ساخته شده‌اند</td>
+          <td class="p-3">افزودن Copilot به اپ‌های جاافتادهٔ Word/Excel/PowerPoint</td>
+          <td class="p-3">یکپارچه‌سازی Gemini در Docs/Sheets موجود</td>
+        </tr>
+        <tr class="bg-slate-50">
+          <td class="p-3 font-bold">پوشش پرداخت‌کننده</td>
+          <td class="p-3">تازه‌وارد؛ پروژهٔ داخلی ۱۵۰+ هزار کارمند آمازون</td>
+          <td class="p-3">+۳۰ میلیون صندلی Copilot (~۷٪ از ۴۵۰M کاربر M365)</td>
+          <td class="p-3">پایگاه عظیم Workspace با Gemini تدریجی</td>
+        </tr>
+        <tr>
+          <td class="p-3 font-bold">قیمت مرجع</td>
+          <td class="p-3">۲۰ دلار کاربر/ماه حرفه‌ای؛ ۴۰ دلار سازمانی؛ اپ‌ها بدون هزینهٔ اضافه</td>
+          <td class="p-3">ردهٔ جدید ۹۹ دلار کاربر/ماه (مارچ ۲۰۲۶)</td>
+          <td class="p-3">لایه‌بندی بر اساس پلن Workspace</td>
+        </tr>
+        <tr class="bg-slate-50">
+          <td class="p-3 font-bold">دسترس‌پذیری اپ‌های جدید</td>
+          <td class="p-3">Docs پیش‌نمایش از دسامبر ۲۰۲۶؛ Sheets و Slides از ژانویه ۲۰۲۷</td>
+          <td class="p-3">منتشر شده + Copilot Cowork روی فناوری Claude</td>
+          <td class="p-3">منتشر شده در Workspace</td>
+        </tr>
+        <tr>
+          <td class="p-3 font-bold">مناسب برای</td>
+          <td class="p-3">تیم‌های AWS-محور، کسب‌وکارهای کوچک، گردش‌های کار ایجنت‌محور</td>
+          <td class="p-3">سازمان‌های بزرگ با نیاز حاکمیت و مقیاس</td>
+          <td class="p-3">سازمان‌های اکوسیستم گوگل</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CTA 2 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0fdf4 0%, #e8f7ee 100%); border-radius: 12px; border: 1px solid #c9ecd6;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #14532d;">انتخاب ابزار درست فقط ۲۰٪ مسیر است؛ ۸۰٪ آن آماده‌سازی انسان‌هاست. برای طراحی مسیر هوشمندسازی و آموزش تیم‌تان، مشاورهٔ تخصصی دیجی نورون را دریافت کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #16a34a; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(22,163,74,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Pitfalls -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">۵ اشتباه رایج سازمان‌ها در برخورد با این موج جدید</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-red-50 border border-red-200 rounded-xl">
+      <p class="font-bold text-red-900 mb-1">۱. فکر می‌کنید «AI-نیتیو» یعنی آمادهٔ جایگزینی</p>
+      <p class="text-sm text-slate-700">تحلیلگر گارتنر صراحتاً می‌گوید سازمان‌های بزرگ به‌خاطر امکانات حاکمیت و مدیریتی، به‌زودی M365 یا Workspace را رد نمی‌کنند. ابزار جدید را با پروژه‌های کم‌ریسک بیازمایید، نه با ستون فقرات اسناد سازمان.</p>
+    </div>
+    <div class="p-4 bg-red-50 border border-red-200 rounded-xl">
+      <p class="font-bold text-red-900 mb-1">۲. ایجنت مستقر می‌کنید اما تیم را آموزش نمی‌دهید</p>
+      <p class="text-sm text-slate-700">پرسش کلیدی گارتنر «آمادگی کارکنان برای کار با AI به‌مثابهٔ هم‌تیمی» است. بدون آموزش سپردن کار، راستی‌آزمایی و بازبینی تغییراتِ ایجنت، فایل مشترک انسان-ایجنت به اتاق بی‌نظمی تبدیل می‌شود.</p>
+    </div>
+    <div class="p-4 bg-red-50 border border-red-200 rounded-xl">
+      <p class="font-bold text-red-900 mb-1">۳. سابقهٔ نرم‌افزاری آمازون را نادیده می‌گیرید</p>
+      <p class="text-sm text-slate-700">WorkDocs و Chime بسته شدند و WorkMail در راه تعطیلی است. این یعنی هر ابزار جدیدی — حتی از غول‌ها — را فقط با مسیر خروج روشن (خروجی Word/Excel/PowerPoint) به گردش کار حیاتی وصل کنید.</p>
+    </div>
+    <div class="p-4 bg-red-50 border border-red-200 rounded-xl">
+      <p class="font-bold text-red-900 mb-1">۴. عدد‌های بهره‌وری را کپی می‌کنید</p>
+      <p class="text-sm text-slate-700">«۶ ساعت به ۱۰ دقیقه» نتیجهٔ تیم مالی خود AWS با فرایند بازطراحی‌شده است، نه جادوی نصب نرم‌افزار. بدون بازطراحی فرایند و حاکمیت داده، همان اعداد در سازمان شما تکرار نمی‌شوند.</p>
+    </div>
+    <div class="p-4 bg-red-50 border border-red-200 rounded-xl">
+      <p class="font-bold text-red-900 mb-1">۵. وابستگی تک‌تأمین‌کننده می‌سازید</p>
+      <p class="text-sm text-slate-700">مدل‌های Anthropic هم Copilot و هم Quick را تغذیه می‌کنند و بازار هنوز ناپایدار است. معماری انتخابی‌تان را طوری ببندید که تعویض مدل و اپ ممکن بماند — وابستگی عمیق به یک پلتفرم، قربانی بعدی قطعی‌های ۷۰ کشوری است.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Q&As -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار (جستجوی صوتی)</h2>
+  <div class="p-5 bg-slate-50 border border-slate-200 rounded-xl space-y-4">
+    <p><strong>آمازون جایگزین مایکروسافت آفیس می‌شود؟</strong><br>به گفتهٔ گارتنر، در سازمان‌های بزرگ نه — حداقل نه در آیندهٔ نزدیک؛ امکانات حاکمیت و مدیریت M365 و Workspace عمیق است. اما کسب‌وکارهای کوچک‌تر و تیم‌های AWS-محور ممکن است Quick را به‌عنوان جایگزین امتحان کنند.</p>
+    <p><strong>AWS Quick چیست و چقدر است؟</strong><br>دستیار کاری AI آمازون برای کار با ایمیل، تقویم، Slack و اسناد است؛ پلن حرفه‌ای ۲۰ دلار به‌ازای هر کاربر در ماه و پلن سازمانی ۴۰ دلار. اپ‌های جدید Docs، Sheets و Slides بدون هزینهٔ اضافه به آن اضافه می‌شوند.</p>
+    <p><strong>تفاوت Quick با Copilot مایکروسافت چیست؟</strong><br>کوپایلوت به اپ‌های قدیمی آفیس اضافه شده، اما اپ‌های Quick از پایه برای کار هم‌زمان انسان و ایجنت در یک فایل ساخته شده‌اند؛ ایجنت با کرسر خودش کار می‌کند، پیشنهاد می‌دهد و هر تغییر ثبت می‌شود چه انسان ساخته چه ایجنت.</p>
+    <p><strong>کِی می‌توانم Quick Docs را امتحان کنم؟</strong><br>نسخهٔ پیش‌نمایش Quick Docs از دسامبر ۲۰۲۶ در دسترس است؛ Quick Sheets و Quick Slides هم از ژانویه ۲۰۲۷. فایل‌ها را می‌توانید از و به Word، Excel و PowerPoint جابه‌جا کنید.</p>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f5f0ff 0%, #ede6fa 100%); border-radius: 12px; border: 1px solid #d9ccf5;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #3b0764;">در جنگ غول‌ها، برنده سازمانی است که تیمش بلد است با ایجنت‌ها کار کند. این مهارت را با دیجی نورون به سازمان‌تان بیاورید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #7c3aed; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(124,58,237,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">AWS Quick چیست؟</p>
+      <p>دستیار کاری هوش مصنوعی آمازون است که اکتبر ۲۰۲۵ با نام Amazon Quick Suite شروع کرد و این ماه به AWS Quick تغییر نام داد؛ به ایمیل، تقویم، Slack و Salesforce وصل می‌شود و با AI به سؤال‌ها پاسخ می‌دهد، تحقیق می‌کند و اقدام می‌کند. حالا سه اپ سند، صفحه‌گسترده و اسلاید هم به آن اضافه شده است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">Quick Docs و Quick Sheets آمازون کی عرضه می‌شوند؟</p>
+      <p>طبق اعلام AWS، نسخهٔ پیش‌نمایش Quick Docs از دسامبر ۲۰۲۶ در دسترس است و Quick Sheets و Quick Slides از ژانویه ۲۰۲۷. این اپ‌ها بدون هزینهٔ اضافه داخل قیمت فعلی Quick ارائه می‌شوند و فایل‌ها را از و به Word، Excel و PowerPoint جابه‌جا می‌کنند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">قیمت AWS Quick چقدر است؟</p>
+      <p>Quick پارسال با پلن حرفه‌ای ۲۰ دلار به‌ازای هر کاربر در ماه و پلن سازمانی ۴۰ دلار شروع شد و اپ‌های جدید هم در همین قیمت گنجانده شده‌اند. برای مقایسه، مایکروسافت در مارس ردهٔ ۹۹ دلاری Microsoft 365 را معرفی کرده است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا AWS Quick جایگزین Word و Excel در سازمان‌های بزرگ می‌شود؟</p>
+      <p>به گفتهٔ تحلیلگر گارتنر جیسون ونگ، نه در آیندهٔ نزدیک؛ سازمان‌های بزرگ به‌خاطر امکانات حاکمیت و مدیریتی که در Microsoft 365 و Google Workspace وجود دارد، جایگزینی سریع را رد می‌کنند. کسب‌وکارهای کوچک‌تر شانس بیشتری برای جایگزینی دارند؛ پرسش اصلی اما آمادگی کارکنان برای کار با AI است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">بزرگ‌ترین درس این خبر برای مدیران چیست؟</p>
+      <p>رقابت غول‌ها یعنی ابزارهای AI به‌سرعت ارزان و فراگیر می‌شوند، اما مزیت رقابتی به ابزار نیست؛ به مهارت تیم است. فایل AI-نیتیو فقط زمانی ارزش می‌سازد که کارکنان بدانند چه کاری را به ایجنت بسپارند، چه چیزی را راستی‌آزمایی کنند و چگونه خروجی را به گردش کار واقعی وصل کنند.</p>
+    </div>
+  </div>
+
+  <!-- Author Box -->
+  <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
+    <div class="flex items-center gap-4">
+      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <div>
+        <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
+        <p class="text-sm text-slate-600">بیش از ۵ سال سابقه در پروژه‌های هوش مصنوعی</p>
+      </div>
+    </div>
+    <p class="text-sm text-slate-700 leading-relaxed mt-4">
+      گروه تخصصی دیجی نورون با تکیه بر پروژه‌های واقعی هوش مصنوعی در صنایع مختلف، مقالات و دوره‌هایی تولید می‌کند که مهارت‌های دیجیتال مدیران، کارکنان و علاقه‌مندان را ارتقا می‌دهد.
+    </p>
+    <div class="mt-5 p-4 bg-white/70 border border-sky-200 rounded-xl">
+      <img src="/images/blog/diginoron-logo.png" alt="لوگوی گروه تخصصی دیجی نورون" class="w-full max-w-md mx-auto rounded-lg" />
+    </div>
+  </div>
+
+</div>`,
+    category: "trends",
+    categoryName: "روندها و اخبار AI",
+    author: {
+      name: "گروه تخصصی دیجی نورون",
+      role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
+      avatar: "/images/instructors/karimi.jpg"
+    },
+    date: "۱۰ آذر ۱۴۰۵",
+    readTime: "۱۲ دقیقه",
+    image: "/images/blog/aws-quick-ai-office-apps.jpg",
+    featured: true,
+    tags: [
+      "هوش مصنوعی",
+      "آمازون",
+      "AWS Quick",
+      "مایکروسافت ۳۶۵",
+      "گوگل ورک‌اسپیس",
+      "ایجنت‌های هوش مصنوعی",
+      "هوشمندسازی سازمانی"
+    ],
+    faq: [
+      {
+        question: "AWS Quick چیست؟",
+        answer: "دستیار کاری هوش مصنوعی آمازون است که اکتبر ۲۰۲۵ با نام Amazon Quick Suite شروع کرد و این ماه به AWS Quick تغییر نام داد؛ به ایمیل، تقویم، Slack و Salesforce وصل می‌شود و با AI به سؤال‌ها پاسخ می‌دهد، تحقیق می‌کند و اقدام می‌کند. حالا سه اپ سند، صفحه‌گسترده و اسلاید هم به آن اضافه شده است."
+      },
+      {
+        question: "Quick Docs و Quick Sheets آمازون کی عرضه می‌شوند؟",
+        answer: "طبق اعلام AWS، نسخهٔ پیش‌نمایش Quick Docs از دسامبر ۲۰۲۶ در دسترس است و Quick Sheets و Quick Slides از ژانویه ۲۰۲۷. این اپ‌ها بدون هزینهٔ اضافه داخل قیمت فعلی Quick ارائه می‌شوند و فایل‌ها را از و به Word، Excel و PowerPoint جابه‌جا می‌کنند."
+      },
+      {
+        question: "قیمت AWS Quick چقدر است؟",
+        answer: "Quick پارسال با پلن حرفه‌ای ۲۰ دلار به‌ازای هر کاربر در ماه و پلن سازمانی ۴۰ دلار شروع شد و اپ‌های جدید هم در همین قیمت گنجانده شده‌اند. برای مقایسه، مایکروسافت در مارس ردهٔ ۹۹ دلاری Microsoft 365 را معرفی کرده است."
+      },
+      {
+        "question": "آیا AWS Quick جایگزین Word و Excel در سازمان‌های بزرگ می‌شود؟",
+        "answer": "به گفتهٔ تحلیلگر گارتنر جیسون ونگ، نه در آیندهٔ نزدیک؛ سازمان‌های بزرگ به‌خاطر امکانات حاکمیت و مدیریتی که در Microsoft 365 و Google Workspace وجود دارد، جایگزینی سریع را رد می‌کنند. کسب‌وکارهای کوچک‌تر شانس بیشتری برای جایگزینی دارند؛ پرسش اصلی اما آمادگی کارکنان برای کار با AI است."
+      },
+      {
+        "question": "بزرگ‌ترین درس این خبر برای مدیران چیست؟",
+        "answer": "رقابت غول‌ها یعنی ابزارهای AI به‌سرعت ارزان و فراگیر می‌شوند، اما مزیت رقابتی به ابزار نیست؛ به مهارت تیم است. فایل AI-نیتیو فقط زمانی ارزش می‌سازد که کارکنان بدانند چه کاری را به ایجنت بسپارند، چه چیزی را راستی‌آزمایی کنند و چگونه خروجی را به گردش کار واقعی وصل کنند."
+      }
+    ]
+  },
+  {
     id: "42",
     slug: "what-ai-cant-do-yet",
     title: "هوش مصنوعی چه کارهایی بلد نیست؟ ۹ محدودیت واقعی AI به روایت اورن ایتسیونی",
