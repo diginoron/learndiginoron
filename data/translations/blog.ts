@@ -44,6 +44,7 @@ import { metaSmartGlassesCrackdownTranslation } from "./blog/MetaSmartGlassesCra
 import { whatAiCantDoYetTranslation } from "./blog/WhatAiCantDoYet";
 import { awsQuickAiOfficeAppsTranslation } from "./blog/AwsQuickAiOfficeApps";
 import { jensenHuangCongressDepositionTranslation } from "./blog/JensenHuangCongressDeposition";
+import { neuralinkFdaPivotalTrialTranslation } from "./blog/NeuralinkFdaPivotalTrial";
 
 export interface BlogTranslation {
   title: string;
@@ -100,6 +101,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "what-ai-cant-do-yet": whatAiCantDoYetTranslation,
   "aws-quick-ai-office-apps": awsQuickAiOfficeAppsTranslation,
   "jensen-huang-congress-deposition": jensenHuangCongressDepositionTranslation,
+  "neuralink-fda-pivotal-trial-brain-implant": neuralinkFdaPivotalTrialTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {

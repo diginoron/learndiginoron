@@ -49,6 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       post.slug === "meta-smart-glasses-global-crackdown" ||
       post.slug === "aws-quick-ai-office-apps" ||
       post.slug === "jensen-huang-congress-deposition" ||
+      post.slug === "neuralink-fda-pivotal-trial-brain-implant" ||
       post.slug === "why-managers-employees-must-learn-ai-beyond-content-creation" ||
       post.slug === "why-teach-kids-ai-entrepreneurship-not-ai-engineering" ||
       post.slug === "enterprise-ai-transformation-diginoron-model" ||
