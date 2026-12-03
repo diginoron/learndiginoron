@@ -47,6 +47,7 @@ import { jensenHuangCongressDepositionTranslation } from "./blog/JensenHuangCong
 import { neuralinkFdaPivotalTrialTranslation } from "./blog/NeuralinkFdaPivotalTrial";
 import { tacitSilentSpeechRadioHeadphonesTranslation } from "./blog/TacitSilentSpeechRadioHeadphones";
 import { nanomeshSkinSensorTranslation } from "./blog/NanomeshSkinSensor";
+import { postQuantumEncryptionAiWarningTranslation } from "./blog/PostQuantumEncryptionAiWarning";
 
 export interface BlogTranslation {
   title: string;
@@ -106,9 +107,11 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "neuralink-fda-pivotal-trial-brain-implant": neuralinkFdaPivotalTrialTranslation,
   "tacit-silent-speech-radio-headphones": tacitSilentSpeechRadioHeadphonesTranslation,
   "nanomesh-skin-sensor-ai-gesture-control": nanomeshSkinSensorTranslation,
+  "post-quantum-encryption-ai-warning": postQuantumEncryptionAiWarningTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۱۳ آذر ۱۴۰۵": { en: "December 4, 2026", fa: "۱۳ آذر ۱۴۰۵", ar: "٤ ديسمبر ٢٠٢٦" },
   "۱۲ آذر ۱۴۰۵": { en: "December 3, 2026", fa: "۱۲ آذر ۱۴۰۵", ar: "٣ ديسمبر ٢٠٢٦" },
   "۱۱ آذر ۱۴۰۵": { en: "December 2, 2026", fa: "۱۱ آذر ۱۴۰۵", ar: "٢ ديسمبر ٢٠٢٦" },
   "۱۰ آذر ۱۴۰۵": { en: "December 1, 2026", fa: "۱۰ آذر ۱۴۰۵", ar: "١ ديسمبر ٢٠٢٦" },
