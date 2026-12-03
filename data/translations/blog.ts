@@ -46,6 +46,7 @@ import { awsQuickAiOfficeAppsTranslation } from "./blog/AwsQuickAiOfficeApps";
 import { jensenHuangCongressDepositionTranslation } from "./blog/JensenHuangCongressDeposition";
 import { neuralinkFdaPivotalTrialTranslation } from "./blog/NeuralinkFdaPivotalTrial";
 import { tacitSilentSpeechRadioHeadphonesTranslation } from "./blog/TacitSilentSpeechRadioHeadphones";
+import { nanomeshSkinSensorTranslation } from "./blog/NanomeshSkinSensor";
 
 export interface BlogTranslation {
   title: string;
@@ -104,6 +105,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "jensen-huang-congress-deposition": jensenHuangCongressDepositionTranslation,
   "neuralink-fda-pivotal-trial-brain-implant": neuralinkFdaPivotalTrialTranslation,
   "tacit-silent-speech-radio-headphones": tacitSilentSpeechRadioHeadphonesTranslation,
+  "nanomesh-skin-sensor-ai-gesture-control": nanomeshSkinSensorTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
