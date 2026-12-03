@@ -45,6 +45,7 @@ import { whatAiCantDoYetTranslation } from "./blog/WhatAiCantDoYet";
 import { awsQuickAiOfficeAppsTranslation } from "./blog/AwsQuickAiOfficeApps";
 import { jensenHuangCongressDepositionTranslation } from "./blog/JensenHuangCongressDeposition";
 import { neuralinkFdaPivotalTrialTranslation } from "./blog/NeuralinkFdaPivotalTrial";
+import { tacitSilentSpeechRadioHeadphonesTranslation } from "./blog/TacitSilentSpeechRadioHeadphones";
 
 export interface BlogTranslation {
   title: string;
@@ -102,9 +103,11 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "aws-quick-ai-office-apps": awsQuickAiOfficeAppsTranslation,
   "jensen-huang-congress-deposition": jensenHuangCongressDepositionTranslation,
   "neuralink-fda-pivotal-trial-brain-implant": neuralinkFdaPivotalTrialTranslation,
+  "tacit-silent-speech-radio-headphones": tacitSilentSpeechRadioHeadphonesTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۱۲ آذر ۱۴۰۵": { en: "December 3, 2026", fa: "۱۲ آذر ۱۴۰۵", ar: "٣ ديسمبر ٢٠٢٦" },
   "۱۱ آذر ۱۴۰۵": { en: "December 2, 2026", fa: "۱۱ آذر ۱۴۰۵", ar: "٢ ديسمبر ٢٠٢٦" },
   "۱۰ آذر ۱۴۰۵": { en: "December 1, 2026", fa: "۱۰ آذر ۱۴۰۵", ar: "١ ديسمبر ٢٠٢٦" },
   "۹ آذر ۱۴۰۵": { en: "November 30, 2026", fa: "۹ آذر ۱۴۰۵", ar: "٣٠ نوفمبر ٢٠٢٦" },
