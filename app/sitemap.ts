@@ -53,6 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   post.slug === "tacit-silent-speech-radio-headphones" ||
   post.slug === "nanomesh-skin-sensor-ai-gesture-control" ||
   post.slug === "post-quantum-encryption-ai-warning" ||
+  post.slug === "china-robot-companion-emotion-kill-switch" ||
       post.slug === "why-managers-employees-must-learn-ai-beyond-content-creation" ||
       post.slug === "why-teach-kids-ai-entrepreneurship-not-ai-engineering" ||
       post.slug === "enterprise-ai-transformation-diginoron-model" ||

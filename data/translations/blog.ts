@@ -48,6 +48,7 @@ import { neuralinkFdaPivotalTrialTranslation } from "./blog/NeuralinkFdaPivotalT
 import { tacitSilentSpeechRadioHeadphonesTranslation } from "./blog/TacitSilentSpeechRadioHeadphones";
 import { nanomeshSkinSensorTranslation } from "./blog/NanomeshSkinSensor";
 import { postQuantumEncryptionAiWarningTranslation } from "./blog/PostQuantumEncryptionAiWarning";
+import { chinaRobotCompanionEmotionKillSwitchTranslation } from "./blog/ChinaRobotCompanionEmotionKillSwitch";
 
 export interface BlogTranslation {
   title: string;
@@ -108,6 +109,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "tacit-silent-speech-radio-headphones": tacitSilentSpeechRadioHeadphonesTranslation,
   "nanomesh-skin-sensor-ai-gesture-control": nanomeshSkinSensorTranslation,
   "post-quantum-encryption-ai-warning": postQuantumEncryptionAiWarningTranslation,
+  "china-robot-companion-emotion-kill-switch": chinaRobotCompanionEmotionKillSwitchTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
