@@ -51,6 +51,7 @@ import { postQuantumEncryptionAiWarningTranslation } from "./blog/PostQuantumEnc
 import { chinaRobotCompanionEmotionKillSwitchTranslation } from "./blog/ChinaRobotCompanionEmotionKillSwitch";
 import { aiGeneratedMathProofsErrorsTranslation } from "./blog/AiGeneratedMathProofsErrors";
 import { outsourceDigitalMarketingAiTranslation } from "./blog/OutsourceDigitalMarketingAi";
+import { sabiBrainllmThoughtToPromptTranslation } from "./blog/SabiBrainllmThoughtToPrompt";
 
 export interface BlogTranslation {
   title: string;
@@ -114,9 +115,11 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "china-robot-companion-emotion-kill-switch": chinaRobotCompanionEmotionKillSwitchTranslation,
   "ai-generated-math-proofs-errors": aiGeneratedMathProofsErrorsTranslation,
   "outsource-digital-marketing-ai": outsourceDigitalMarketingAiTranslation,
+  "sabi-brainllm-thought-to-prompt": sabiBrainllmThoughtToPromptTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۱۵ آذر ۱۴۰۵": { en: "December 6, 2026", fa: "۱۵ آذر ۱۴۰۵", ar: "٦ ديسمبر ٢٠٢٦" },
   "۱۴ آذر ۱۴۰۵": { en: "December 5, 2026", fa: "۱۴ آذر ۱۴۰۵", ar: "٥ ديسمبر ٢٠٢٦" },
   "۱۳ آذر ۱۴۰۵": { en: "December 4, 2026", fa: "۱۳ آذر ۱۴۰۵", ar: "٤ ديسمبر ٢٠٢٦" },
   "۱۲ آذر ۱۴۰۵": { en: "December 3, 2026", fa: "۱۲ آذر ۱۴۰۵", ar: "٣ ديسمبر ٢٠٢٦" },
