@@ -50,6 +50,7 @@ import { nanomeshSkinSensorTranslation } from "./blog/NanomeshSkinSensor";
 import { postQuantumEncryptionAiWarningTranslation } from "./blog/PostQuantumEncryptionAiWarning";
 import { chinaRobotCompanionEmotionKillSwitchTranslation } from "./blog/ChinaRobotCompanionEmotionKillSwitch";
 import { aiGeneratedMathProofsErrorsTranslation } from "./blog/AiGeneratedMathProofsErrors";
+import { outsourceDigitalMarketingAiTranslation } from "./blog/OutsourceDigitalMarketingAi";
 
 export interface BlogTranslation {
   title: string;
@@ -112,9 +113,11 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "post-quantum-encryption-ai-warning": postQuantumEncryptionAiWarningTranslation,
   "china-robot-companion-emotion-kill-switch": chinaRobotCompanionEmotionKillSwitchTranslation,
   "ai-generated-math-proofs-errors": aiGeneratedMathProofsErrorsTranslation,
+  "outsource-digital-marketing-ai": outsourceDigitalMarketingAiTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۱۴ آذر ۱۴۰۵": { en: "December 5, 2026", fa: "۱۴ آذر ۱۴۰۵", ar: "٥ ديسمبر ٢٠٢٦" },
   "۱۳ آذر ۱۴۰۵": { en: "December 4, 2026", fa: "۱۳ آذر ۱۴۰۵", ar: "٤ ديسمبر ٢٠٢٦" },
   "۱۲ آذر ۱۴۰۵": { en: "December 3, 2026", fa: "۱۲ آذر ۱۴۰۵", ar: "٣ ديسمبر ٢٠٢٦" },
   "۱۱ آذر ۱۴۰۵": { en: "December 2, 2026", fa: "۱۱ آذر ۱۴۰۵", ar: "٢ ديسمبر ٢٠٢٦" },
