@@ -742,6 +742,85 @@ export const HELD_COURSES_TRANSLATIONS: Record<string, Record<Locale, Partial<He
       ]
     },
   },
+  "held-ai-holding-managers": {
+    en: {
+      title: "Applied AI Course for Commercial Managers of Holding Companies",
+      categoryName: "Holdings & Commercial Management",
+      date: "November–December 2026",
+      year: "2026",
+      location: "DigiNoron Academy Training Hall (On-Premise)",
+      city: "Tehran / In-Person",
+      instructor: "Dr. Mehran Shirzad",
+      audience: "Commercial managers of holdings in hospitality, agriculture, livestock & investment industries",
+      shortDesc: "Hands-on AI course focused on agents and multi-agents across commerce, sales, marketing research, and digital marketing — with practical tool testing in every module.",
+      fullDesc: "This recent program was delivered for commercial managers of holdings operating in hospitality, agriculture, livestock, and investment industries. The course emphasized designing and applying AI agents and multi-agent systems across commerce, sales, marketing research, and digital marketing functions. Throughout the program, participants were introduced to practical AI tools and hands-on tested these tools in every module of the course.",
+      topics: [
+        "AI agents in commerce & sales functions",
+        "Agents and multi-agents in marketing research & market studies",
+        "Agents and multi-agents in digital marketing",
+        "Practical AI tools introduction with hands-on testing in every module",
+      ],
+      achievements: [
+        "Empowering commercial managers of holdings to design and deploy specialized AI agents",
+        "Designing intelligent multi-agent systems for commerce, sales & marketing workflows",
+        "Hands-on testing of practical AI tools in every course module by participants",
+        "Preparing an AI-driven smartification roadmap for holding commerce divisions",
+      ],
+      keyPoints: [
+        {
+          title: "Commerce Agents & Multi-Agents",
+          desc: "Designing specialized agents and multi-agent systems to automate commerce and sales workflows across holdings."
+        },
+        {
+          title: "Marketing Research & Digital Marketing",
+          desc: "Applying intelligent agents to marketing research, market studies, and digital marketing campaigns."
+        },
+        {
+          title: "Hands-On Tool Testing",
+          desc: "Participants explored practical AI tools and tested them live in every module of the course."
+        }
+      ]
+    },
+    fa: {},
+    ar: {
+      title: "دورة تدريبية عملية في الذكاء الاصطناعي لمديري التجارة في الشركات القابضة",
+      categoryName: "الشركات القابضة والإدارة التجارية",
+      date: "نوفمبر–ديسمبر ٢٠٢٦",
+      year: "٢٠٢٦",
+      location: "قاعة تدريب أكاديمية ديجي نورون (حضورياً وتطبيقياً)",
+      city: "طهران / حضوري",
+      instructor: "د. مهران شيرزاد",
+      audience: "مديرو التجارة في الشركات القابضة لصناعات الفندقة والزراعة والثروة الحيوانية والاستثمار",
+      shortDesc: "دورة عملية في الذكاء الاصطناعي تركز على الوكلاء وأنظمة الوكلاء المتعددين في التجارة والمبيعات وأبحاث السوق والتسويق الرقمي — مع اختبار تطبيقي للأدوات في كل وحدة.",
+      fullDesc: "نُفذت هذه الدورة الأخيرة لمديري التجارة في الشركات القابضة العاملة في صناعات الفندقة والزراعة والثروة الحيوانية والاستثمار. ركزت الدورة على تصميم وتطبيق وكلاء الذكاء الاصطناعي وأنظمة الوكلاء المتعددين في مجالات التجارة والمبيعات وأبحاث السوق والتسويق الرقمي. كما تعرف المشاركون على مدار الدورة على الأدوات التطبيقية للذكاء الاصطناعي وقاموا باختبارها عملياً في كل وحدة من وحدات الدورة.",
+      topics: [
+        "وكلاء الذكاء الاصطناعي في مجالي التجارة والمبيعات",
+        "الوكلاء وأنظمة الوكلاء المتعددين في أبحاث السوق ودراساته",
+        "الوكلاء وأنظمة الوكلاء المتعددين في التسويق الرقمي",
+        "التعرف على الأدوات التطبيقية للذكاء الاصطناعي واختبارها عملياً في كل وحدة",
+      ],
+      achievements: [
+        "تمكين مديري التجارة في الشركات القابضة من تصميم ونشر وكلاء ذكاء اصطناعي متخصصين",
+        "تصميم أنظمة وكلاء متعددين ذكية لسير العمل التجاري والمبيعات والتسويق",
+        "الاختبار العملي للأدوات التطبيقية للذكاء الاصطناعي في كل وحدة من الدورة",
+        "إعداد خارطة طريق للتحول الذكي لأقسام التجارة في الشركات القابضة بالذكاء الاصطناعي",
+      ],
+      keyPoints: [
+        {
+          title: "الوكلاء التجاريون وأنظمة الوكلاء المتعددين",
+          desc: "تصميم وكلاء متخصصين وأنظمة وكلاء متعددة لأتمتة سير العمل التجاري والمبيعات في الشركات القابضة."
+        },
+        {
+          title: "أبحاث السوق والتسويق الرقمي",
+          desc: "تطبيق الوكلاء الأذكياء في أبحاث السوق ودراساته وحملات التسويق الرقمي."
+        },
+        {
+          title: "الاختبار العملي للأدوات",
+          desc: "استكشف المشاركون الأدوات التطبيقية للذكاء الاصطناعي واختبروها عملياً في كل وحدة من الدورة."
+        }
+      ]
+    },
+  },
 };
 
 export function getLocalizedHeldCourse(course: HeldCourse, locale: Locale): HeldCourse {
