@@ -52,6 +52,7 @@ import { chinaRobotCompanionEmotionKillSwitchTranslation } from "./blog/ChinaRob
 import { aiGeneratedMathProofsErrorsTranslation } from "./blog/AiGeneratedMathProofsErrors";
 import { outsourceDigitalMarketingAiTranslation } from "./blog/OutsourceDigitalMarketingAi";
 import { sabiBrainllmThoughtToPromptTranslation } from "./blog/SabiBrainllmThoughtToPrompt";
+import { aiSupplyChainApplicationsTranslation } from "./blog/AiSupplyChainApplications";
 
 export interface BlogTranslation {
   title: string;
@@ -116,6 +117,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "ai-generated-math-proofs-errors": aiGeneratedMathProofsErrorsTranslation,
   "outsource-digital-marketing-ai": outsourceDigitalMarketingAiTranslation,
   "sabi-brainllm-thought-to-prompt": sabiBrainllmThoughtToPromptTranslation,
+  "ai-supply-chain-applications": aiSupplyChainApplicationsTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {

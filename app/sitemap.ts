@@ -61,6 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       post.slug === "smart-marketing-department-ai" ||
       post.slug === "outsource-digital-marketing-ai" ||
       post.slug === "sabi-brainllm-thought-to-prompt" ||
+  post.slug === "ai-supply-chain-applications" ||
       post.slug === "banks-block-ai-agents-open-banking" ||
       post.slug === "introducing-gemini-4-hydrogen" ||
       post.slug === "introducing-gemini-4-neon" ||
