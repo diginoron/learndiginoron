@@ -53,6 +53,7 @@ import { aiGeneratedMathProofsErrorsTranslation } from "./blog/AiGeneratedMathPr
 import { outsourceDigitalMarketingAiTranslation } from "./blog/OutsourceDigitalMarketingAi";
 import { sabiBrainllmThoughtToPromptTranslation } from "./blog/SabiBrainllmThoughtToPrompt";
 import { aiSupplyChainApplicationsTranslation } from "./blog/AiSupplyChainApplications";
+import { tidalAiMusicBanTranslation } from "./blog/TidalAiMusicBan";
 
 export interface BlogTranslation {
   title: string;
@@ -118,6 +119,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "outsource-digital-marketing-ai": outsourceDigitalMarketingAiTranslation,
   "sabi-brainllm-thought-to-prompt": sabiBrainllmThoughtToPromptTranslation,
   "ai-supply-chain-applications": aiSupplyChainApplicationsTranslation,
+  "tidal-ai-music-ban-29-million-tracks": tidalAiMusicBanTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
