@@ -54,6 +54,7 @@ import { outsourceDigitalMarketingAiTranslation } from "./blog/OutsourceDigitalM
 import { sabiBrainllmThoughtToPromptTranslation } from "./blog/SabiBrainllmThoughtToPrompt";
 import { aiSupplyChainApplicationsTranslation } from "./blog/AiSupplyChainApplications";
 import { tidalAiMusicBanTranslation } from "./blog/TidalAiMusicBan";
+import { aiCyberattacksBlackOctoberDefenseTranslation } from "./blog/AiCyberattacksBlackOctoberDefense";
 
 export interface BlogTranslation {
   title: string;
@@ -120,6 +121,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "sabi-brainllm-thought-to-prompt": sabiBrainllmThoughtToPromptTranslation,
   "ai-supply-chain-applications": aiSupplyChainApplicationsTranslation,
   "tidal-ai-music-ban-29-million-tracks": tidalAiMusicBanTranslation,
+  "ai-cyberattacks-black-october-defense": aiCyberattacksBlackOctoberDefenseTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
