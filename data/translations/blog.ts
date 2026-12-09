@@ -56,6 +56,7 @@ import { aiSupplyChainApplicationsTranslation } from "./blog/AiSupplyChainApplic
 import { tidalAiMusicBanTranslation } from "./blog/TidalAiMusicBan";
 import { aiCyberattacksBlackOctoberDefenseTranslation } from "./blog/AiCyberattacksBlackOctoberDefense";
 import { aiSafetyTestingSafetyTheaterTranslation } from "./blog/AiSafetyTestingSafetyTheater";
+import { aiMarketingSalesAutomationTranslation } from "./blog/AiMarketingSalesAutomation";
 
 export interface BlogTranslation {
   title: string;
@@ -124,9 +125,11 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "tidal-ai-music-ban-29-million-tracks": tidalAiMusicBanTranslation,
   "ai-cyberattacks-black-october-defense": aiCyberattacksBlackOctoberDefenseTranslation,
   "ai-safety-testing-safety-theater": aiSafetyTestingSafetyTheaterTranslation,
+  "ai-marketing-sales-automation": aiMarketingSalesAutomationTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۱۸ آذر ۱۴۰۵": { en: "December 9, 2026", fa: "۱۸ آذر ۱۴۰۵", ar: "٩ ديسمبر ٢٠٢٦" },
   "۱۷ آذر ۱۴۰۵": { en: "December 8, 2026", fa: "۱۷ آذر ۱۴۰۵", ar: "٨ ديسمبر ٢٠٢٦" },
   "۱۵ آذر ۱۴۰۵": { en: "December 6, 2026", fa: "۱۵ آذر ۱۴۰۵", ar: "٦ ديسمبر ٢٠٢٦" },
   "۱۴ آذر ۱۴۰۵": { en: "December 5, 2026", fa: "۱۴ آذر ۱۴۰۵", ar: "٥ ديسمبر ٢٠٢٦" },
@@ -248,6 +251,11 @@ export const BLOG_AUTHOR_ROLE_TRANSLATIONS: Record<string, Record<Locale, string
     en: "Senior AI Researcher",
     fa: "پژوهشگر ارشد هوش مصنوعی",
     ar: "باحث أول في الذكاء الاصطناعي",
+  },
+  "متخصص استراتژی و اتوماسیون بازاریابی دیجیتال": {
+    en: "Digital Marketing Strategy & Automation Specialist",
+    fa: "متخصص استراتژی و اتوماسیون بازاریابی دیجیتال",
+    ar: "متخصص استراتيجية وأتمتة التسويق الرقمي",
   },
 };
 
