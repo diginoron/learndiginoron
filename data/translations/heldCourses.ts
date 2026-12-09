@@ -821,6 +821,91 @@ export const HELD_COURSES_TRANSLATIONS: Record<string, Record<Locale, Partial<He
       ]
     },
   },
+  "held-ai-supply-chain-iziran": {
+    en: {
+      title: "Applied AI Course in Supply Chain Management",
+      categoryName: "Supply Chain & Logistics",
+      date: "November–December 2026 (8-Hour In-Person Course)",
+      year: "2026",
+      location: "DigiNoron Academy Training Hall (On-Premise)",
+      city: "Tehran / In-Person",
+      partner: "Iziran Co.",
+      instructor: "Dr. Mehran Shirzad",
+      audience: "Supply chain, procurement, warehousing & logistics managers and specialists",
+      shortDesc: "Specialized 8-hour hands-on AI course in supply chain — from procurement, warehousing, demand and logistics management to intelligent pricing, agent-based model design, and overcoming AI implementation challenges.",
+      fullDesc: "This specialized 8-hour hands-on course was delivered to empower supply chain managers and specialists. The program covered supply chain functions in procurement and warehouse management, and walked through the practical application of AI in demand management, logistics management, and pricing & price discovery. Participants also learned how to design agent-based models in the supply chain and evolve them into specialized multi-agent systems, and explored practical solutions for overcoming the challenges of implementing AI in the supply chain — enabling organizations to make faster decisions and optimize the entire supply chain with AI.",
+      topics: [
+        "Supply chain functions in procurement & warehouse management",
+        "Using AI in demand management",
+        "Logistics management with AI",
+        "Pricing & price discovery with AI",
+        "Designing agent-based models in the supply chain and evolving them into multi-agents",
+        "Solutions for overcoming AI implementation challenges in the supply chain",
+      ],
+      achievements: [
+        "Empowering supply chain managers and specialists to apply AI in procurement and warehousing",
+        "Practical application of AI in demand management, logistics, and intelligent pricing",
+        "Designing agent-based models and specialized supply chain multi-agent systems",
+        "Preparing a roadmap for overcoming AI implementation challenges in the supply chain",
+      ],
+      keyPoints: [
+        {
+          title: "Smart Procurement & Warehousing",
+          desc: "Applying AI to key supply chain functions including procurement, warehousing, and demand management."
+        },
+        {
+          title: "Supply Chain Agents & Multi-Agents",
+          desc: "Designing agent-based models for logistics and pricing and evolving them into specialized multi-agent systems."
+        },
+        {
+          title: "Successful AI Implementation",
+          desc: "Exploring practical solutions for overcoming the barriers and challenges of deploying AI in the organizational supply chain."
+        }
+      ]
+    },
+    fa: {},
+    ar: {
+      title: "دورة تدريبية عملية في الذكاء الاصطناعي لإدارة سلاسل الإمداد",
+      categoryName: "سلاسل الإمداد والخدمات اللوجستية",
+      date: "نوفمبر–ديسمبر ٢٠٢٦ (دورة حضورية ٨ ساعات)",
+      year: "٢٠٢٦",
+      location: "قاعة تدريب أكاديمية ديجي نورون (حضورياً وتطبيقياً)",
+      city: "طهران / حضوري",
+      partner: "شركة إيزيران",
+      instructor: "د. مهران شيرزاد",
+      audience: "مديرون وخبراء سلاسل الإمداد والمشتريات والمستودعات والخدمات اللوجستية",
+      shortDesc: "دورة تخصصية عملية لمدة ٨ ساعات في الذكاء الاصطناعي لسلاسل الإمداد — من إدارة المشتريات والمستودعات والطلب والخدمات اللوجستية إلى التسعير الذكي وتصميم النماذج القائمة على الوكلاء وطرق تجاوز تحديات التنفيذ.",
+      fullDesc: "نُفذت هذه الدورة التخصصية العملية لمدة ٨ ساعات بهدف تمكين مديري وخبراء سلاسل الإمداد. تناولت الدورة وظائف سلسلة الإمداد في مجالي إدارة المشتريات والمستودعات، وشرحت عملياً تطبيق الذكاء الاصطناعي في إدارة الطلب، وإدارة الخدمات اللوجستية، والتسعير واكتشاف الأسعار. كما تعلم المشاركون تصميم النماذج القائمة على الوكلاء في سلسلة الإمداد وتحويلها إلى أنظمة متعددة الوكلاء متخصصة، واستكشفت حلول عملية لتجاوز تحديات تنفيذ الذكاء الاصطناعي في سلاسل الإمداد — بما يمكّن المؤسسات من اتخاذ قرارات أسرع وتحسين سلسلة الإمداد بأكملها بالذكاء الاصطناعي.",
+      topics: [
+        "وظائف سلسلة الإمداد في إدارة المشتريات والمستودعات",
+        "استخدام الذكاء الاصطناعي في إدارة الطلب",
+        "إدارة الخدمات اللوجستية باستخدام الذكاء الاصطناعي",
+        "التسعير واكتشاف الأسعار بالذكاء الاصطناعي",
+        "تصميم النماذج القائمة على الوكلاء في سلسلة الإمداد وتحويلها إلى أنظمة متعددة الوكلاء",
+        "حلول عملية لتجاوز تحديات تنفيذ الذكاء الاصطناعي في سلاسل الإمداد",
+      ],
+      achievements: [
+        "تمكين مديري وخبراء سلاسل الإمداد من توظيف الذكاء الاصطناعي في المشتريات والمستودعات",
+        "التطبيق العملي للذكاء الاصطناعي في إدارة الطلب والخدمات اللوجستية والتسعير الذكي",
+        "تصميم نماذج قائمة على الوكلاء وأنظمة متعددة الوكلاء متخصصة لسلاسل الإمداد",
+        "إعداد خارطة طريق لتجاوز تحديات تنفيذ الذكاء الاصطناعي في سلسلة الإمداد",
+      ],
+      keyPoints: [
+        {
+          title: "أتمتة المشتريات والمستودعات",
+          desc: "توظيف الذكاء الاصطناعي في الوظائف الأساسية لسلسلة الإمداد بما يشمل إدارة المشتريات والمستودعات والطلب."
+        },
+        {
+          title: "وكلاء وأنظمة متعددة الوكلاء لسلسلة الإمداد",
+          desc: "تصميم نماذج قائمة على الوكلاء للخدمات اللوجستية والتسعير وتحويلها إلى أنظمة متعددة الوكلاء متخصصة."
+        },
+        {
+          title: "تنفيذ ناجح للذكاء الاصطناعي",
+          desc: "استعراض حلول عملية لتجاوز العقبات وتحديات استقرار الذكاء الاصطناعي في سلسلة الإمداد المؤسسية."
+        }
+      ]
+    },
+  },
 };
 
 export function getLocalizedHeldCourse(course: HeldCourse, locale: Locale): HeldCourse {
