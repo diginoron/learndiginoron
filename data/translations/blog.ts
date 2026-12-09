@@ -57,6 +57,7 @@ import { tidalAiMusicBanTranslation } from "./blog/TidalAiMusicBan";
 import { aiCyberattacksBlackOctoberDefenseTranslation } from "./blog/AiCyberattacksBlackOctoberDefense";
 import { aiSafetyTestingSafetyTheaterTranslation } from "./blog/AiSafetyTestingSafetyTheater";
 import { aiMarketingSalesAutomationTranslation } from "./blog/AiMarketingSalesAutomation";
+import { iranAiMalwareWaterUtilitiesTranslation } from "./blog/IranAiMalwareWaterUtilities";
 
 export interface BlogTranslation {
   title: string;
@@ -126,6 +127,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "ai-cyberattacks-black-october-defense": aiCyberattacksBlackOctoberDefenseTranslation,
   "ai-safety-testing-safety-theater": aiSafetyTestingSafetyTheaterTranslation,
   "ai-marketing-sales-automation": aiMarketingSalesAutomationTranslation,
+  "iran-ai-malware-water-utilities": iranAiMalwareWaterUtilitiesTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
