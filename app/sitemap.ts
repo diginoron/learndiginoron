@@ -67,6 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   post.slug === "ai-cyberattacks-black-october-defense" ||
   post.slug === "ai-safety-testing-safety-theater" ||
   post.slug === "iran-ai-malware-water-utilities" ||
+  post.slug === "ai-business-transformation-2027" ||
       post.slug === "banks-block-ai-agents-open-banking" ||
       post.slug === "introducing-gemini-4-hydrogen" ||
       post.slug === "introducing-gemini-4-neon" ||
