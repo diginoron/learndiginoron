@@ -79,6 +79,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     },
     verification: {
       google: "luXMvTOvWN9KBZi7aCVTSyxVEPwGFpOFveu1oPLvMFo",
+      other: {
+        "business-profile-verification":
+          "KNcGXZs1OPZWBsokrLLGJvoDF4OL8XKHtjTPVJsDCdM",
+      },
     },
   };
 }
