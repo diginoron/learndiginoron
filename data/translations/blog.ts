@@ -58,6 +58,7 @@ import { aiCyberattacksBlackOctoberDefenseTranslation } from "./blog/AiCyberatta
 import { aiSafetyTestingSafetyTheaterTranslation } from "./blog/AiSafetyTestingSafetyTheater";
 import { aiMarketingSalesAutomationTranslation } from "./blog/AiMarketingSalesAutomation";
 import { iranAiMalwareWaterUtilitiesTranslation } from "./blog/IranAiMalwareWaterUtilities";
+import { microsoftAiSafetyLawModelHaltTranslation } from "./blog/MicrosoftAiSafetyLawModelHalt";
 import { aiBusinessTransformation2027Translation } from "./blog/AiBusinessTransformation2027";
 import { edibleRobotDisasterFoodDeliveryTranslation } from "./blog/EdibleRobotDisasterFoodDelivery";
 
@@ -132,9 +133,11 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "iran-ai-malware-water-utilities": iranAiMalwareWaterUtilitiesTranslation,
   "ai-business-transformation-2027": aiBusinessTransformation2027Translation,
   "edible-robot-disaster-food-delivery": edibleRobotDisasterFoodDeliveryTranslation,
+  "microsoft-ai-safety-law-model-halt": microsoftAiSafetyLawModelHaltTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۲۱ آذر ۱۴۰۵": { en: "December 12, 2026", fa: "۲۱ آذر ۱۴۰۵", ar: "١٢ ديسمبر ٢٠٢٦" },
   "۲۰ آذر ۱۴۰۵": { en: "December 11, 2026", fa: "۲۰ آذر ۱۴۰۵", ar: "١١ ديسمبر ٢٠٢٦" },
   "۱۹ آذر ۱۴۰۵": { en: "December 10, 2026", fa: "۱۹ آذر ۱۴۰۵", ar: "١٠ ديسمبر ٢٠٢٦" },
   "۱۸ آذر ۱۴۰۵": { en: "December 9, 2026", fa: "۱۸ آذر ۱۴۰۵", ar: "٩ ديسمبر ٢٠٢٦" },
