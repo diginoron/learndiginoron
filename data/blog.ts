@@ -21,6 +21,271 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "62",
+    slug: "new-york-ai-policy-sludge",
+    title: "نیویورک با هوش مصنوعی «لجن قوانین» را پاکسازی کرد؛ ۱۸ میلیون واژه به‌جای ۷ سال، در ۶ ماه",
+    excerpt: "ایالت نیویورک با هوش مصنوعی ۱۸ میلیون واژه مقررات را در کمتر از شش ماه بازبینی کرد — کاری که برای انسان‌ها ۵ تا ۷ سال زمان می‌برد — و ۵۱۶ قانون و ۱۴۵ عوارض را برای حذف یا اصلاح شناسایی کرد.",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <!-- Hero Answer -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>ایالت نیویورک با هوش مصنوعی حدود ۱۸ میلیون واژه از قوانین و مقررات خود را در کمتر از شش ماه بازبینی کرد — کاری که طبق برآورد خود دولت با نیروی انسانی ۵ تا ۷ سال طول می‌کشید — و ۵۱۶ قانون و ۱۴۵ عوارض را برای حذف یا اصلاح شناسایی کرد.</strong> فرماندار کتی هوخل این پروژه را «بازنشانی مقررات» (Regulatory Reset) نامید؛ ایالت از Claude Code شرکت Anthropic و ابزار اختصاصی STARA ساختهٔ آزمایشگاه Regulation, Evaluation and Governance دانشگاه استنفورد استفاده کرد و برآورد می‌کند این تغییرات سالانه حدود ۵ میلیون ساعت برای مردم نیویورک صرفه‌جویی می‌کند. طبق گزارش <a href="https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">WIRED (۹ دسامبر ۲۰۲۶)</a>، درس اصلی این پروژه فقط سرعت نیست؛ آنچه اینجا کار کرد، ترکیب AI با «انسانی که در هر گام حلقه است» و شفافیت کامل روش بود.
+    </p>
+  </div>
+
+  <!-- CTA 1 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا سازمان شما هم غرق فرایندها و آیین‌نامه‌های مندرس است؟ از مشاورهٔ تخصصی ما استفاده کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Section 1 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">«بازنشانی مقررات» نیویورک دقیقاً چه بود؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    پروژه‌ای است که در آن ایالت نیویورک با کمک هوش مصنوعی تمام منظرۀ مقرراتی عظیم خود را برای یافتن قوانین مندرس، تکراری یا دست‌وپاگیر بازبینی کرد. فرماندار کتی هوخل کمتر از شش ماه پیش با یک دستور اجرایی از نهادهای ایالتی خواسته بود از مقررات قدیمی خلاص شوند؛ گزارشی که نهم دسامبر ۲۰۲۶ منتشر شد، حاصل همین تلاش است: شناسایی ۵۱۶ قانون و ۱۴۵ عوارض برای حذف یا اصلاح، با بررسی حدود ۱۸ میلیون واژه متن حقوقی. طبق گزارش <a href="https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">WIRED</a>، هوخل همین پروژه را الگویی برای سایر فرمانداران هم معرفی می‌کند.
+  </p>
+  <p>
+    نکتۀ مهم برای مخاطب غیرفنی: این گزارش «خودکار و یک‌شبه» نبود. هوخل می‌گوید وقتی اولین بار دربارهٔ این ایده صحبت کرد، به او گفته شد بررسی ۱۸ میلیون واژه با کارمندان دولتی ۵ تا ۷ سال زمان می‌برد — و او با طنز پاسخ داد: «با توجه به دورۀ چهارسالۀ ما، این جواب نمی‌دهد.» بنابراین هوش مصنوعی اینجا جایگزین انسان نشد؛ میان‌بری بود که یک بازبینی چندساله را در عمر یک دورهٔ فرمانداری ممکن کرد.
+  </p>
+
+  <!-- Section 2 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">۱۸ میلیون واژه در شش ماه؛ یعنی چه سرعتی؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    یعنی تقریباً بین ده تا چهارده برابر سریع‌تر از روش سنتی: کاری که برای تیم انسانی ۵ تا ۷ سال زمان می‌برد، با AI و ابزار اختصاصی در کمتر از شش ماه به گزارش عملی رسید. هوخل می‌گوید این تغییرات سالانه حدود ۵ میلیون ساعت برای مردم نیویورک صرفه‌جویی می‌کند — ساعتی که الان صرف طی‌کردن تشریفات مندرس می‌شود. برای درک مقیاس، آزمایشگاه استنفورد همین روش را سال ۲۰۲۵ روی حدود ۶۰ میلیون واژه از کدهای حقوقی سان‌فرانسیسکو هم آزموده بود.
+  </p>
+  <p>
+    مقایسه کنید: اگر یک کارمند تمام‌وقت فقط همین ۱۸ میلیون واژه را می‌خواند — بدون تحلیل و جلسه — با سرعتی خوش‌بینانه سال‌ها طول می‌کشید. اما نکتهٔ واقعی این عدد «سرعت» نیست؛ این است که پیش از AI، چنین بازبینی‌هایی اساساً انجام نمی‌شد: هزینه‌اش از منفعتش بیشتر بود و نتیجه‌اش همین می‌شد که قوانین دهه‌های ۱۹۵۰ در کنار دنیای ۲۰۲۶ به حیاتشان ادامه می‌دادند.
+  </p>
+
+  <!-- Section 3 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">«لجن سیاست‌گذاری» چیست و چه شکلی دارد؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    «لجن سیاست‌گذاری» (Policy Sludge) اصطلاحی است که دانیل هو، استاد حقوق و علوم کامپیوتر دانشگاه استنفورد و مدیر آزمایشگاه Regulation, Evaluation and Governance، برای انباشت قوانین قدیمی و تکراری به کار می‌برد — قواعدی که کارکرد دولت را گِر می‌گیرند. مثال‌های واقعی این گزارش گویاست: الزام حضوری برای اعتراض به جریمهٔ پارکینگ در پردیس‌های SUNY، قوانینی که مکاتبه با نهادهای ایالتی را فقط با نامه، تلفن، تلگراف یا تلگراف‌نگار (Telegram) مجاز می‌دانستند، و چهار عوارض جداگانهٔ ۲۵ دلاری برای یک بستنی‌فروش سیار.
+  </p>
+  <p>
+    توضیح هو ظریف است: بعضی قوانین عملاً مرده‌اند و کسی دیگر از آن‌ها استفاده نمی‌کند، اما بعضی از یک دورۀ دیگر می‌آیند و هنوز به‌طور واقعی اجرا می‌شوند — و همین‌ها وقت و منابع زیادی مصرف می‌کنند. یعنی «لجن» فقط کاغذبازی نیست؛ مالیاتی پنهان روی وقت شهروندان و کارمندان است.
+  </p>
+
+  <!-- Section 4 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چه ابزاری به کار رفت و چرا فقط یک «Ctrl+F غول‌پیکر» نبود؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    ایالت از Claude Code شرکت Anthropic استفاده کرد و تیم دانیل هو ابزار اختصاصی STARA (دستیار پژوهش قانونی) را در <a href="https://reglab.stanford.edu/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">آزمایشگاه Regulation, Evaluation and Governance دانشگاه استنفورد</a> ساخت — ابزاری که اصول پایهٔ متن‌های قانونی مثل اصطلاحات فنی، ارجاعات متقابل و بافت را روی هر مدلی اعمال می‌کند. آتارو گوپتا، همکار ارشد Recoding America — سازمان نفع‌عمومی‌ای که دولت‌های فدرال، ایالتی و محلی را در ساده‌سازی همراهی می‌کند — هشدار می‌دهد: «نمی‌توانید هزاران صفحه را به Claude یا ChatGPT بدهید و بگویید همهٔ موارد را پیدا کن؛ این فقط یک Ctrl+F ابرقدرت‌گیر نیست. متن حقوقی پیچیده است.»
+  </p>
+  <p>
+    این بخش برای هر سازمانی که به «آتوماسیون اسناد» فکر می‌کند درس دارد: کیفیت خروجی AI در بازبینی متن‌های حساس، به طراحی ابزار بستگی دارد نه فقط به قدرت مدل. STARA پیش‌تر سال ۲۰۲۵ با دفتر وکیل شهر سان‌فرانسیسکو روی ۶۰ میلیون واژه آزموده شده بود؛ یعنی روش تکرارشدنی است، نه یک شانس یک‌باره. اگر سازمان شما هم بخواهد اسناد و فرایندهایش را با هوش مصنوعی بازبینی کند، همین نکتۀ طراحی، تفاوت بین «جست‌وجوی سطحی» و «تحلیل قابل‌اعتماد» را می‌سازد.
+  </p>
+
+  <!-- Section 5 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">نقش انسان‌ها در این پروژه کجا بود؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    همه‌جا. پیش از شروع، پورتال نظرسنجی‌ای حدود ۴٬۰۰۰ پیشنهاد از نهادهای دولتی و شهروندان سراسر ایالت جمع‌آوری کرد تا تیم‌ها بدانند کدام مقررات‌ها را هدف بگیرند. بعد از آن‌که مدل مقررات‌های مشکل‌دار را پیدا کرد، فهرست‌ها به خود نهادها و کارکنان دولت رفت تا بازخورد بدهند. گوپتا جمع‌بندی می‌کند: «در هر تک‌گام، انسان در حلقه بود.» او حتی می‌گوید می‌شود از AI خواست برای هر یافته، موافق و مخالف بنویسد، اما همهٔ این‌ها در نهایت «حدس‌زنی مجهز» است؛ رفتن سراغ عمل، تشخیص واقعی است.
+  </p>
+  <!-- Section 6 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">تفاوت نیویورک با تجربهٔ جنجالی DOGE چیست؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    شفافیت و روش. سال گذشته تیم «وزارت بهره‌وری دولت» (DOGE) که الون ماسک راه‌اندازی کرده بود، برای شناسایی سیاست‌های قابل‌حذف در وزارت مسکن و توسعهٔ شهری (HUD) ابزاری ساخت که طراحش دانشجوی کارشناسی بدون تجربهٔ دولتی بود، روش آموزش مدل اعلام نشد و کارکنان می‌گفتند برای هر سیاستی که AI علامت می‌زد باید وجودش را توجیه می‌کردند. هوخل مقایسه را رد می‌کند: «میان منظرۀ ضدیت با اصل دولت که DOGE ایجاد کرد و تحلیل ما، هیچ شباهتی نمی‌بینم. ما معتقدیم دولت در زندگی مردم مهم است.»
+  </p>
+  <p>
+    درس این مقایسه برای سازمان‌ها روشن است: تفاوت بین پروژهٔ موفق AI و پروژهٔ شکست‌خورده، معمولاً مدل گران‌تر نیست؛ حاکمیت داده، شفافیت روش و بازخورد گرفتن از کسانی است که فرایندها را در عمل اجرا می‌کنند. نیویورک دقیقاً همین سه چیز را داشت که DOGE نداشت.
+  </p>
+
+  <!-- Section 7 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">بعدش چه می‌شود و درس آن برای سازمان‌ها چیست؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    گام بعدی نیویورک، بازبینی با همان روش برای هیئت‌ها و کمیسیون‌هایی است که از کار افتاده‌اند؛ و هوخل که از سال آینده مسئول سیاست ملی ائتلاف فرمانداران دموکرات می‌شود، قول داده در جلسۀ فوریه همین الگو را به بقیهٔ فرمانداران بدهد: «می‌خواهم به آن‌ها الگویمان را بدهم و نشان بدهم چطور می‌شود دولت را ساده کرد و کمی اعتماد به آن را برگرداند.» پیام عملی برای مدیران: هر سازمانی «لجن فرایندی» خودش را دارد — آیین‌نامه‌ها، فرم‌ها و چک‌لیست‌های مندرسی که دیگر کسی جسارت پرسیدن «چرا» را درباره‌شان ندارد.
+  </p>
+  <p>
+    اگر بخواهیم فقط یک چیز از این گزارش یاد بگیریم، این است: هوش مصنوعی وقتی ارزش می‌سازد که با سه چیز همراه شود — روش طراحی‌شده برای دامنهٔ خاص (مثل STARA)، انسان در حلقه در هر گام، و شفافیت کامل دربارهٔ روش. این دقیقاً همان رویکردی است که ما در <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">پروژه‌های هوش مصنوعی سازمانی</a> و <a href="/fa/blog/ai-business-transformation-2027" class="text-indigo-700 underline font-semibold">تحول سازمانی با AI</a> هم دنبال می‌کنیم.
+  </p>
+
+  <!-- Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: بازبینی سنتی، تجربهٔ DOGE و مدل نیویورک</h2>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 text-right">وجه مقایسه</th>
+          <th class="p-3 text-right">بازبینی سنتی (نیروی انسانی)</th>
+          <th class="p-3 text-right">تجربهٔ DOGE در HUD</th>
+          <th class="p-3 text-right">مدل نیویورک (Regulatory Reset)</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">زمان</td>
+          <td class="p-3">۵ تا ۷ سال برای ۱۸ میلیون واژه</td>
+          <td class="p-3">سریع اما بدون فرایند اعلام‌شده</td>
+          <td class="p-3">کمتر از ۶ ماه، از دستور تا گزارش</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">سازوکار تحلیل</td>
+          <td class="p-3">مطالعهٔ دستی متن‌های حقوقی</td>
+          <td class="p-3">ابزار داخلی با روش آموزش نامشخص</td>
+          <td class="p-3">Claude Code + ابزار اختصاصی STARA (اصول متن حقوقی)</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">نقش انسان</td>
+          <td class="p-3">همه‌کاره؛ محدود به ظرفیت تیم</td>
+          <td class="p-3">کارکنان مجبور به توجیه هر سیاستِ علامت‌خورده</td>
+          <td class="p-3">انسان در حلقه در هر گام + ۴٬۰۰۰ پیشنهاد مردمی</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">شفافیت روش</td>
+          <td class="p-3">بالا اما کند</td>
+          <td class="p-3">پایین؛ جزئیات مدل هرگز اعلام نشد</td>
+          <td class="p-3">بالا؛ گزارش عمومی + همکاری دانشگاه استنفورد</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">نتیجه</td>
+          <td class="p-3">معمولاً انجام نمی‌شود (هزینه > منفعت)</td>
+          <td class="p-3">جنجال و بی‌اعتمادی کارکنان</td>
+          <td class="p-3">۵۱۶ قانون و ۱۴۵ عوارض برای حذف/اصلاح؛ ~۵ میلیون ساعت صرفه‌جویی سالانه</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    خلاصهٔ جدول: تفاوت مدل نیویورک با روش سنتی، «سرعت و امکان‌پذیریِ» بازبینی است و تفاوتش با تجربهٔ DOGE، «شفافیت و انسان‌درحلقه‌بودن». هیچ‌کدام از این سه به‌تنهایی کافی نیست؛ ترکیب‌شان بود که نتیجهٔ قابل‌دفاع ساخت.
+  </p>
+
+  <!-- CTA 2 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید فرایندها و اسناد سازمان‌تان را با روش درستِ «انسان در حلقه» بازبینی کنید؟ مشاورهٔ رایگان بگیرید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+  <!-- Pitfalls -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پنج اشتباه رایج در خواندن این خبر</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۱. تصور اینکه AI جای تصمیم‌گیر را گرفته است</p>
+      <p>هوش مصنوعی فقط یافته‌ها را پیشنهاد داد؛ تصمیم‌ها پس از بازخورد نهادها و کارکنان گرفته شد. خودِ تیم پروژه هم می‌گوید خروجی مدل بدون راستی‌آزمایی «حدس‌زنی مجهز» است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۲. فرض کردن اینکه این کار را هر کسی با ChatGPT می‌کند</p>
+      <p>متن حقوقی پیچیده است؛ بدون ابزار طراحی‌شده برای اصول متن‌های قانونی (مثل STARA) و بدون توجه به اصطلاحات فنی و ارجاعات متقابل، خروجی مطمئنی نمی‌گیرید.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۳. مقایسهٔ سطحی با هر «خودکارسازی دولت» دیگر</p>
+      <p>تفاوت اصلی با تجربهٔ DOGE در HUD، روش بود: شفافیت، مشارکت دانشگاه، و بازخورد نهادها. بدون این‌ها همان ابزار به بی‌اعتمادی و جنجال می‌رسد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۴. نادیده‌گرفتن فاز شنیدن</p>
+      <p>پیش از هر تحلیل، ۴٬۰۰۰ پیشنهاد از نهادها و شهروندان جمع شد. بدون این فاز، AI دقیق‌ترین تحلیل‌ها را هم روی مسیر اشتباه اجرا می‌کند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
+      <p class="font-bold text-slate-900 mb-2">۵. فکر کردن این ماجرا فقط به دولت‌ها مربوط است</p>
+      <p>شرکت‌ها هم «لجن فرایندی» دارند: آیین‌نامه‌های مندرس، فرم‌های تکراری و چک‌لیست‌های بی‌فایده. درس نیویورک برای هر سازمان بزرگی قابل اجراست — از بازبینی فرایندها تا مستندسازی.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Q&As -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار (جست‌وجوی صوتی)</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">نیویورک با هوش مصنوعی دقیقاً چه کاری انجام داد؟</p>
+      <p>حدود ۱۸ میلیون واژه از قوانین و مقررات ایالتی را در کمتر از شش ماه بازبینی کرد و ۵۱۶ قانون و ۱۴۵ عوارض را برای حذف یا اصلاح شناسایی کرد — کاری که برای تیم انسانی ۵ تا ۷ سال برآورد می‌شد.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">ایالت نیویورک از کدام مدل هوش مصنوعی استفاده کرد؟</p>
+      <p>از Claude Code شرکت Anthropic و ابزار اختصاصی STARA ساختهٔ آزمایشگاه Regulation, Evaluation and Governance دانشگاه استنفورد — ابزاری که اصول متن‌های حقوقی مثل اصطلاحات فنی و ارجاعات متقابل را روی خروجی مدل اعمال می‌کند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">«لجن سیاست‌گذاری» یعنی چه؟</p>
+      <p>انباشت قوانین قدیمی، تکراری یا دست‌وپاگیری که کار دولت را کند می‌کنند؛ مثل الزام حضوری برای اعتراض به جریمهٔ پارکینگ یا چهار عوارض جداگانهٔ ۲۵ دلاری برای بستنی‌فروشی سیار.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">این پروژه چقدر برای مردم صرفه‌جویی می‌کند؟</p>
+      <p>دفتر فرماندار هوخل برآورد می‌کند تغییرات حدود ۵ میلیون ساعت در سال برای مردم نیویورک صرفه‌جویی کند؛ زمانی که قبلاً صرف تشریفات مندرس می‌شد.</p>
+    </div>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">برای طراحی پروژهٔ هوش مصنوعی با روش «انسان در حلقه» برای سازمان خود، با ما صحبت کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">پروژهٔ «بازنشانی مقررات» نیویورک چه نتایجی داشت؟</p>
+      <p>شناسایی ۵۱۶ قانون و ۱۴۵ عوارض برای حذف یا اصلاح از میان حدود ۱۸ میلیون واژه مقررات، در کمتر از شش ماه؛ با برآورد ۵ میلیون ساعت صرفه‌جویی سالانه برای مردم ایالت.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا هوش مصنوعی قوانین را خودش حذف کرد؟</p>
+      <p>نه؛ AI فقط قواعد مشکوک به کهنگی یا تکراری بودن را پیدا کرد. هر یافته پیش از تصمیم به نهادها و کارکنان دولت رفت تا بازخورد بدهند — انسان در هر گامِ حلقه بود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آزمایشگاه استنفورد چه نقشی داشت؟</p>
+      <p>دانیل هو، استاد حقوق و علوم کامپیوتر استنفورد، ابزار STARA را ساخت که اصول متن‌های قانونی (اصطلاحات فنی، ارجاعات متقابل و بافت) را روی خروجی هر مدل اعمال می‌کند؛ همان ابزاری که سال ۲۰۲۵ روی ۶۰ میلیون واژهٔ سان‌فرانسیسکو هم آزموده شده بود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">این پروژه چه تفاوتی با تجربهٔ DOGE در وزارت مسکن آمریکا داشت؟</p>
+      <p>در DOGE-HUD ابزار را یک دانشجوی کارشناسی ساخت، روش آموزش مدل اعلام نشد و کارکنان برای توجیه سیاست‌های علامت‌خورده فشار می‌دیدند. در نیویورک روش شفاف بود، با دانشگاه و سازمان نفع‌عمومی همکاری شد و از ۴٬۰۰۰ پیشنهاد مردمی شروع شد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا سازمان‌های خصوصی هم می‌توانند همین کار را بکنند؟</p>
+      <p>بله؛ همان الگو قابل اجراست: شروع با شنیدن از کارکنان و مشتریان، ابزار یا روشِ تنظیم‌شده برای دامنهٔ سازمان، انسان در حلقه در هر گام و شفافیت دربارهٔ روش — از بازبینی آیین‌نامه‌ها تا ساده‌سازی فرایندهای داخلی.</p>
+    </div>
+  </div>
+
+  <!-- Author Box -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm mt-8">
+    <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
+    <p class="text-sm text-slate-700 leading-relaxed mt-3">
+      گروه تخصصی دیجی نورون با بیش از ۵ سال سابقه در پروژه‌های واقعی هوش مصنوعی — از صنایع نفت، آب و مدیریت شهری تا خرده‌فروشی بزرگ — مقالات و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌گیری آگاهانه در عصر هوش مصنوعی آماده می‌کند.
+    </p>
+    <div class="mt-5 p-4 bg-white/70 border border-indigo-200 rounded-xl">
+      <img src="/images/blog/diginoron-logo.png" alt="لوگوی گروه تخصصی دیجی نورون" class="w-full max-w-xs mx-auto rounded-lg" />
+    </div>
+  </div>
+
+</div>`,
+    category: "trends",
+    categoryName: "روندها و اخبار هوش مصنوعی",
+    author: {
+      name: "گروه تخصصی دیجی نورون",
+      role: "تیم پژوهش و توسعه دیجی نورون",
+      avatar: "/images/blog/diginoron-logo.png",
+    },
+    date: "۲۲ آذر ۱۴۰۵",
+    readTime: "۱۲ دقیقه",
+    image: "/images/blog/new-york-ai-policy-sludge.jpg",
+    featured: true,
+    tags: ["نیویورک", "هوش مصنوعی در دولت", "کتی هوخل", "لجن سیاست‌گذاری", "کلود کد", "اخبار فناوری"],
+    faq: [
+      {
+        question: "پروژهٔ «بازنشانی مقررات» نیویورک چه نتایجی داشت؟",
+        answer: "شناسایی ۵۱۶ قانون و ۱۴۵ عوارض برای حذف یا اصلاح از میان حدود ۱۸ میلیون واژه مقررات، در کمتر از شش ماه؛ با برآورد ۵ میلیون ساعت صرفه‌جویی سالانه برای مردم ایالت.",
+      },
+      {
+        question: "آیا هوش مصنوعی قوانین را خودش حذف کرد؟",
+        answer: "نه؛ AI فقط قواعد مشکوک به کهنگی یا تکراری بودن را پیدا کرد و هر یافته پیش از تصمیم به بازخورد نهادها و کارکنان دولت رسید — انسان در هر گام حلقه بود.",
+      },
+      {
+        question: "ایالت نیویورک از چه ابزارهایی استفاده کرد؟",
+        answer: "از Claude Code شرکت Anthropic و ابزار اختصاصی STARA ساختهٔ آزمایشگاه Regulation, Evaluation and Governance دانشگاه استنفورد؛ همان ابزاری که پیش‌تر روی ۶۰ میلیون واژهٔ سان‌فرانسیسکو آزموده شده بود.",
+      },
+      {
+        question: "«لجن سیاست‌گذاری» (Policy Sludge) یعنی چه؟",
+        answer: "انباشت قوانین قدیمی، تکراری یا دست‌وپاگیری که کار دولت را کند می‌کنند؛ مثل الزام حضوری برای اعتراض به جریمهٔ پارکینگ یا چهار عوارض جداگانهٔ ۲۵ دلاری برای بستنی‌فروشی سیار.",
+      },
+      {
+        question: "این پروژه چه تفاوتی با تجربهٔ DOGE داشت؟",
+        answer: "شفافیت و روش: در DOGE-HUD ابزار یک دانشجوی کارشناسی بود و روش اعلام نشد؛ در نیویورک همکاری دانشگاهی، ۴٬۰۰۰ پیشنهاد مردمی و انسان‌درحلقه در هر گام وجود داشت.",
+      },
+    ],
+  },
+
+  {
     id: "61",
     slug: "microsoft-ai-safety-law-model-halt",
     title: "مایکروسافت از کنگره خواستار قانون ایمنی AI و اختیار توقف مدل‌های خطرناک شد",

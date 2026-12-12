@@ -70,6 +70,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   post.slug === "ai-business-transformation-2027" ||
   post.slug === "edible-robot-disaster-food-delivery" ||
   post.slug === "microsoft-ai-safety-law-model-halt" ||
+  post.slug === "new-york-ai-policy-sludge" ||
       post.slug === "banks-block-ai-agents-open-banking" ||
       post.slug === "introducing-gemini-4-hydrogen" ||
       post.slug === "introducing-gemini-4-neon" ||
