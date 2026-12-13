@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog paths
   const blogPaths = BLOG_POSTS.map((post) => {
     const isPillar =
+      post.slug === "chatgpt-gpt63-astra-upgrade" ||
       post.slug === "ai-extinction-warnings-and-risks" ||
       post.slug === "smart-organization-ai-2026" ||
       post.slug === "executive-ai-training-for-managers" ||
