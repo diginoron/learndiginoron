@@ -84,6 +84,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       post.slug === "watch-duty-gemini-wildfire-alerts" ||
       post.slug === "meta-muse-charm-300-ai-gadget" ||
       post.slug === "google-fake-internet-chrome-ai-agents" ||
+      post.slug === "ai-jobs-microsoft-cautionary-tale" ||
       post.slug === "what-ai-cant-do-yet";
     return {
       path: `/blog/${post.slug}`,

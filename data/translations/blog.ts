@@ -66,6 +66,7 @@ import { chatGptGpt63AstraUpgradeTranslation } from "./blog/ChatGptGpt63AstraUpg
 import { googlePillowfortAiGameCreationTranslation } from "./blog/GooglePillowfortAiGameCreation";
 import { aiPhotoEditingFalseMemoryTranslation } from "./blog/AiPhotoEditingFalseMemory";
 import { geminiChromeAiSkillsBrowserAutomationTranslation } from "./blog/GeminiChromeAiSkillsBrowserAutomation";
+import { aiJobsMicrosoftCautionaryTaleTranslation } from "./blog/AiJobsMicrosoftCautionaryTale";
 
 export interface BlogTranslation {
   title: string;
@@ -144,6 +145,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "google-pillowfort-ai-game-creation": googlePillowfortAiGameCreationTranslation,
   "ai-photo-editing-false-memory": aiPhotoEditingFalseMemoryTranslation,
   "gemini-chrome-ai-skills-browser-automation": geminiChromeAiSkillsBrowserAutomationTranslation,
+  "ai-jobs-microsoft-cautionary-tale": aiJobsMicrosoftCautionaryTaleTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
