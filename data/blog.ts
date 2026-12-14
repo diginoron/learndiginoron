@@ -1,4 +1,4 @@
-export interface BlogPost {
+﻿export interface BlogPost {
   id: string;
   slug: string;
   title: string;
@@ -20,6 +20,352 @@ export interface BlogPost {
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "65",
+    slug: "nano-banana-3-ai-editing",
+    title: "نانو بانانا ۳ گوگل؛ دور جدید ویرایش تصویر با هوش مصنوعی",
+    excerpt: "مدل نانو بانانا ۳ گوگل امکان ویرایش لایه‌ای، سایه تطبیقی و متن در تصویر را می‌دهد؛ عکس را دوباره بسازید نه از صفر.",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <!-- Hero Answer -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>گوگل مدل «نانو بانانا ۳» (Nano Banana 3) را منتشر کرده؛ مدلِ تصویر که ویرایش لایه‌ای، تنظیم سایه تطبیقی، تغییر متن در تصویر و ذخیره‌سازی لایه‌های مجزا را از یک عکس واقع‌گرا انجام می‌دهد — نه تولید تصویر از الصفر.</strong> با این مدل می‌توان یک عکس را آپلود کرد، část‌های آن را جابجا یا حذف کرد، سایه‌ها را تطبیق داد و حتی متن جدیدی روی لایه در تصویر قرار داد. طبق گزارش <a href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">WIRED (۱۳ دسامبر ۲۰۲۶)</a>، نانو بانانا ۳ dimer است که tone و shadow را به صورت هوشمند تطبیق می‌دهد و زمینه‌های transparent (Sticker) می‌سازد؛ از طریق Gemini و Flow قابل دسترسی است و به کاربران شرکت گوگل會員 अधिक کوotas می‌دهد.
+    </p>
+  </div>
+
+  <!-- CTA 1 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا تیم خلاقانه شما نیاز به ویرایش سریع تصاویر و بنرهای تبلیغاتی دارد؟ با ما مشورت کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Section 1 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">نانو بانانا ۳ چیست و چه چیزی را تکرار می‌کند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    نانو بانانا ۳ مدلِ تولید و ویرایش تصویر گوگل است که روی «دقت و کنترل» تمرکز دارد. برخلاف مدل‌های قبلی که صرفاً تصویر از متن می‌ساختند (text-to-image)، این مدل روی تصویر موجود کار می‌کند: می‌توان سایه تطبیقی بزنید، لایه‌ها را جابجا کنید، قسمت‌ها را حذف کنید و متن جدید روی تصویر بنویسید — همه با افزودن لایه جدید نه بازنویسی کل تصویر.
+  </p>
+  <p>
+    قدرت این مدل در این است که نه تنها تصویر جدید تولید می‌کند، بلکه روی عکس آپلود شده تغییرات می‌آورد که واقعی به نظر می‌رسد. مثلاً می‌توان یک عکس در کف کار را آپلود کرد، سایه‌ها را تغییر داد و آن را روی بنر تبلیغاتی قرار داد بدون نیاز به فتوشاپ یا متخصص گرافیک. این یعنی هزینه و زمان ویرایش تصویر برای سازمان‌ها کمتر می‌شود.
+  </p>
+  <!-- Section 2 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">نانو بانانا ۳ در برابر ابزارهای قبلی ویرایش تصویر</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    نانو بانانا ۳ روی «ویرایش» تمرکز دارد نه «تولید از صفر». یعنی شما یک عکس واقع‌گرا را دارید و قسمت‌هایی از آن را تغییر می‌دهید، نه اینکه مدل از ابتدا یک تصویر بسازد. برای سازمان‌هایی که قبلاً بنر، عکس محصول، عکس ομάδα یا تصاویر تیم دارند، این یعنی بازسازی نیست بلکه به‌روزرسانی و شخصی‌سازی است.
+  </p>
+  <p>
+    برای مثال، یک عکس مناسبی دارید اما سایه ناهماهنگ است، یا یک بنر تبلیغاتی دارید و می‌خواهید تاریخ یا قیمت روی آن را تغییر دهید. با نانو بانانا ۳ این کار در دقایقی انجام می‌شود و نیاز به متخصص گرافیک یا بازطراحی کامل تصویر نیست.
+  </p>
+
+  <!-- Section 3 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">قابلیت‌های کلیدی نانو بانانا ۳</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    این مدل چهار قابلیت اصلی دارد: (۱) ویرایش لایه‌ای — می‌توان část‌های یک تصویر را جابجا، حذف یا افزود کرد بدون بازنویسی کل تصویر؛ (۲) سایه تطبیقی — سایه‌ها بر اساس نور محیط تصویر تنظیم می‌شوند؛ (۳) تغییر متن در تصویر — می‌توان متن موجود را جایگزین کرد یا متن جدیدی اضافه کرد؛ (۴) ذخیره‌سازی لایه‌های مجزا — لایه‌های مختلف تصویر را به صورت جداگانه نگه‌داری کنید.
+  </p>
+  <p>
+    این چهار قابلیت به خدمت خلاقان، دیزاینرها، بازاریابان و کارکنان سازمانی کمک می‌کند تا تصاویر را در مدت زمانی کوتاه‌تر و با هزینه کمتر آماده‌سازی کنند. برای دigiNoron، این یعنی مشتریانمان می‌توانند محتوای بوم‌تر و شخصی‌تر بسازند بدونneed به ابزارهای سنگین و گران‌قیمت.
+  </p>
+
+  <!-- Section 4 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">دسترسی و استفاده از نانو بانانا ۳</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    نانو بانانا ۳ از طریق Gemini، چت‌بات گوگل، و Flow، فضای خلاقانه گوگل قابل دسترسی است. کاربران رایگان به تعداد محدودی از تولیدات دسترسی دارند و مشترکین پلان‌های گوگل کووتا و ویژگی‌های بیشتر دارند. Reece Rogers، نویسنده Віред، از نسخه دسکتاپ Flow برای تست‌های خود استفاده کرد.
+  </p>
+  <p>
+    مدل برای diffusion است نه fermentative — یعنی روی تصویر موجود کار می‌کند نه تصویر جدید از هیچی. این تفاوت مهم است چون برای کارهای سازمانی معمولاً می‌خواهید تصویر موجود را بهبود بخشید نه از ابتدا بسازید. برای 신규 کاربران، راه‌اندازی ساده است و نیاز به دانش فنی ندارد.
+  </p>
+</div>`,
+    category: "trends",
+    categoryName: "روندها و اخبار AI",
+    author: {
+      name: "گروه تخصصی دیجی نورون",
+      role: "تیم پژوهش و توسعه دیجی نورون",
+      avatar: "/images/blog/diginoron-logo.png",
+    },
+    date: "۲۳ آذر ۱۴۰۵",
+    readTime: "۱۲ دقیقه",
+    image: "/images/blog/nano-banana-3-image-model.jpg",
+    featured: true,
+    tags: ["نانو بانانا ۳", "ویرایش تصویر AI", "گوگل Gemini", "هوش مصنوعی-generative", "طراحی گرافیک", "تولید تصویر"],
+    faq: [],
+  },
+  {
+    id: "64",
+    slug: "google-pillowfort-ai-game-creation",
+    title: "گوگل پیلوَفورت: بسازید، تغییر دهید و بازی‌های ویدیویی سبک را بدون کدنویسی خروجی بگیرید",
+    excerpt: "گوگل ابزار جدید پیلوَفورت را معرفی کرد که ایده‌ها و اسکِچ‌ها را به بازی‌های قابل‌عبور، قابل‌ریمیکس و قابل‌صادرات تبدیل می‌کند — بدون نیاز به نوشتن حتی یک خط کد؛ دسترسی در حال حاضر محدود است.",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <!-- Hero Answer -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>گوگل «پیلوَفورت» (Pillowfort) را منتشر کرده: یک ابزار آزمایشیِ هوش مصنوعی که ایده‌ها، توصیف‌های متنی و اسکِچ‌های دستی را در ثانیه‌ها به بازی‌های ویدیوییِ سبک، قابل‌عبور و قابل‌ریمیکس تبدیل می‌کند — بدون اینکه کاربر نیاز به دانش برنامه‌نویسی داشته باشد.</strong> برخلاف موتورهای بازی‌سازی سنتی که منحنی یادگیری د دارند، پیلوَفورت از مدل‌های مولد گوگل (شامل جمینای ۴) استفاده می‌کند تا مکانیک،Assets، سطح‌بندی و منطق بازی را از توضیحات زبان طبیعی بسازد. طبق گزارش <a href="https://www.digitaltrends.com/cool-tech/google-pillowfort-lets-you-create-tweak-and-remix-lightweight-video-games-without-writing-code/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Digital Trends (۳ دسامبر ۲۰۲۶)</a>، شیخار مِهرترا می‌نویسد: «پیلوَفورت ایده‌ها را به نمونه‌های اولیهِ بازی‌پذیر تبدیل می‌کند که می‌توانید کنترل کنید، ریمیکس کنید و صادر کنید.» دسترسی در حال حاضر به‌صورت محدود و به دعوت ارائه شده است.
+    </p>
+  </div>
+
+  <!-- CTA 1 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا کودک یا نوجوان شما می‌خواهد بازی‌های خود را با هوش مصنوعی بسازد؟ در دوره‌های تخصصی ما ثبت‌نام کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Section 1 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پیلوَفورت دقیقاً چیست و چه تفاوتی با موتورهای بازی‌سازی دارد؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    پیلوَفورت یک ابزارِ «متن‌به‌بازی» (Text-to-Game) مبتنی بر هوش مصنوعی مولد است که توسط گوگل توسعه یافته. در حالی که یونیتی (Unity)، گودوت (Godot) یا آنریل (Unreal) نیاز به ماه‌ها یادگیری کدنویسی، فیزیک، رندرینگ و طراحی سطح دارند، پیلوَفورت این لایه‌های فنی را مخفی می‌کند: شما توضیح می‌دهید «یک پلتفرمر دو بعدی با مکانیک دوپرش، موانع متحرک و سکۀ طلایی می‌خوام» و ابزار در لحظه یک نمونه اولیهِ بازی‌پذیر تولید می‌کند.
+  </p>
+  <p>
+    تفاوت اصلی در «لایه انتزاع» است: موتورهای سنتی ابزارهای ساخت هستند (شما هر جزئیات را کنترل می‌کنید)، پیلوَفورت یک «همکار خلاق» است (شما هدف را بیان می‌کنید، AI اجرا را بر عهده می‌گیرد). این برای کودکان، نوجوانان، معلمان و طراحانِ غیرفنی بازی می‌کند که می‌خواهند ایده را در دقیقه‌ها نه ماه‌ها تست کنند.
+  </p>
+
+  <!-- Section 2 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جمینای ۴ چگونه موتورِ خلاقیتِ پیلوَفورت را تغذیه می‌کند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    پیلوَفورت بر روی زیرساخت مدل‌های چندرسانه‌ای گوگل — به‌ویژه جمینای ۴ — ساخته شده. این مدل‌ها هم متن، هم تصویر و هم کد را درک و تولید می‌کنند. وقتی شما یک اسکِچ کاغذی را آپلود می‌کنید یا می‌نویسید «فضانوردی که با تیرهای یخ‌زده دشمن را می‌ستیزد»، جمینای ۴: (۱) صحنه را تجسم می‌کند و Assets دوبعدی/سه‌بعدی ساده تولید می‌کند، (۲) منطق بازی (حرکت، برخورد، امتیاز) را به کد/javascript تبدیل می‌کند، (۳) سطح‌بندی (Level Design) را با توازن چالش/مکافأت می‌سازد.
+  </p>
+  <p>
+    برخلاف ابزارهای «کدنویسی به کمک AI» مثل GitHub Copilot که همچنان نیاز به دانش برنامه‌نویسی دارند، پیلوَفورت خروجی نهایی را مستقیماً در یک محیط مرورگر‌محور (Browser-based runtime) اجرا می‌کند — کاربر بلافاصله بازی را می‌تواند تست، تغییر و به اشتراک بگذارد.
+  </p>
+
+  <!-- Section 3 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چهار قابلیت کلیدی: بساز، قيادة کن، ریمیکس کن، صادر کن</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    گردش کار (Workflow) پیلوَفورت در چهار مرحله خلاصه می‌شود: <strong>بساز</strong> (ایده/اسکِچ → بازی‌پذیر در ثانیه‌ها)، <strong>قيادة کن</strong> (بازی را در مرورگر chơi کنید، کنترل‌های لمسی/صفحه‌کلید تست کنید)، <strong>ریمیکس کن</strong> (با دستور زبان طبیعی تغییر دهید: «敵 را سریع‌تر کن»، «موسیقی ترسناک اضافه کن»، «مکانیک پرشِ دیواری اضافه کن»)، <strong>صادر کن</strong> (فایل پروژه را دانلود کنید یا لینک اشتراک‌گذاری بسازید).
+  </p>
+  <p>
+    قابلیت «ریمیکس» قدرتمندترین بخش است: شما کد را نمی‌بینید، ولی رفتار بازی را با گفتار طبیعی تغییر می‌دهید. برای کودکان و نوجوانان این یعنی تمرکز روی «طراحی تجربه» به جای «سینتکس کد» — دقیقاً فلسفه آموزشی دیجی‌نورون در <a href="/fa/services/kids-and-teens" class="text-indigo-700 underline font-semibold">دوره‌های هوش مصنوعی برای کودکان و نوجوانان</a>.
+  </p>
+
+  <!-- Section 4 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مقایسه: پیلوَفورت در برابر ابزارهای_No-code/low-code موجود</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    ابزارهایی مثل Construct، GDevelop، Buildbox یا Core Games هم «بدون کد» هستند، اما همه بر پایه «رویدادها و فعالیت‌ها» (Event Sheets) کار می‌کنند: شما همچنان باید منطق را با بلوک‌های بصری یا جداول رویداد برنامه‌ریزی کنید. پیلوَفورت این لایه را هم حذف می‌کند — منطق از زبان طبیعی استنتاج می‌شود.
+  </p>
+  <p>
+    تفاوت حیاتی: ابزارهای سنتی_no-code خروجی «پروژه کامل» می‌دهند که بعداً در موتور اصلی قابل‌توسعه است؛ پیلوَفورت خروجی «نمونه اولیه سریع» می‌دهد که برای یادگیری، پروتوتایپینگ و خلاقیت آنی طراحی شده. هر دو جای خود را دارند: پیلوَفورت برای «ایده از ۰ تا ۱ در ۶۰ ثانیه»، ابزارهای سنتی برای «از ۱ تا ۱۰۰ با کنترل کامل».
+  </p>
+
+  <!-- Section 5 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">محدودیت‌های فعلی: دسترسی محدود، بازی‌های سبک، کنترل جزئی کمتر</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    پیلوَفورت در حال حاضر در fase آزمایشی (Experimental) است و دسترسی تنها از طریق دعوت (Waitlist) ممکن است. بازی‌های تولیدشده «سبک» (Lightweight) هستند: گرافیک ساده، مکانیک‌های پایه، حجم فایل کم — مناسب برای موبایل وب و پلتفرم‌های پیام‌رسانی، نه برای بازی‌های AAA یا کنسول. کنترل جزئی روی فیزیک، رندرینگ، بهینه‌سازی حافظه و معماری کد وجود ندارد؛ اگر نیاز به تنظیم دقیق Gravitational Constant دارید، پیلوَفورت ابزار شما نیست.
+  </p>
+  <p>
+    نکته مهم برای والدین و معلمان: محتوای تولیدشده توسط AI ممکن است گاهی نامتعادل، تکراری یا با باگ‌های منطقی باشد. پیلوَفورت ابزاری برای «شروع سریع» است، نه جایگزینِ یادگیری اصول طراحی بازی. ما در <a href="/fa/services/kids-and-teens" class="text-indigo-700 underline font-semibold">دوره‌های طراحی بازی با AI</a> به کودکان یاد می‌دهیم چگونه از این ابزارها به‌عنوان نقطه شروع استفاده کنند و سپس با منطق برنامه‌نویسی عمیق‌تر شوند.
+  </p>
+
+  <!-- Section 6 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چرا پیلوَفورت برای آموزش کودکان و نوجوانان نقطه عطف است؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    تحقیقات نشان می‌دهد که بزرگترین مانع ورود کودکان به برنامه‌نویسی، «سینتکس و انتزاع» است — نه منطق. پیلوَفورت منطق را از سینتکس جدا می‌کند: کودک می‌تواند روی «چالش، انتخاب، نتیجه» تمرکز کند (فکر کردن سیستماتیک) بدون اینکه با علامت‌نگاری، تورفتگی، خطاهای کامپایلر مبارزه کند. این با رویکرد «Constructionism» سی‌مور پپرآی (سازماندهنده LOGO) هم‌صداست: یادگیری با ساختن، نه با حفظ کردن.
+  </p>
+  <p>
+    برای مدارس و موسسات آموزشی: پیلوَفورت می‌تواند در جلسه‌های ۴۵ دقیقه‌ای یک «جیم‌جیم» (Game Jam) را امکان‌پذیر کند — هر دانش‌آموزی یک بازی کوچک می‌سازد، ریمیکس می‌کند و با کلاس به اشتراک می‌گذارد. هزینه infrastructural تقریبا صفر (مرورگر کافی است) و منحنی یادگیری دقیقه‌ها است نه هفته‌ها.
+  </p>
+
+  <!-- Section 7 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">آینده: از نمونه اولیه تا انتشار در استورهای موبایل</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    گوگل نقشه‌راه رسمی منتشر نکرده، اما جهت روشن است: ادغام با Firebase برای ذخیره‌سازی ابری، خروجی مستقیم به PWA (Progressive Web App) برای نصب روی گوشی، و احتمالا صادرات به فرمت‌های Unity/Godot برای توسعه حرفه‌ای. اگر پیلوَفورت مسیر «از ایده تا استور اپل/گوگل پلی» را به چند ساعت کاهش دهد، یک موج نوین از «توسعه‌دهندگان جوان» را می‌بیند که بازی می‌سازند، نه فقط بازی می‌کنند.
+  </p>
+  <p>
+    پیام برای مدیران آموزش و والدین: فرصت را غنیمت بشمارید. ابزارهایی مثل پیلوَفورت، نشان می‌دهند که «سازماندهی افکار به کد اجرایی» دیگر مانع ورود نیست. مهارت آینده «Prompt Engineering برای بازی» نیست — مهارت آینده «طراحی تجربه، تکرار سریع و تفکر سیستمی» است. همین مهارت‌هایی که در <a href="/fa/services/kids-and-teens" class="text-indigo-700 underline font-semibold">برنامه‌های آموزشی دیجی‌نورون</a> محوری هستند.
+  </p>
+
+  <!-- Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: پیلوَفورت در برابر ابزارهای ساخت بازی رایج</h2>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 text-right">ویژگی</th>
+          <th class="p-3 text-right">پیلوَفورت (Google)</th>
+          <th class="p-3 text-right">Construct / GDevelop</th>
+          <th class="p-3 text-right">Unity / Godot (کدنویسی)</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">نوع رابط</td>
+          <td class="p-3">زبان طبیعی + اسکِچ (Text/Sketch-to-Game)</td>
+          <td class="p-3">بلوک‌های بصری / رویدادها (Visual Scripting)</td>
+          <td class="p-3">کد کامل (C#, GDScript, C++)</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">زمان تا بازی‌پذیر اول</td>
+          <td class="p-3">ثانیه‌ها تا دقیقه‌ها</td>
+          <td class="p-3">ساعت‌ها تا روزها</td>
+          <td class="p-3">روزها تا هفته‌ها</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">منحنی یادگیری</td>
+          <td class="p-3">بسیار thấp (دقیقه‌ها)</td>
+          <td class="p-3">متوسط (ساعت‌ها)</td>
+          <td class="p-3">بالا (ماه‌ها)</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">کنترل جزئی روی منطق/فیزیک</td>
+          <td class="p-3">محدود (از طریق زبان طبیعی)</td>
+          <td class="p-3">بالا (رویدادها/متغیرها)</td>
+          <td class="p-3">کامل (دسترسی کامل به کد)</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">خروجی و انتشار</td>
+          <td class="p-3">لینک اشتراک‌گذاری، PWA (پیش‌بینی شده)</td>
+          <td class="p-3">HTML5، APK، IPA، Desktop</td>
+          <td class="p-3">همه پلتفرم‌ها (Consoles، Mobile، PC، Web)</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">مناسب برای</td>
+          <td class="p-3">پروتوتایپینگ سریع، آموزش کودکان، جیم‌جیم‌های کلاس</td>
+          <td class="p-3">بازی‌های ایندی 2D، پروژه‌های متوسط</td>
+          <td class="p-3">بازی‌های تجاری، AAA، سیستم‌های پیچیده</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    خلاصه جدول: پیلوَفورت «رقیب» یونیتی یا گودوت نیست — «بازی‌گرِ ورودی» (Entry-point) است که مانعِ سینتکس را برداشته و میلیون‌ها کودک/نوجوان را به دنیای طراحی بازی دعوت می‌کند.
+  </p>
+
+  <!-- CTA 2 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید کودکتان از امروز بازی‌سازی با هوش مصنوعی را آغاز کند؟ مشاوره رایگان بگیرید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Pitfalls -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پنج اشتباه رایج در درک پیلوَفورت و ابزارهای بازی‌سازی با AI</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۱. فکر کردن پیلوَفورت جایگزین یادگیری برنامه‌نویسی است</p>
+      <p>پیلوَفورت «در آستانه» (On-ramp) است، نه مقصد. کودکان باید از ابزار AI به درک منطق، متغیرها، حلقه‌ها و شی‌گرایی پیش روند — ما در دوره‌ها این پل را می‌سازیم.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۲. انتظار بازی‌های پیچیده، چندلایه و بهینه از روز اول</p>
+      <p>خروجی فعلی «نمونه اولیه سبک» است. برای بازی تجاری نیاز به انتقال به موتور کامل و توسعه يدوی دارید. پیلوَفورت برای پروتوتایپینگ است، نه تولید نهایی.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۳. گمان اینکه «بدون کد» یعنی «بدون تفکر فنی»</p>
+      <p>طراحی بازی نیاز به تفکر سیستمی دارد: توازن چالش/مکافأت، economia، progression. AI کد می‌نویسد، شما «معماری تجربه» را طراحی می‌کنید — مهارتی که قابل‌انتقال است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۴. نادیده گرفتن محدودیت‌های دسترسی و حریم خصوصی</p>
+      <p>پیلوَفورت در انتظار‌لیست است و داده‌های کاربران (اسکِچ، پرامپت، رفتار بازی) روی سرورهای گوگل پردازش می‌شوند. برای محیط‌های مدرسه/کودک، سیاست‌های حفظ داده را بررسی کنید.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
+      <p class="font-bold text-slate-900 mb-2">۵. فکر کردن این فقط برای «بازی‌های ویدیویی» است</p>
+      <p>معماری «متن به تجربه تعاملی» قابل تعمیم به شبیه‌سازی‌های آموزشی، سناریوهای учебتی،プロتوタイپ‌های UX و داستان‌های تعاملی است. مهارت «ریمیکس با زبان طبیعی» فراتر از بازی کاربرد دارد.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Q&As -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار (جست‌وجوی صوتی)</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">گوگل پیلوَفورت چیست و چگونه کار می‌کند؟</p>
+      <p>پیلوَفورت ابزار آزمایشی گوگل است که از جمینای ۴ استفاده می‌کند تا ایده‌ها، متن و اسکِچ‌ها را در ثانیه‌ها به بازی‌های ویدیویی سبک، قابل‌عبور و قابل‌ریمیکس تبدیل کند — بدون نیاز به کدنویسی.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا پیلوَفورت برای کودکان مناسب است؟</p>
+      <p>بله. طراحی شده تا مانع سینتکس را بردارد و کودکان روی منطق بازی تمرکز کنند. محیط مرورگر‌محور، بدون نصب و با کنترل‌های ساده، برای سنین ۱۰+ ایده‌آل است (با نظارت والدین برای سنین پایین‌تر).</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چطور می‌توانم به پیلوَفورت دسترسی پیدا کنم؟</p>
+      <p>در حال حاضر دسترسی محدود و به دعوت است. می‌توانید در سایت رسمی گوگل Labs برای انتظار‌لیست (Waitlist) ثبت‌نام کنید. گوگل به تدریج دسترسی را گسترش می‌دهد.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">تفاوت پیلوَفورت با یوتیوب گیم‌بیlder یا کانسِتراکت چیست؟</p>
+      <p>ابزارهای_No-code سنتی (Construct، GDevelop) از بلوک‌های بصری/رویدادها استفاده می‌کنند — همچنان نیاز به منطق برنامه‌ریزی دارید. پیلوَفورت منطق را از زبان طبیعی استنتاج می‌کند: «دشمن‌ها سریع‌تر شوند» کافیست، بلوک‌ها را وصل نکنید.</p>
+    </div>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">برای ورود کودک‌تان به دنیای طراحی بازی با هوش مصنوعی، با تیم دیجی‌نورون تماس بگیرید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">پیلوَفورت چه زمانی به طور عمومی در دسترس خواهد بود؟</p>
+      <p>گوگل تاریخ دقیق انتشار عمومی اعلام نکرده. ابزار در فاز آزمایشی (Experimental) است و دسترسی از طریق انتظار‌لیست Labs گوگل امکان‌پذیر است. انتظار می‌رود در ماه‌های آینده به تدریج گسترش یابد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا بازی‌های ساخته‌شده با پیلو{F}ورت قابل فروش در استورهای اپلیکیشن هستند؟</p>
+      <p>در نسخه فعلی، خروجی اصلی لینک اشتراک‌گذاری و اجرای مرورگر است. گوگل احتمالا صادرات PWA و بسته‌بندی برای استورهای موبایل را در آینده اضافه می‌کند، اما فعلاً برای انتشار تجاری نیاز به انتقال پروژه به موتور کامل دارید.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چه نوع بازی‌هایی با پیلو{F}ورت ساخته می‌شود؟</p>
+      <p>بازی‌های دو‌بعدی سبک: پلتفرمر، شوتر ساده، پازل، رانر،点击器 (Clicker)، داستان‌های تعاملی. گرافیک از Assets تولیدشده‌ی AI ساده است، مناسب برای پروتوتایپ و یادگیری، نه بازی‌های ۳D پیچیده یا AAA.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا پیلو{F}ورت کد تولیدشده را نمایش می‌دهد تا بتوانم از آن یاد بگیرم؟</p>
+      <p>نسخه فعلی کد را مستقیماً نمایش نمی‌دهد (Black-box generation). با این حال، گوگل احتمالا گزینه «نمایش/صادرات کد» را برای اهداف آموزشی اضافه می‌کند. در دوره‌های ما، از این محدودیت به‌عنوان انگیزه برای یادگیری کدنویسی واقعی استفاده می‌کنیم.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چگونه می‌توانم کودکم را برای استفاده از پیلو{F}ورت و ابزارهای مشابه آماده کنم؟p>
+      <p>شجاعت برای آزمایش، صبر برای تکرار (Iteration) و تفکر سیستمی سه مهارت کلیدی‌اند. در <a href="/fa/services/kids-and-teens" class="text-indigo-700 underline font-semibold">دوره‌های هوش مصنوعی برای کودکان و نوجوانان دیجی‌نورون</a>، این مهارت‌ها را با پروژه‌های عملی، از پیلو{F}ورت تا کدنویسی پایتون و یونیتی، تدریجاً تقویت می‌کنیم.</p>
+    </div>
+  </div>
+
+  <!-- Author Box -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm mt-8">
+    <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
+    <p class="text-sm text-slate-700 leading-relaxed mt-3">
+      گروه تخصصی دیجی نورون با بیش از ۵ سال سابقه در پروژه‌های واقعی هوش مصنوعی — از صنایع نفت، آب و مدیریت شهری تا خرده‌فروشی بزرگ — مقالات و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌گیری آگاهانه در عصر هوش مصنوعی آماده می‌کند.
+    </p>
+    <div class="mt-5 p-4 bg-white/70 border border-indigo-200 rounded-xl">
+      <img src="/images/blog/diginoron-logo.png" alt="لوگوی گروه تخصصی دیجی نورون" class="w-full max-w-xs mx-auto rounded-lg" />
+    </div>
+  </div>
+
+</div>`,
+    category: "trends",
+    categoryName: "روندها و اخبار هوش مصنوعی",
+    author: {
+      name: "گروه تخصصی دیجی نورون",
+      role: "تیم پژوهش و توسعه دیجی نورون",
+      avatar: "/images/blog/diginoron-logo.png",
+    },
+    date: "۲۴ آذر ۱۴۰۵",
+    readTime: "۱۲ دقیقه",
+    image: "/images/blog/google-pillowfort.jpg",
+    featured: true,
+    tags: ["گوگل", "پیلوَفورت", "جمینای ۴", "ساخت بازی", "بدون کد", "هوش مصنوعی مولد"],
+    faq: [
+      {
+        question: "پیلو{F}ورت چه زمانی به طور عمومی در دسترس خواهد بود؟",
+        answer: "گوگل تاریخ دقیق انتشار عمومی اعلام نکرده. ابزار در فاز آزمایشی (Experimental) است و دسترسی از طریق انتظار‌لیست Labs گوگل امکان‌پذیر است. انتظار می‌رود در ماه‌های آینده به تدریج گسترش یابد."
+      },
+      {
+        question: "آیا بازی‌های ساخته‌شده با پیلو{F}ورت قابل فروش در استورهای اپلیکیشن هستند؟",
+        answer: "در نسخه فعلی، خروجی اصلی لینک اشتراک‌گذاری و اجرای مرورگر است. گوگل احتمالا صادرات PWA و بسته‌بندی برای استورهای موبایل را در آینده اضافه می‌کند، اما فعلاً برای انتشار تجاری نیاز به انتقال پروژه به موتور کامل دارید."
+      },
+      {
+        question: "چه نوع بازی‌هایی با پیلو{F}ورت ساخته می‌شود؟",
+        answer: "بازی‌های دو‌بعدی سبک: پلتفرمر، شوتر ساده، پازل، رانر، کلیکر (Clicker)، داستان‌های تعاملی. گرافیک از Assets تولیدشده‌ی AI ساده است، مناسب برای پروتوتایپ و یادگیری، نه بازی‌های ۳D پیچیده یا AAA."
+      },
+      {
+        question: "آیا پیلو{F}ورت کد تولیدشده را نمایش می‌دهد تا بتوانم از آن یاد بگیرم؟",
+        answer: "نسخه فعلی کد را مستقیماً نمایش نمی‌دهد (Black-box generation). با این حال، گوگل احتمالا گزینه «نمایش/صادرات کد» را برای اهداف آموزشی اضافه می‌کند. در دوره‌های ما، از این محدودیت به‌عنوان انگیزه برای یادگیری کدنویسی واقعی استفاده می‌کنیم."
+      },
+      {
+        question: "چگونه می‌توانم کودکم را برای استفاده از پیلو{F}ورت و ابزارهای مشابه آماده کنم؟",
+        answer: "شجاعت برای آزمایش، صبر برای تکرار (Iteration) و تفکر سیستمی سه مهارت کلیدی‌اند. در دوره‌های هوش مصنوعی برای کودکان و نوجوانان دیجی‌نورون، این مهارت‌ها را با پروژه‌های عملی، از پیلو{F}ورت تا کدنویسی پایتون و یونیتی، تدریجاً تقویت می‌کنیم."
+      },
+    ],
+  },
   {
     id: "63",
     slug: "chatgpt-gpt63-astra-upgrade",

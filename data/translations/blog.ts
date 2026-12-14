@@ -63,6 +63,7 @@ import { aiBusinessTransformation2027Translation } from "./blog/AiBusinessTransf
 import { edibleRobotDisasterFoodDeliveryTranslation } from "./blog/EdibleRobotDisasterFoodDelivery";
 import { newYorkAiPolicySludgeTranslation } from "./blog/NewYorkAiPolicySludge";
 import { chatGptGpt63AstraUpgradeTranslation } from "./blog/ChatGptGpt63AstraUpgrade";
+import { googlePillowfortAiGameCreationTranslation } from "./blog/GooglePillowfortAiGameCreation";
 
 export interface BlogTranslation {
   title: string;
@@ -138,9 +139,11 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "microsoft-ai-safety-law-model-halt": microsoftAiSafetyLawModelHaltTranslation,
   "new-york-ai-policy-sludge": newYorkAiPolicySludgeTranslation,
   "chatgpt-gpt63-astra-upgrade": chatGptGpt63AstraUpgradeTranslation,
+  "google-pillowfort-ai-game-creation": googlePillowfortAiGameCreationTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۲۴ آذر ۱۴۰۵": { en: "December 14, 2026", fa: "۲۴ آذر ۱۴۰۵", ar: "١٤ ديسمبر ٢٠٢٦" },
   "۲۳ آذر ۱۴۰۵": { en: "December 14, 2026", fa: "۲۳ آذر ۱۴۰۵", ar: "١٤ ديسمبر ٢٠٢٦" },
   "۲۲ آذر ۱۴۰۵": { en: "December 13, 2026", fa: "۲۲ آذر ۱۴۰۵", ar: "١٣ ديسمبر ٢٠٢٦" },
   "۲۱ آذر ۱۴۰۵": { en: "December 12, 2026", fa: "۲۱ آذر ۱۴۰۵", ar: "١٢ ديسمبر ٢٠٢٦" },
