@@ -65,6 +65,7 @@ import { newYorkAiPolicySludgeTranslation } from "./blog/NewYorkAiPolicySludge";
 import { chatGptGpt63AstraUpgradeTranslation } from "./blog/ChatGptGpt63AstraUpgrade";
 import { googlePillowfortAiGameCreationTranslation } from "./blog/GooglePillowfortAiGameCreation";
 import { aiPhotoEditingFalseMemoryTranslation } from "./blog/AiPhotoEditingFalseMemory";
+import { geminiChromeAiSkillsBrowserAutomationTranslation } from "./blog/GeminiChromeAiSkillsBrowserAutomation";
 
 export interface BlogTranslation {
   title: string;
@@ -142,9 +143,11 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "chatgpt-gpt63-astra-upgrade": chatGptGpt63AstraUpgradeTranslation,
   "google-pillowfort-ai-game-creation": googlePillowfortAiGameCreationTranslation,
   "ai-photo-editing-false-memory": aiPhotoEditingFalseMemoryTranslation,
+  "gemini-chrome-ai-skills-browser-automation": geminiChromeAiSkillsBrowserAutomationTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۲۵ آذر ۱۴۰۵": { en: "December 15, 2026", fa: "۲۵ آذر ۱۴۰۵", ar: "١٥ ديسمبر ٢٠٢٦" },
   "۲۴ آذر ۱۴۰۵": { en: "December 14, 2026", fa: "۲۴ آذر ۱۴۰۵", ar: "١٤ ديسمبر ٢٠٢٦" },
   "۲۳ آذر ۱۴۰۵": { en: "December 14, 2026", fa: "۲۳ آذر ۱۴۰۵", ar: "١٤ ديسمبر ٢٠٢٦" },
   "۲۲ آذر ۱۴۰۵": { en: "December 13, 2026", fa: "۲۲ آذر ۱۴۰۵", ar: "١٣ ديسمبر ٢٠٢٦" },

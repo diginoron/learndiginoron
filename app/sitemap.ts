@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog paths
   const blogPaths = BLOG_POSTS.map((post) => {
     const isPillar =
+      post.slug === "gemini-chrome-ai-skills-browser-automation" ||
       post.slug === "ai-photo-editing-false-memory" ||
       post.slug === "chatgpt-gpt63-astra-upgrade" ||
       post.slug === "ai-extinction-warnings-and-risks" ||

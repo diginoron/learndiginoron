@@ -21,6 +21,292 @@
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "67",
+    slug: "gemini-chrome-ai-skills-browser-automation",
+    title: "جمینای در کروم: بسازید، اتومات کنید و با فایل مرجع مهارت‌های هوش مصنوعی را برای تیم‌تان شخصی‌سازی کنید",
+    excerpt: "گوگل سه به‌روزرسانی بزرگ برای مهارت‌های جمینای در کروم عرضه کرد: ساخت مهارت از طریق گفتگوی طبیعی، اعمال خودکار مهارت بر اساس صفحه و وظیفه، و پیوست فایل مرجع (چک‌لیست، راهنمای سبک، قالب) — همه با اسکن ویروس‌توتال و تأیید حساسیت. دسترسی دسکتاپ در تمام مناطق فعال است.",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <!-- Hero Answer -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>گوگل سه قابلیت جدید برای «مهارت‌ها» (Skills) در پنل جانبی جمینای کروم منتشر کرد: (۱) ساخت مهارت تنها با توضیح زبان طبیعی — جمینای سوالات شفاف‌سازی می‌پرسد و مهارت را می‌سازد؛ (۲) اعمال خودکار — جمینای مهارت ذخیره‌شده را وقتی با صفحه و وظیفه جاری هم‌خوانی دارد، بدون دستور صریح اجرا می‌کند (مثلاً مهارت سبک نوشتن برای درافت ایمیل، مهارت محدودیت‌های غذایی برای بررسی دستورپخت)؛ (۳) فایل‌های مرجع — چک‌لیست، راهنمای برند، قالب گزارش را به مهارت ضمیمه کنید تا جمینای بدون پرامپت طولانی از آن‌ها استفاده کند.</strong> هر مهارت قبل از ذخیره توسط ویروس‌توتال (VirusTotal) برای تزریق پرامپت، بدافزار و فیشینگ اسکن می‌شود، جمینای قبل از اقدامات حساس (ارسال ایمیل، ایجاد رویداد تقویم) تأیید می‌خواهد، و مهارت‌ها فرمت باز SKILL.md را دارند، حداکثر ۱۰۰ مهارت فعال، و هیچ کد اجرایی (جاوااسکریپت/پایتون) مجاز نیست. طبق گزارش <a href="https://digitaltrends.com/computing/google-makes-it-easier-automate-browser-tasks-with-ai-skills-in-chrome/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Digital Trends (۱۰ دسامبر ۲۰۲۶)</a> و <a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">وبلاگ رسمی گوگل</a>، این به‌روزرسانی‌ها برای کاربران دسکتاپ در تمام مناطق و زبان‌هایی که جمینای در کروم در دسترس است، در حال انتشار هستند.
+    </p>
+  </div>
+
+  <!-- CTA 1 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا تیم شما از اتوماسیون مرورگر با هوش مصنوعی بهره می‌برد؟ مشاوره تخصصی تحول دیجیتال را رزرو کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Section 1 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جمینای در کروم چیست و مهارت‌ها (Skills) چگونه کار می‌کنند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    پنل جانبی جمینای در کروم یک مساعد هوش مصنوعیِ بومیِ مرورگر است که در کنار تب‌های باز شما حضور دارد و محتوای صفحه را می‌بیند. «مهارت» (Skill) یک دستورالعمل قابل‌تکرار است که به جمینای می‌گوید برای یک کار خاص چگونه رفتار کند — مثلاً «پاسخ‌های ایمیل را با لحن رسمی و پاراگراف کوتاه بنویس» یا «مقایسه قیمت و ویژگی‌های محصولات در تب‌های باز را در جدول خلاصه کن». تا پیش از این، ساخت مهارت نیازمند پر کردن فرم‌های دستی بود؛ اکنون جمینای خودِ فرآیند ساخت را به گفتگوی طبیعی تبدیل کرده است.
+  </p>
+  <p>
+    تفاوت با ابزارهای اتوماسیون سنتی (مانند ماکروها یا افزونه‌های RPA) در «درک ngữ cảnh» است: مهارت‌های جمینای محتوای صفحه‌ی فعال، تاریخچه گفتگو و فایل‌های مرجع ضمیمه را می‌فهمند و تصمیم می‌گیرند کی و چگونه عمل کنند — نه اجرای کورِ یک اسکریپت ثابت.
+  </p>
+
+  <!-- Section 2 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">ساخت مهارت با گفتگو — بدون کدنویسی، فقط زبان طبیعی</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    بزرگترین تغییر، امکان «شرح مهارت به جمینای» است. شما در پنل جانبی می‌نویسید (یا می‌گویید): «می‌خواهم یک مهارت برای بررسی توافق‌نامه‌های تأمین‌کننده بر اساس چک‌لیست انطباق ما داشته باشم». جمینای چند سوال شفاف‌سازی می‌پرسد: «آیا چک‌لیست فایل دارد؟»، «فرمت خروجی چیست؟» و سپس مهارت را می‌سازد. این لایه انتزاع، موانع ورود برای کارکنان غیرفنی را برداشته است — دیگر نیازی به یادگیری سینتکس پرامپت یا فرمت SKILL.md نیست.
+  </p>
+  <p>
+    همچنین می‌توانید از کتابخانه مهارت‌های از پیش ساخته شده کروم شروع کنید و آن‌ها را با گفتگو سفارشی کنید. فرمت باز <code class="bg-slate-100 px-1.5 py-0.5 rounded text-sm font-mono">SKILL.md</code> یعنی مهارت‌ها قابل صادرات، اشتراک‌گذاری بین تیم‌ها و انتقال بین ابزارهای سازگار هستند — قفلینِ فروشنده (Vendor lock-in) وجود ندارد.
+  </p>
+
+  <!-- Section 3 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">اعمال خودکار مهارت‌ها — جمینای می‌داند کی باید کدام مهارت را اجرا کند</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    قابلیت دوم، «اعمال خودکار» (Automatic Application) است. جمینای نام و توضیح هر مهارت را می‌خواند و وقتی صفحه‌ی باز و درخواست کاربر با مهارتی هم‌خوانی دارد، به‌طور خودکار آن را فعال می‌کند — بدون اینکه کاربر اسلش (/) بزند یا از منو انتخاب کند. هَفصه إسماعيل (Hafsah Ismail)، مدیر محصول کروم در گوگل، مثال می‌زند: «اگر مهارتی بر اساس نمونه‌های نوشتن شما ساخته شده باشد، دفعه بعد که از جمینای بخواهید ایمیل درافت کند، از آن مهارت استفاده می‌کند تا ایمیل شبیه به سبک شما باشد — بدون اینکه شما بپرسید.»
+  </p>
+  <p>
+    برای هر مهارت می‌توانید اعمال خودکار را جداگانه روشن یا خاموش کنید. اجرای دستی با تایپ اسلش (/) یا دکمه‌های پلس همچنان کار می‌کند. این یعنی کنترل نهایی همیشه در دست کاربر است، اما فرآیند روزمره بی‌احتیاج از eingriff (مداخله) دستی شده است.
+  </p>
+
+  <!-- Section 4 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">فایل‌های مرجع — چک‌لیست، راهنمای سبک، قالب‌ها در کنار مهارت</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    قابلیت سوم، «فایل‌های مرجع» (Reference Files) است. اکنون می‌توانید فایل‌هایی (PDF، Markdown، Text) را به مهارت ضمیمه کنید — مثلاً چک‌لیست انطباق تأمین‌کننده، راهنمای برند (Brand Guidelines)، قالب گزارش haftه‌گانه، یا لیست محدودیت‌های غذایی خانواده. این فایل‌ها در کنار دستورالعمل اصلی مهارت ذخیره می‌شوند و جمینای فقط وقتی لازم است، آن‌ها را می‌خواند. نتیجه: پرامپت‌های کوتاه‌تر، ثبات بیشتر، و مدیریت دانش تیم در مقیاس بزرگ.
+  </p>
+  <p>
+    گوگل توضیح می‌دهد که جمینای ابتدا فقط نام و توضیح مهارت را می‌بیند؛ اگر مرتبط باشد، دستورالعمل کامل را می‌خواند و فایل‌ها را تنها در صورت نیاز باز می‌کند. این معماری، تاخیر و مصرف توکن را بهینه می‌کند. برای سازمان‌ها یعنی یک «مخزن مهارت‌های تیمی» که هر عضو می‌تواند استفاده کند، در حالی که دانش سازمانی در فایل‌های مرجع متمرکز است.
+  </p>
+
+  <!-- Section 5 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">امنیت و حریم خصوصی — ویروس‌توتال، تأیید قبل از اقدامات حساس، بدون کد اجرایی</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    گوگل سه لایه محافظه برای اعتماد سازمانی قرار داده: (۱) هر مهارت قبل از ذخیره توسط <strong>VirusTotal</strong> برای تزریق پرامپت (Prompt Injection)، لینک‌های بدافزار و فیشینگ اسکن می‌شود؛ (۲) جمینای قبل از اقدامات حساس — ارسال ایمیل، ایجاد رویداد تقویم، تغییر تنظیمات — از کاربر تأیید صریح می‌خواهد؛ (۳) مهارت‌ها نمی‌توانند کد اجرایی (JavaScript، Python، WASM) داشته باشند — فقط دستورالعمل متنی و فایل مرجع. محدودیت ۱۰۰ مهارت فعال هم از سوءاستفاده و شلوغی جلوگیری می‌کند.
+  </p>
+  <p>
+    برای محیط‌های سازمانی مدیریت‌شده (Managed Accounts)، مدیران IT می‌توانند انتشار مهارت‌ها را کنترل کنند. این مدل امنیتی، مهارت‌ها را برای استفاده در quy trình‌های (Workflows) حساس مناسب می‌سازد — همان چیزی که در <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">راهکارهای هوش مصنوعی سازمانی دیجی‌نورون</a> تمرکز دارد.
+  </p>
+
+  <!-- Section 6 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مقایسه: مهارت‌های کروم در برابر ابزارهای اتوماسیون سنتی</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    ابزارهای RPA سنتی (مانند UiPath، Power Automate) و ماکروهای مرورگر بر پایه «ثابت‌سازیِ دنباله کلیک‌ها» کار می‌کنند: نازک، کَسیر، و نیازمند نگهداری مداوم وقتی UI تغییر می‌کند. مهارت‌های جمینای در کروم بر پایه «درک زبان طبیعی + محتوای صفحه» تصمیم می‌گیرند — بنابراین در برابر تغییرات جزئی UI مقاوم‌ترند و منطق کاری (Business Logic) را درک می‌کنند، نه فقط مختصات کلیک.
+  </p>
+  <p>
+    همچنین برخلاف چت‌بات‌های مستقل (ChatGPT، Claude) که از مرورگر جدا هستند، مهارت‌های کروم درِ همان محیط کار اجرا می‌شوند — هیچ کپی-پیست، هیچ تعویض تب، هیچ جابه‌جایی محتوا. برای کارمندانی که ۸۰٪ روزشان در مرورگر می‌گذرد، این «اتوماسیون بومی» (Native Automation) است، نه اتوماسیونِ بیرونی.
+  </p>
+
+  <!-- Section 7 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چرا این برای تیم‌ها و سازمان‌ها نقطه عطف است؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    خروجی مهارت‌ها «شخصی‌سازی شده» است: مهارت سبک نوشتن مدیر فروش، مهارت چک‌لیست انطباق حقوقی، مهارت قالب گزارش پروژه. وقتی این مهارت‌ها در سطح تیم به اشتراک گذاشته می‌شوند، یک «لایه هوشمند مشترک» (Shared Intelligence Layer) شکل می‌گیرد که دانش ضمنی سازمان را صریح و قابل‌تکرار می‌کند. جدیدترین تحقیقات McKinsey (State of AI 2026) نشان می‌دهد سازمان‌هایی که هوش مصنوعی را در quy trình‌های روزمره بومی‌سازی می‌کنند، ۲.۳ برابر سریع‌تر مقیاس‌دهی می‌کنند.
+  </p>
+  <p>
+    پیام برای مدیران: مهارت‌های کروم یک «در آستانه» (On-ramp) با ثمره‌ی بالا و هزینه‌ی پایین برای اتوماسیون هوشمند هستند — نه جایگزین پلتفرم‌های RPA سنگین، اما مکمل ایده‌آل برای تسریع اعتماد کارکنان به AI. در <a href="/fa/services/corporate" class="text-indigo-700 underline font-semibold">برنامه‌های آموزشی شرکتی دیجی‌نورون</a> ما تیم‌ها را برای طراحی، استقرار و مدیریت مهارت‌های جمینای در کروم آموزش می‌دهیم.
+  </p>
+
+  <!-- Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: مهارت‌های جمینای کروم در برابر ابزارهای اتوماسیون رایج</h2>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 text-right">ویژگی</th>
+          <th class="p-3 text-right">مهارت‌های جمینای کروم</th>
+          <th class="p-3 text-right">RPA سنتی (UiPath، Power Automate)</th>
+          <th class="p-3 text-right">چت‌بات‌های مستقل (ChatGPT، Claude)</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">محل اجرا</td>
+          <td class="p-3">بومی در مرورگر (Native in Chrome)</td>
+          <td class="p-3">دسکتاپ/سرور (اجازه UI Access)</td>
+          <td class="p-3">وب‌اپ/اپ جداگانه (خارج از مرورگر)</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">نحوه تعریف منطق</td>
+          <td class="p-3">زبان طبیعی + فایل مرجع (گفتگو با جمینای)</td>
+          <td class="p-3">ماشین‌ریاضیات / رکورد کلیک / کد VB/C#</td>
+          <td class="p-3">پرامپت‌نویسی دستی در چت</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">درک محتوا و ngữ cảnh</td>
+          <td class="p-3">بله — محتوای صفحه، تب‌ها، تاریخچه گفتگو</td>
+          <td class="p-3">خیر — مختصات، المنت‌ها، انتخاب‌گرها</td>
+          <td class="p-3">فقط متنی که کپی-پیست می‌کنید</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">اعمال خودکار بر اساس موقعیت</td>
+          <td class="p-3">بله — جمینای تشخیص می‌دهد کی مهارت مرتبط است</td>
+          <td class="p-3">خیر — Триگر (Trigger) ثابت یا زمان‌بندی</td>
+          <td class="p-3">خیر — همیشه دستور صریح لازم است</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">امنیت سازمانی</td>
+          <td class="p-3">VirusTotal + تأیید حساس + بدون کد اجرا + مدیریت IT</td>
+          <td class="p-3">کنترل متمرکز، امضای کد، مجوزهای دقیق</td>
+          <td class="p-3">وابسته به سیاست پلتفرم؛ داده‌ها بیرون می‌روند</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">منحنی یادگیری کارمند</td>
+          <td class="p-3">بسیار پایین (دقیقه‌ها، گفتگوی طبیعی)</td>
+          <td class="p-3">بالا (هفته‌ها، تخصص فنی)</td>
+          <td class="p-3">متوسط (مهارت پرامپت‌نویسی)</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">اشتراک‌سازی و پورت빌یت</td>
+          <td class="p-3">فرمت باز SKILL.md، صادرات/واردات، کتابخانه تیمی</td>
+          <td class="p-3">فرمت اختصاصی، قفلین فروشنده</td>
+          <td class="p-3">محدود به اشتراک‌گذاری چت/پرامپت</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">مناسب برای</td>
+          <td class="p-3">اتوماسیون بومی مرورگر، quy trình‌های روزمره، دانش تیمی</td>
+          <td class="p-3">اتوماسیون فرآیندهای پیچیده، سیستم‌های قدیمی، مقیاس انبوه</td>
+          <td class="p-3">تحلیل عمیق، خلاقیت، کدنویسی، تحقیق آزاد</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    خلاصه جدول: مهارت‌های جمینای کروم «رقیب» RPA سنگین نیستند — «اتوماسیون بومیِ روزمره» (Native Daily Automation) هستند که مانع ورود را برای میلیون‌ها کارمند برداشته و دانش ضمنی تیم را صریح و قابل‌تکرار می‌کنند.
+  </p>
+
+  <!-- CTA 2 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید تیم‌تان از امروز از مهارت‌های جمینای کروم استفاده کند؟ آموزش و استقرار با ما آغاز کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Pitfalls -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پنج اشتباه رایج در درک و استقرار مهارت‌های جمینای کروم</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۱. فکر کردن مهارت‌ها جایگزین RPA سازمانی هستند</p>
+      <p>مهارت‌ها برای اتوماسیون بومی مرورگر و quy trình‌های روزمره طراحی شده‌اند. برای اتوماسیون فرآیندهای پیچیده،Cross-system، و مقیاس انبوه، پلتفرم‌های RPA کامل همچنان لازم هستند. مهارت‌ها مکمل‌اند، نه جایگزین.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۲. انتظار تصمیم‌گیری کامل خودکار بدون نظارت</p>
+      <p>جمینای قبل از اقدامات حساس (ایمیل، تقویم) تأیید می‌خواهد. مهارت‌ها «همکار هوشمند» هستند، نه «عامل کاملاً خودمختار». طراحی صحیح مهارت شامل نقاط تصمیم (Decision Points) برای تأیید انسانی است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۳. نادیده گرفتن کیفیت فایل‌های مرجع</p>
+      <p>مهارت به‌اندازه فایل‌های مرجعش هوشمند است. چک‌لیست‌های قدیمی، راهنماهای برند ناسازگار، یا قالب‌های خراب، خروجی مهارت را خراب می‌کنند. مدیریت نسخه (Versioning) و بازبینی دوره‌ای فایل‌های مرجع الزامی است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۴. گمان اینکه «اعمال خودکار» یعنیLoss of Control است</p>
+      <p>هر مهارت توگِل (Toggle) اعمال خودکار دارد. کاربر همیشه می‌تواند خاموش/روشن کند، و اجرا دستی با اسلش (/) همیشه کار می‌کند. کنترل نهایی در دست کاربر باقی می‌ماند — فقط اصطکاک (Friction) روزمره حذف شده است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
+      <p class="font-bold text-slate-900 mb-2">۵. استقرار بدون استراتژی مهارت تیمی (Skill Governance)</p>
+      <p>بدون نام‌گذاری استاندارد، مالکیت مهارت، بازبینی امنیتی، و آموزش کارکنان، مهارت‌ها به «اسپاگتی مهارت» (Skill Spaghetti) تبدیل می‌شوند — مهارت‌های تکراری، متضاد، و بی‌مالک. یک چارچوب حكمرانی مهارت (Skill Governance Framework) از روز اول ضروری است. ما در <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">مشاوره هوش مصنوعی سازمانی</a> این چارچوب را پیاده‌سازی می‌کنیم.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Q&As -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار (جست‌وجوی صوتی)</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">مهارت‌های جمینای در کروم چیست و چگونه کار می‌کنند؟</p>
+      <p>مهارت‌ها دستورالعمل‌های قابل‌تکرار هستند که به جمینای می‌گویند برای کارهای خاص در مرورگر چگونه رفتار کند. اکنون می‌توانید با گفتگوی طبیعی مهارت بسازید، فایل مرجع ضمیمه کنید، و جمینای به‌طور خودکار مهارت مرتبط را وقتی با صفحه و وظیفه هم‌خوانی دارد، اجرا می‌کند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چطور می‌توانم در کروم مهارت بسازم؟</p>
+      <p>پنل جانبی جمینای را باز کنید، توضیح دهید چه مهارتی می‌خواهید (مثلاً: «مهارت مقایسه قیمت در تب‌های باز»). جمینای سوالات شفاف‌سازی می‌پرسد و مهارت را می‌سازد. همچنین از کتابخانه مهارت‌های از پیش ساخته شده می‌توانید استفاده و سفارشی کنید.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا مهارت‌های کروم امن هستند برای سازمان؟</p>
+      <p>بله. هر مهارت توسط ویروس‌توتال برای تزریق پرامپت، بدافزار و فیشینگ اسکن می‌شود. جمینای قبل از اقدامات حساس (ایمیل، تقویم) تأیید می‌خواهد. مهارت‌ها کد اجرایی ندارند. برای حساب‌های مدیریت‌شده، مدیران IT کنترل انتشار دارند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">تفاوت مهارت‌های کروم با ChatGPT یا RPA چیست؟</p>
+      <p>مهارت‌ها درِ مرورگر اجرا می‌شوند (بدون کپی-پیست)، محتوای صفحه و تب‌ها را می‌فهمند، و اعمال خودکار بر اساس موقعیت دارند. RPA روی مختصات کلیک کار می‌کند و چت‌بات‌ها از محیط کار جدا هستند. مهارت‌ها فرمت باز SKILL.md دارند و قابل اشتراک‌سازی تیمی هستند.</p>
+    </div>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">برای طراحی استراتژی مهارت، آموزش تیم و استقرار امن در سازمان، با گروه دیجی‌نورون تماس بگیرید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">این به‌روزرسانی‌ها کی منتشر شده و برای چه کاربران در دسترس است؟</p>
+      <p>گوگل در ۱۰ دسامبر ۲۰۲۶ سه به‌روزرسانی مهارت‌های جمینای در کروم را اعلام کرد. انتشار تدریجی برای کاربران دسکتاپ در تمام مناطق و زبان‌هایی که جمینای در کروم پشتیبانی می‌شود، آغاز شده است. اگر پنل جانبی جمینای در کروم شما فعال است، به‌روزرسانی به‌صورت خودکار دریافت می‌شود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">فرمت SKILL.md چیست و چرا مهم است؟</p>
+      <p>SKILL.md یک فرمت باز و متنی برای تعریف مهارت‌هاست (مشابه Markdown اما برای مهارت). اهمیتش در قابلیت‌پورت (Portability) است: می‌توانید مهارت را صادرات کنید، در گیت‌هاب به اشتراک بگذارید، در ابزارهای سازگار دیگر وارد کنید، یا در مخزن تیمی مدیریت کنید — بدون قفلین فروشنده (Vendor Lock-in).</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چطور می‌توانم اعمال خودکار مهارت را برای یک مهارت خاص خاموش کنم؟</p>
+      <p>در پنل جانبی جمینای، به بخش مهارت‌ها بروید، مهارت مورد نظر را انتخاب کنید، و توگِل «اعمال خودکار» (Auto-apply) را خاموش کنید. مهارت همچنان به‌صورت دستی با تایپ اسلش (/) یا از منو قابل اجرا باقی می‌ماند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چه نوع فایل‌هایی را می‌توان به عنوان مرجع به مهارت ضمیمه کرد؟</p>
+      <p>فایل‌های متنی (Markdown، Text، JSON)، PDF، و اسناد سبک. محدودیت حجم و تعداد در مستندات توسعه‌دهنده کروم تشریح شده. فایل‌ها فقط وقتی لازم است توسط جمینای خوانده می‌شوند، نه به‌صورت دائمی در متن پرامپت.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا مهارت‌ها روی موبایل/اندروید هم کار می‌کنند؟</p>
+      <p>در انتشار اولیه (دسامبر ۲۰۲۶) به‌روزرسانی‌ها فقط برای دسکتاپ است. گوگل اشاره کرده که پشتیبانی از موبایل در نقشه‌راه است، اما تاریخ دقیق اعلام نشده. برای تیم‌هایی که بیشتر روی دسکتاپ کار می‌کنند، ارزش فوری دارد.</p>
+    </div>
+  </div>
+
+  <!-- Author Box -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm mt-8">
+    <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
+    <p class="text-sm text-slate-700 leading-relaxed mt-3">
+      گروه تخصصی دیجی نورون با بیش از ۵ سال سابقه در پروژه‌های واقعی هوش مصنوعی — از صنایع نفت، آب و مدیریت شهری تا خرده‌فروشی بزرگ — مقالات و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌گیری آگاهانه در عصر هوش مصنوعی آماده می‌کند.
+    </p>
+    <div class="mt-5 p-4 bg-white/70 border border-indigo-200 rounded-xl">
+      <img src="/images/blog/diginoron-logo.png" alt="لوگوی گروه تخصصی دیجی نورون" class="w-full max-w-xs mx-auto rounded-lg" />
+    </div>
+  </div>
+</div>`,
+    category: "trends",
+    categoryName: "روندها و اخبار هوش مصنوعی",
+    author: {
+      name: "گروه تخصصی دیجی نورون",
+      role: "تیم پژوهش و توسعه دیجی نورون",
+      avatar: "/images/blog/diginoron-logo.png",
+    },
+    date: "۲۵ آذر ۱۴۰۵",
+    readTime: "۱۲ دقیقه",
+    image: "/images/blog/gemini-chrome-ai-skills.jpg",
+    featured: true,
+    tags: ["گوگل", "جمینای", "کروم", "مهارت‌های هوش مصنوعی", "اتوماسیون مرورگر", "مهارت‌های کروم", "نصب‌نشده"],
+    faq: [
+      {
+        question: "این به‌روزرسانی‌ها کی منتشر شده و برای چه کاربران در دسترس است؟",
+        answer: "گوگل در ۱۰ دسامبر ۲۰۲۶ سه به‌روزرسانی مهارت‌های جمینای در کروم را اعلام کرد. انتشار تدریجی برای کاربران دسکتاپ در تمام مناطق و زبان‌هایی که جمینای در کروم پشتیبانی می‌شود، آغاز شده است. اگر پنل جانبی جمینای در کروم شما فعال است، به‌روزرسانی به‌صورت خودکار دریافت می‌شود."
+      },
+      {
+        question: "فرمت SKILL.md چیست و چرا مهم است؟",
+        answer: "SKILL.md یک فرمت باز و متنی برای تعریف مهارت‌هاست (مشابه Markdown اما برای مهارت). اهمیتش در قابلیت‌پورت (Portability) است: می‌توانید مهارت را صادرات کنید، در گیت‌هاب به اشتراک بگذارید، در ابزارهای سازگار دیگر وارد کنید، یا در مخزن تیمی مدیریت کنید — بدون قفلین فروشنده (Vendor Lock-in)."
+      },
+      {
+        question: "چطور می‌توانم اعمال خودکار مهارت را برای یک مهارت خاص خاموش کنم؟",
+        answer: "در پنل جانبی جمینای، به بخش مهارت‌ها بروید، مهارت مورد نظر را انتخاب کنید، و توگِل «اعمال خودکار» (Auto-apply) را خاموش کنید. مهارت همچنان به‌صورت دستی با تایپ اسلش (/) یا از منو قابل اجرا باقی می‌ماند."
+      },
+      {
+        question: "چه نوع فایل‌هایی را می‌توان به عنوان مرجع به مهارت ضمیمه کرد؟",
+        answer: "فایل‌های متنی (Markdown، Text، JSON)، PDF، و اسناد سبک. محدودیت حجم و تعداد در مستندات توسعه‌دهنده کروم تشریح شده. فایل‌ها فقط وقتی لازم است توسط جمینای خوانده می‌شوند، نه به‌صورت دائمی در متن پرامپت."
+      },
+      {
+        question: "آیا مهارت‌ها روی موبایل/اندروید هم کار می‌کنند؟",
+        answer: "در انتشار اولیه (دسامبر ۲۰۲۶) به‌روزرسانی‌ها فقط برای دسکتاپ است. گوگل اشاره کرده که پشتیبانی از موبایل در نقشه‌راه است، اما تاریخ دقیق اعلام نشده. برای تیم‌هایی که بیشتر روی دسکتاپ کار می‌کنند، ارزش فوری دارد."
+      }
+    ],
+  },
+  {
     id: "66",
     slug: "ai-photo-editing-false-memory",
     title: "ویرایش عکس با هوش مصنوعی می‌تواند خاطرات واقعی شما را بازنویسی کند؛ هشدار پژوهشگران",
@@ -252,299 +538,6 @@ export const BLOG_POSTS: BlogPost[] = [
       <img src="/images/blog/diginoron-logo.png" alt="لوگوی گروه تخصصی دیجی نورون" class="w-full max-w-xs mx-auto rounded-lg" />
     </div>
   </div>
-
-  <!-- Section 5 -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مقایسه نانو بانانا ۳ با ابزارهای قبلی ویرایش تصویر</h2>
-  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    ابزارهای قبلی ویرایش تصویر دو دسته اصلی هستند:(۱) ابزارهای سنتی مثل فتوشاپ که نیاز به مهارت و زمان دارند و (۲) ابزارهای AI قبلی که تصویر را از ابتدا بازسازی می‌کردند و جزئیات را از دست می‌دادند. نانو بانانا ۳ یک مسیر متوسطی است: روی تصویر موجود کار می‌کند و جزئیات را حفظ می‌کند.
-  </p>
-  <p>
-    برای سازمان‌های که هر ماه ده‌ها بنر و عکس تولید می‌کنند، این یعنی کاهش زمان تولید تا اندازه‌ی زیادی. برای دigiNoron، این یعنی مشتریانمان می‌توانند محتوای بوم‌تر بسازند بدون نیاز به بازطراحی کامل.
-  </p>
-
-  <!-- Comparison Table -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: نانو بانانا ۳ در برابر ابزارهای قبلی</h2>
-  <div class="overflow-x-auto my-8">
-    <table class="w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
-      <thead>
-        <tr class="bg-indigo-600 text-white">
-          <th class="p-3 text-right">ویژگی</th>
-          <th class="p-3 text-right">ابزارهای سنتی (فتوشاپ و شرکت)</th>
-          <th class="p-3 text-right">ابزارهای AI قبلی</th>
-          <th class="p-3 text-right">نانو بانانا ۳</th>
-        </tr>
-      </thead>
-      <tbody class="bg-white">
-        <tr class="border-t border-slate-200">
-          <td class="p-3 font-bold">ورودی</td>
-          <td class="p-3">عکس دستی + maskediting</td>
-          <td class="p-3">متنprompt → عکس جدید</td>
-          <td class="p-3">عکس موجود + دستور ویرایش</td>
-        </tr>
-        <tr class="border-t border-slate-200 bg-slate-50">
-          <td class="p-3 font-bold">حفظ جزئیات</td>
-          <td class="p-3">بالي (دستی)</td>
-          <td class="p-3">ضعیف (بازسازی کامل)</td>
-          <td class="p-3">بالاتر (ویرایش لایه‌ای)</td>
-        </tr>
-        <tr class="border-t border-slate-200">
-          <td class="p-3 font-bold">ساخت لایه</td>
-          <td class="p-3">دستی وComplex</td>
-          <td class="p-3">ندارد</td>
-          <td class="p-3">لایه‌های مجزا قابل ذخیره</td>
-        </tr>
-        <tr class="border-t border-slate-200 bg-slate-50">
-          <td class="p-3 font-bold">سرعت</td>
-          <td class="p-3">ساعت‌ها</td>
-          <td class="p-3">دقیقه‌ها اما بازسازی</td>
-          <td class="p-3">دقایقی و ویرایش المباشر</td>
-        </tr>
-        <tr class="border-t border-slate-200">
-          <td class="p-3 font-bold">مهارت لازم</td>
-          <td class="p-3">بالا (متخصص گرافیک)</td>
-          <td class="p-3">میان‌وبال</td>
-          <td class="p-3">پایین (دستور زبان طبیعی)</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="text-sm text-slate-600">
-    جمع‌بندی جدول: نانو بانانا ۳ سریع‌تر از ابزارهای سنتی است و دقیق‌تر از ابزارهای AI قبلی که تصویر را از ابتدا بازسازی می‌کردند. برای سازمان‌هایی که محتوای بصری پرحجم تولید می‌کنند، این تفاوت حیاتی است.
-  </p>
-  <!-- Pitfalls -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">۵ اشتباه رایج در فهم نانو بانانا ۳</h2>
-  <div class="grid gap-4 sm:grid-cols-2">
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">۱. فکر کردن نانو بانانا ۳ عکس از ابتدا می‌سازد</p>
-      <p class="text-sm text-slate-700">خیر. این مدل روی عکس موجود ویرایش می‌کند نه تصویر جدید از هیچی. برای تولید عکس جدید از صفر، مدل‌های دیگری مثل ایمیجنت در Gemini وجود دارد.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">۲. انتظار دقت ۱۰۰٪ در ویرایش متن تصویر</p>
-      <p class="text-sm text-slate-700">تغییر متن روی تصویر ممکن است خطا داشته باشد، به‌ویژه در فونت‌های پیچیده یا متن نااضح. همیشه نتیجه را بررسی کنید.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">۳. غفلت از حفظ لایه‌ها</p>
-      <p class="text-sm text-slate-700">لایه‌های مجزا را ذخیره کنید تا بعداً بتوانید آن‌ها را جداگانه ویرایش کنید، نه اینکه کل تصویر را دوباره بازسازی کنید.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">۴. استفاده برای محتوای حساس بدون بررسی</p>
-      <p class="text-sm text-slate-700">ویرایش عکس‌های شناسایی یا اسناد رسمی با AI نیاز به بازبینی انسانی دارد تا از جعل یا خطا جلوگیری شود.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
-      <p class="font-bold text-slate-900 mb-1">۵. فکر کردن جایگزین متخصص گرافیک است</p>
-      <p class="text-sm text-slate-700">نانو بانانا ۳ برای ویرایش سریع و پرحجم مناسب است، اما برای طراحی‌های پیچیده و برندینگ هنوز متخصص گرافیک نیاز است.</p>
-    </div>
-  </div>
-
-  <!-- Voice Search Q&A -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های سریع (دستیارهای صوتی)</h2>
-  <div class="space-y-3">
-    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">نانو بانانا ۳ چیست؟</p>
-      <p class="text-sm text-slate-700">مدل ویرایش تصویر گوگل که روی عکس موجود edit می‌کند نه تولید از صفر، از طریق Gemini و Flow قابل دسترسی است.</p>
-    </div>
-    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">آیا می‌توان متن روی عکس تغییر داد؟</p>
-      <p class="text-sm text-slate-700">بله، نانو بانانا ۳ امکان تغییر متن موجود یا افزودن متن جدید روی تصویر را فراهم می‌کند.</p>
-    </div>
-    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">آیا نانو بانانا ۳ رایگان است؟</p>
-      <p class="text-sm text-slate-700">از طریق Gemini قابل استفاده است؛ مشترکین پлан‌های گوگل کووتا و ویژگی‌های بیشتر دارند.</p>
-    </div>
-    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">چه حرفه‌ای‌هایی می‌توانند استفاده کنند؟</p>
-      <p class="text-sm text-slate-700">گرافیک-designers، بازاریابان، مدیران محتوا و هر کسی که نیاز به ویرایش سریع تصویر دارد.</p>
-    </div>
-  </div>
-
-  <!-- CTA 3 -->
-  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
-    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا تیم شما نیاز به ویرایش سریع تصاویر و محتوای بصری دارد؟ با ما مشورت کنید.</p>
-    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
-      دریافت مشاوره تخصصی و سفارش
-    </a>
-  </div>
-
-  <!-- DigiNoron Group -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">گروه تخصصی دیجی نورون: شریک شما در تولید محتوای بصری هوشمند</h2>
-  <p>
-    گروه تخصصی دیجی نورون با بیش از ۵ سال تجربه در پروژه‌های واقعی هوش مصنوعی — از صنایع نفت و گاز، آب و شهری تا خرده‌فروشی بزرگ — مقالات و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌گیری آگاهانه در عصر هوش مصنوعی آماده می‌کند.
-  </p>
-  <p>
-    رویکرد ما با موج‌های تازهٔ فناوری تغییر نمی‌کند: هر پروژه با ممیزی شروع می‌شود، نه با وعده. اگر می‌خواهید دربارهٔ تولید محتوای بصری با هوش مصنوعی یا <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">راهکارهای هوش مصنوعی سازمانی</a> بیشتر بدانید، <a href="/fa/contact" class="text-indigo-700 underline font-semibold">با ما در تماس باشید</a>.
-  </p>
-
-  <!-- FAQ -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
-  <div class="space-y-4">
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">نانو بانانا ۳ چه زمانی عرضه شد؟</p>
-      <p>گوگل نانو بانانا ۳ را در دسامبر ۲۰۲۶ عرضه کرد و از طریق Gemini و Flow قابل دسترسی است.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">آیا نانو بانانا ۳ عکس از ابتدا می‌سازد؟</p>
-      <p>خیر. این مدل روی عکس موجود ویرایش می‌کند (لایه‌ای، سایه تطبیقی، تغییر متن) نه تولید عکس جدید از صفر.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">چه حرفه‌ای‌هایی می‌توانند از نانو بانانا ۳ بهره ببرند؟</p>
-      <p>گرافیک-designers، بازاریابان، مدیران محتوا و سازمان‌هایی که نیاز به تولید محتوای بصری پرحجم دارند.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">آیا نتیجه‌ای که نانو بانانا ۳ می‌دهد دقیق است؟</p>
-      <p>بسیار خوب است اما همیشه باید بررسی شود، به‌ویژه در متن روی تصویر و فونت‌های پیچیده.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">چطور می‌توانم از نانو بانانا ۳ استفاده کنم؟</p>
-      <p>از طریق Gemini چت‌بات گوگل یا فضای خلاقانه Flow. کاربران رایگان به تعداد محدودی دسترسی دارند و مشترکین کووتا بیشتر دارند.</p>
-    </div>
-  </div>
-
-  <!-- Section 5 -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مقایسه نانو بانانا ۳ با ابزارهای قبلی ویرایش تصویر</h2>
-  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    ابزارهای قبلی ویرایش تصویر دو دسته اصلی هستند:(۱) ابزارهای سنتی مثل فتوشاپ که نیاز به مهارت و زمان دارند و (۲) ابزارهای AI قبلی که تصویر را از ابتدا بازسازی می‌کردند و جزئیات را از دست می‌دادند. نانو بانانا ۳ یک مسیر متوسطی است: روی تصویر موجود کار می‌کند و جزئیات را حفظ می‌کند.
-  </p>
-  <p>
-    برای سازمان‌های که هر ماه ده‌ها بنر و عکس تولید می‌کنند، این یعنی کاهش زمان تولید تا اندازه‌ی زیادی. برای دigiNoron، این یعنی مشتریانمان می‌توانند محتوای بوم‌تر بسازند بدون نیاز به بازطراحی کامل.
-  </p>
-
-  <!-- Comparison Table -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: نانو بانانا ۳ در برابر ابزارهای قبلی</h2>
-  <div class="overflow-x-auto my-8">
-    <table class="w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
-      <thead>
-        <tr class="bg-indigo-600 text-white">
-          <th class="p-3 text-right">ویژگی</th>
-          <th class="p-3 text-right">ابزارهای سنتی (فتوشاپ و شرکت)</th>
-          <th class="p-3 text-right">ابزارهای AI قبلی</th>
-          <th class="p-3 text-right">نانو بانانا ۳</th>
-        </tr>
-      </thead>
-      <tbody class="bg-white">
-        <tr class="border-t border-slate-200">
-          <td class="p-3 font-bold">ورودی</td>
-          <td class="p-3">عکس دستی + maskediting</td>
-          <td class="p-3">متنprompt → عکس جدید</td>
-          <td class="p-3">عکس موجود + دستور ویرایش</td>
-        </tr>
-        <tr class="border-t border-slate-200 bg-slate-50">
-          <td class="p-3 font-bold">حفظ جزئیات</td>
-          <td class="p-3">بالي (دستی)</td>
-          <td class="p-3">ضعیف (بازسازی کامل)</td>
-          <td class="p-3">بالاتر (ویرایش لایه‌ای)</td>
-        </tr>
-        <tr class="border-t border-slate-200">
-          <td class="p-3 font-bold">ساخت لایه</td>
-          <td class="p-3">دستی وComplex</td>
-          <td class="p-3">ندارد</td>
-          <td class="p-3">لایه‌های مجزا قابل ذخیره</td>
-        </tr>
-        <tr class="border-t border-slate-200 bg-slate-50">
-          <td class="p-3 font-bold">سرعت</td>
-          <td class="p-3">ساعت‌ها</td>
-          <td class="p-3">دقیقه‌ها اما بازسازی</td>
-          <td class="p-3">دقایقی و ویرایش المباشر</td>
-        </tr>
-        <tr class="border-t border-slate-200">
-          <td class="p-3 font-bold">مهارت لازم</td>
-          <td class="p-3">بالا (متخصص گرافیک)</td>
-          <td class="p-3">میان‌وبال</td>
-          <td class="p-3">پایین (دستور زبان طبیعی)</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="text-sm text-slate-600">
-    جمع‌بندی جدول: نانو بانانا ۳ سریع‌تر از ابزارهای سنتی است و دقیق‌تر از ابزارهای AI قبلی که تصویر را از ابتدا بازسازی می‌کردند. برای سازمان‌هایی که محتوای بصری پرحجم تولید می‌کنند، این تفاوت حیاتی است.
-  </p>
-  <!-- Pitfalls -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">۵ اشتباه رایج در فهم نانو بانانا ۳</h2>
-  <div class="grid gap-4 sm:grid-cols-2">
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">۱. فکر کردن نانو بانانا ۳ عکس از ابتدا می‌سازد</p>
-      <p class="text-sm text-slate-700">خیر. این مدل روی عکس موجود ویرایش می‌کند نه تصویر جدید از هیچی. برای تولید عکس جدید از صفر، مدل‌های دیگری مثل ایمیجنت در Gemini وجود دارد.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">۲. انتظار دقت ۱۰۰٪ در ویرایش متن تصویر</p>
-      <p class="text-sm text-slate-700">تغییر متن روی تصویر ممکن است خطا داشته باشد، به‌ویژه در فونت‌های پیچیده یا متن نااضح. همیشه نتیجه را بررسی کنید.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">۳. غفلت از حفظ لایه‌ها</p>
-      <p class="text-sm text-slate-700">لایه‌های مجزا را ذخیره کنید تا بعداً بتوانید آن‌ها را جداگانه ویرایش کنید، نه اینکه کل تصویر را دوباره بازسازی کنید.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">۴. استفاده برای محتوای حساس بدون بررسی</p>
-      <p class="text-sm text-slate-700">ویرایش عکس‌های شناسایی یا اسناد رسمی با AI نیاز به بازبینی انسانی دارد تا از جعل یا خطا جلوگیری شود.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
-      <p class="font-bold text-slate-900 mb-1">۵. فکر کردن جایگزین متخصص گرافیک است</p>
-      <p class="text-sm text-slate-700">نانو بانانا ۳ برای ویرایش سریع و پرحجم مناسب است، اما برای طراحی‌های پیچیده و برندینگ هنوز متخصص گرافیک نیاز است.</p>
-    </div>
-  </div>
-
-  <!-- Voice Search Q&A -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های سریع (دستیارهای صوتی)</h2>
-  <div class="space-y-3">
-    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">نانو بانانا ۳ چیست؟</p>
-      <p class="text-sm text-slate-700">مدل ویرایش تصویر گوگل که روی عکس موجود edit می‌کند نه تولید از صفر، از طریق Gemini و Flow قابل دسترسی است.</p>
-    </div>
-    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">آیا می‌توان متن روی عکس تغییر داد؟</p>
-      <p class="text-sm text-slate-700">بله، نانو بانانا ۳ امکان تغییر متن موجود یا افزودن متن جدید روی تصویر را فراهم می‌کند.</p>
-    </div>
-    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">آیا نانو بانانا ۳ رایگان است؟</p>
-      <p class="text-sm text-slate-700">از طریق Gemini قابل استفاده است؛ مشترکین پлан‌های گوگل کووتا و ویژگی‌های بیشتر دارند.</p>
-    </div>
-    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-1">چه حرفه‌ای‌هایی می‌توانند استفاده کنند؟</p>
-      <p class="text-sm text-slate-700">گرافیک-designers، بازاریابان، مدیران محتوا و هر کسی که نیاز به ویرایش سریع تصویر دارد.</p>
-    </div>
-  </div>
-
-  <!-- CTA 3 -->
-  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
-    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا تیم شما نیاز به ویرایش سریع تصاویر و محتوای بصری دارد؟ با ما مشورت کنید.</p>
-    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
-      دریافت مشاوره تخصصی و سفارش
-    </a>
-  </div>
-
-  <!-- DigiNoron Group -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">گروه تخصصی دیجی نورون: شریک شما در تولید محتوای بصری هوشمند</h2>
-  <p>
-    گروه تخصصی دیجی نورون با بیش از ۵ سال تجربه در پروژه‌های واقعی هوش مصنوعی — از صنایع نفت و گاز، آب و شهری تا خرده‌فروشی بزرگ — مقالات و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌گیری آگاهانه در عصر هوش مصنوعی آماده می‌کند.
-  </p>
-  <p>
-    رویکرد ما با موج‌های تازهٔ فناوری تغییر نمی‌کند: هر پروژه با ممیزی شروع می‌شود، نه با وعده. اگر می‌خواهید دربارهٔ تولید محتوای بصری با هوش مصنوعی یا <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">راهکارهای هوش مصنوعی سازمانی</a> بیشتر بدانید، <a href="/fa/contact" class="text-indigo-700 underline font-semibold">با ما در تماس باشید</a>.
-  </p>
-
-  <!-- FAQ -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
-  <div class="space-y-4">
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">نانو بانانا ۳ چه زمانی عرضه شد؟</p>
-      <p>گوگل نانو بانانا ۳ را در دسامبر ۲۰۲۶ عرضه کرد و از طریق Gemini و Flow قابل دسترسی است.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">آیا نانو بانانا ۳ عکس از ابتدا می‌سازد؟</p>
-      <p>خیر. این مدل روی عکس موجود ویرایش می‌کند (لایه‌ای، سایه تطبیقی، تغییر متن) نه تولید عکس جدید از صفر.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">چه حرفه‌ای‌هایی می‌توانند از نانو بانانا ۳ بهره ببرند؟</p>
-      <p>گرافیک-designers، بازاریابان، مدیران محتوا و سازمان‌هایی که نیاز به تولید محتوای بصری پرحجم دارند.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">آیا نتیجه‌ای که نانو بانانا ۳ می‌دهد دقیق است؟</p>
-      <p>بسیار خوب است اما همیشه باید بررسی شود، به‌ویژه در متن روی تصویر و فونت‌های پیچیده.</p>
-    </div>
-    <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">چطور می‌توانم از نانو بانانا ۳ استفاده کنم؟</p>
-      <p>از طریق Gemini چت‌بات گوگل یا فضای خلاقانه Flow. کاربران رایگان به تعداد محدودی دسترسی دارند و مشترکین کووتا بیشتر دارند.</p>
-    </div>
-  </div>
-
 </div>`,
     category: "trends",
     categoryName: "روندها و اخبار هوش مصنوعی",
