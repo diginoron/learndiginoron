@@ -64,6 +64,7 @@ import { edibleRobotDisasterFoodDeliveryTranslation } from "./blog/EdibleRobotDi
 import { newYorkAiPolicySludgeTranslation } from "./blog/NewYorkAiPolicySludge";
 import { chatGptGpt63AstraUpgradeTranslation } from "./blog/ChatGptGpt63AstraUpgrade";
 import { googlePillowfortAiGameCreationTranslation } from "./blog/GooglePillowfortAiGameCreation";
+import { aiPhotoEditingFalseMemoryTranslation } from "./blog/AiPhotoEditingFalseMemory";
 
 export interface BlogTranslation {
   title: string;
@@ -140,6 +141,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
   "new-york-ai-policy-sludge": newYorkAiPolicySludgeTranslation,
   "chatgpt-gpt63-astra-upgrade": chatGptGpt63AstraUpgradeTranslation,
   "google-pillowfort-ai-game-creation": googlePillowfortAiGameCreationTranslation,
+  "ai-photo-editing-false-memory": aiPhotoEditingFalseMemoryTranslation,
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {

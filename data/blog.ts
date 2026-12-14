@@ -21,75 +21,565 @@
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    id: "65",
-    slug: "nano-banana-3-ai-editing",
-    title: "نانو بانانا ۳ گوگل؛ دور جدید ویرایش تصویر با هوش مصنوعی",
-    excerpt: "مدل نانو بانانا ۳ گوگل امکان ویرایش لایه‌ای، سایه تطبیقی و متن در تصویر را می‌دهد؛ عکس را دوباره بسازید نه از صفر.",
+    id: "66",
+    slug: "ai-photo-editing-false-memory",
+    title: "ویرایش عکس با هوش مصنوعی می‌تواند خاطرات واقعی شما را بازنویسی کند؛ هشدار پژوهشگران",
+    excerpt: "پژوهشگران دانشگاه کلرادو بولدر و MIT می‌گویند عکسِ ویرایش‌شده با هوش مصنوعی مثل نشانهٔ پس از رویداد عمل می‌کند و مرور مکررش می‌تواند خاطرهٔ واقعی را آرام بازنویسی کند؛ راهکار: نسخهٔ اصلی را نگه دارید.",
     content: `<div class="space-y-8 text-slate-800 leading-relaxed">
   <!-- Hero Answer -->
   <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
     <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
     <p class="text-sm text-slate-700 leading-relaxed font-medium">
-      <strong>گوگل مدل «نانو بانانا ۳» (Nano Banana 3) را منتشر کرده؛ مدلِ تصویر که ویرایش لایه‌ای، تنظیم سایه تطبیقی، تغییر متن در تصویر و ذخیره‌سازی لایه‌های مجزا را از یک عکس واقع‌گرا انجام می‌دهد — نه تولید تصویر از الصفر.</strong> با این مدل می‌توان یک عکس را آپلود کرد، část‌های آن را جابجا یا حذف کرد، سایه‌ها را تطبیق داد و حتی متن جدیدی روی لایه در تصویر قرار داد. طبق گزارش <a href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">WIRED (۱۳ دسامبر ۲۰۲۶)</a>، نانو بانانا ۳ dimer است که tone و shadow را به صورت هوشمند تطبیق می‌دهد و زمینه‌های transparent (Sticker) می‌سازد؛ از طریق Gemini و Flow قابل دسترسی است و به کاربران شرکت گوگل會員 अधिक کوotas می‌دهد.
+      <strong>بله؛ ویرایش عکس با هوش مصنوعی می‌تواند خاطرهٔ واقعی شما را تغییر دهد. حافظهٔ انسان مثل یک فایل ثابت ذخیره نمی‌شود، بلکه هر بار «بازسازی» می‌شود و عکسِ ویرایش‌شده به‌عنوان «نشانهٔ پس از رویداد» عمل می‌کند: مرور مکرر نسخهٔ آراسته، روایت ذهنی شما از گذشته را آرام و پیوسته بازنویسی می‌کند.</strong> وقتی با ابزارهای هوش مصنوعی امروزی — حذف شیء، حذف آدم اضافی، افزودن ابر یا شفاف‌تر کردن چهره — صحنه را «ایده‌آل» می‌کنید، مغز بعداً همان نسخهٔ دستکاری‌شده را به‌جای خاطره به خاطر می‌آورد. طبق گزارش <a href="https://www.digitaltrends.com/cool-tech/editing-images-using-ai-can-change-your-memroy/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Digital Trends (۱۱ دسامبر ۲۰۲۶)</a>، مرور پژوهشی ویل وو و الکساندرا باراش در دانشگاه کلرادو بولدر و آزمایش جداگانهٔ پژوهشگران MIT با دانشمند حافظه، الیزابت لوفتوس، نشان می‌دهد تصاویر ویرایش‌شده با AI می‌توانند خاطرهٔ دروغین بکارند و اطمینان افراد به یادِ تحریف‌شده را تا حدود ۱٫۱۹ برابر افزایش دهند.
     </p>
   </div>
 
   <!-- CTA 1 -->
   <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
-    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا تیم خلاقانه شما نیاز به ویرایش سریع تصاویر و بنرهای تبلیغاتی دارد؟ با ما مشورت کنید.</p>
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا خانواده یا سازمان شما از ابزارهای هوش مصنوعی استفادهٔ آگاهانه می‌کند؟ سوادِ تصویری و هوش مصنوعی را با ما شروع کنید.</p>
     <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
       دریافت مشاوره تخصصی و سفارش
     </a>
   </div>
 
   <!-- Section 1 -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">نانو بانانا ۳ چیست و چه چیزی را تکرار می‌کند؟</h2>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">ویرایش هوشمند عکس چگونه خاطره را بازنویسی می‌کند؟</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    نانو بانانا ۳ مدلِ تولید و ویرایش تصویر گوگل است که روی «دقت و کنترل» تمرکز دارد. برخلاف مدل‌های قبلی که صرفاً تصویر از متن می‌ساختند (text-to-image)، این مدل روی تصویر موجود کار می‌کند: می‌توان سایه تطبیقی بزنید، لایه‌ها را جابجا کنید، قسمت‌ها را حذف کنید و متن جدید روی تصویر بنویسید — همه با افزودن لایه جدید نه بازنویسی کل تصویر.
+    حافظهٔ انسان مثل فایل ثابت ذخیره نمی‌شود؛ هر بار به‌یادآوری، دوباره «بازسازی» می‌شود. عکسِ ویرایش‌شده با هوش مصنوعی بعد از رویداد دیده می‌شود و مثل یک «نشانهٔ پس از رویداد» روایت ذهنی را جابه‌جا می‌کند: مرور مکرر نسخهٔ آراسته، جزئیات واقعی را کم‌رنگ و نسخهٔ ایده‌آل را بخشی از خاطره می‌کند.
   </p>
   <p>
-    قدرت این مدل در این است که نه تنها تصویر جدید تولید می‌کند، بلکه روی عکس آپلود شده تغییرات می‌آورد که واقعی به نظر می‌رسد. مثلاً می‌توان یک عکس در کف کار را آپلود کرد، سایه‌ها را تغییر داد و آن را روی بنر تبلیغاتی قرار داد بدون نیاز به فتوشاپ یا متخصص گرافیک. این یعنی هزینه و زمان ویرایش تصویر برای سازمان‌ها کمتر می‌شود.
+    مثال خودِ پژوهش گویاست: اگر جمعیتِ جلوی گرند کنیون را از عکس حذف کنید تا تنها به نظر برسید، تماشای مکرر همان تصویر بعداً می‌تواند سفر را آرام‌تر و دل‌انگیزتر از آنچه واقعاً بود به یادتان بیاورد. ویل وو در این باره می‌گوید: «خاطره‌های ما واقعاً ثابت نیستند؛ می‌توانند تحت تأثیر تصویرها یا نشانه‌هایی قرار بگیرند که بعد از یک تجربه می‌بینیم.»
   </p>
+
   <!-- Section 2 -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">نانو بانانا ۳ در برابر ابزارهای قبلی ویرایش تصویر</h2>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مطالعهٔ کلرادو بولدر چه می‌گوید؟</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    نانو بانانا ۳ روی «ویرایش» تمرکز دارد نه «تولید از صفر». یعنی شما یک عکس واقع‌گرا را دارید و قسمت‌هایی از آن را تغییر می‌دهید، نه اینکه مدل از ابتدا یک تصویر بسازد. برای سازمان‌هایی که قبلاً بنر، عکس محصول، عکس ομάδα یا تصاویر تیم دارند، این یعنی بازسازی نیست بلکه به‌روزرسانی و شخصی‌سازی است.
+    ویل وو (دانشجوی دکترای بازاریابی) و الکساندرا باراش (استاد بازاریابی) در دانشکدهٔ بازرگانی لیدز دانشگاه کلرادو بولدر، در مرور پژوهشی‌ای که به‌زودی در مجلهٔ Current Opinion in Psychology منتشر می‌شود استدلال می‌کنند ابزارهای ویرایش تصویر نه‌تنها عکس، بلکه حافظه را هم ویرایش می‌کنند؛ تصویرِ ایده‌آل‌شده به مرور معیارِ «چه چیزی واقعاً رخ داد» را جابه‌جا می‌کند.
   </p>
   <p>
-    برای مثال، یک عکس مناسبی دارید اما سایه ناهماهنگ است، یا یک بنر تبلیغاتی دارید و می‌خواهید تاریخ یا قیمت روی آن را تغییر دهید. با نانو بانانا ۳ این کار در دقایقی انجام می‌شود و نیاز به متخصص گرافیک یا بازطراحی کامل تصویر نیست.
+    جالب اینکه خود وو رفتارش عوض شده: «حالا وقتی ابری یا آدمی را از عکس حذف می‌کنم آگاهانه‌تر عمل می‌کنم، چون می‌دانم ممکن است خاطرهٔ آن تجربه را بعداً تغییر دهد.» باید منصف بود: این مرور یک «تألیف مفهومی و برنامهٔ پژوهشی» است؛ یعنی علم هنوز در حال اندازه‌گیری اثر بلندمدت است و نتیجه‌گیری قطعی هنوز جای کار دارد.
   </p>
 
   <!-- Section 3 -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">قابلیت‌های کلیدی نانو بانانا ۳</h2>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">آزمایش MIT و الیزابت لوفتوس: کاشت خاطرهٔ دروغین</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    این مدل چهار قابلیت اصلی دارد: (۱) ویرایش لایه‌ای — می‌توان část‌های یک تصویر را جابجا، حذف یا افزود کرد بدون بازنویسی کل تصویر؛ (۲) سایه تطبیقی — سایه‌ها بر اساس نور محیط تصویر تنظیم می‌شوند؛ (۳) تغییر متن در تصویر — می‌توان متن موجود را جایگزین کرد یا متن جدیدی اضافه کرد؛ (۴) ذخیره‌سازی لایه‌های مجزا — لایه‌های مختلف تصویر را به صورت جداگانه نگه‌داری کنید.
+    در مطالعه‌ای جداگانه، پژوهشگران MIT و دانشمند حافظه الیزابت لوفتوس نشان دادند تصاویر ویرایش‌شده با هوش مصنوعی می‌توانند خاطرهٔ دروغین «بکارند» و اطمینان افراد به یادِ تحریف‌شده را حدود ۱٫۱۹ برابرِ حالت کنترل بالا ببرند؛ یعنی نه‌فقط محتوای خاطره، بلکه میزان اطمینانِ ما به آن هم تحریف می‌شود.
   </p>
   <p>
-    این چهار قابلیت به خدمت خلاقان، دیزاینرها، بازاریابان و کارکنان سازمانی کمک می‌کند تا تصاویر را در مدت زمانی کوتاه‌تر و با هزینه کمتر آماده‌سازی کنند. برای دigiNoron، این یعنی مشتریانمان می‌توانند محتوای بوم‌تر و شخصی‌تر بسازند بدونneed به ابزارهای سنگین و گران‌قیمت.
+    خاطرهٔ دروغین یعنی فرد رویدادی را به یاد می‌آورد که آن‌گونه اتفاق نیفتاده — و چون عکس در ذهن ما جای «سند» را دارد، تصویر جعلی خاطرهٔ کاذب را محکم‌تر می‌کند. جزئیات این پژوهش با عنوان «Synthetic Human Memories» در <a href="https://www.media.mit.edu/publications/synthetic-human-memories/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">صفحهٔ انتشارات MIT Media Lab</a> منتشر شده است.
   </p>
 
   <!-- Section 4 -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">دسترسی و استفاده از نانو بانانا ۳</h2>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">وقتی الگوریتم‌ها هم خاطرات را گزینش می‌کنند</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    نانو بانانا ۳ از طریق Gemini، چت‌بات گوگل، و Flow، فضای خلاقانه گوگل قابل دسترسی است. کاربران رایگان به تعداد محدودی از تولیدات دسترسی دارند و مشترکین پلان‌های گوگل کووتا و ویژگی‌های بیشتر دارند. Reece Rogers، نویسنده Віред، از نسخه دسکتاپ Flow برای تست‌های خود استفاده کرد.
+    خطر فقط ابزار ویرایش نیست؛ الگوریتم‌ها هم خاطره را «تنظیم» می‌کنند. قبل از سفر، ریلزها و فیدها انتظارِ نسخهٔ اینستاگرامیِ مقصد را می‌سازند و بعد از سفر، مرورهای خودکارِ سالانه تصمیم می‌گیرند کدام لحظه‌ها تقویت و ماندگار شوند؛ یعنی هم قبل و هم بعد از تجربه، یک لایهٔ گزینش ماشینی روی حافظه نشسته است.
   </p>
   <p>
-    مدل برای diffusion است نه fermentative — یعنی روی تصویر موجود کار می‌کند نه تصویر جدید از هیچی. این تفاوت مهم است چون برای کارهای سازمانی معمولاً می‌خواهید تصویر موجود را بهبود بخشید نه از ابتدا بسازید. برای 신규 کاربران، راه‌اندازی ساده است و نیاز به دانش فنی ندارد.
+    وو و باراش می‌نویسند دنبال‌کردن لحظه‌های «قابل‌اشتراک» توجه را از خودِ تجربه می‌گیرد. وو می‌پرسد: «آیا در نهایت تعطیلات‌مان را به نسخهٔ ایده‌آلی که با هوش مصنوعی ساخته‌ایم شبیه‌تر به یاد می‌آوریم تا آنچه واقعاً رخ داد؟» یک یافتهٔ جانبی هم جالب است: صرفِ دانستن اینکه دیگران پست شما را دیده‌اند، می‌تواند همان تجربه را دلپذیرتر به یادتان بیاورد.
   </p>
+
+  <!-- Section 5 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مطالعهٔ CHI ۲۰۲۶: مرز واقعیت ظرف هفت روز محو می‌شود</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    یک مطالعهٔ ارائه‌شده در کنفرانس CHI ۲۰۲۶ نشان می‌دهد کاربران معمولاً ظرف حدود هفت روز فراموش می‌کنند کدام جزئیات عکس با هوش مصنوعی تغییر کرده بود؛ یعنی مرزِ میان عکسِ واقعی و نسخهٔ دستکاری‌شده خیلی زود در ذهن محو می‌شود و تصویرِ نهایی همان چیزی می‌شود که «به یاد داریم».
+  </p>
+  <p>
+    نتیجهٔ عملی روشن است: اگر نسخهٔ اصلی را نگه ندارید، بعداً هیچ مرجعی برای بازبینی واقعیت ندارید. به همین دلیل پیام محققان اعتدال است؛ خودِ وو جمله‌ای دارد که فلسفهٔ کل ماجرا را جمع می‌کند: «هرچقدر می‌خواهید با هوش مصنوعی ویرایش کنید، اما نگاتیوها را دور نیندازید.»
+  </p>
+
+  <!-- Section 6 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چرا این هشدار برای کودکان و نوجوانان جدی‌تر است؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    کودکان و نوجوانان هم پرکاربردترین گروهِ فیلترها و ابزارهای ویرایش‌اند و هم کمترین تجربه را در «بررسی منبع» دارند؛ تشخیص اینکه کدام تصویر دستکاری شده برایشان سخت‌تر است و روایتِ آراسته‌شده زودتر جای واقعیت را در حافظه‌شان می‌گیرد.
+  </p>
+  <p>
+    دیدگاه دیجی‌نورون این است که «سواد تصویری» باید مثل خواندن و نوشتن، از سنین پایین تمرین شود: مقایسهٔ نسخهٔ قبل و بعد، پرسیدن «کدام نسخه واقعی است؟» و گفت‌وگو دربارهٔ اینکه چرا ویرایش می‌کنیم. در <a href="/fa/services/kids-and-teens" class="text-indigo-700 underline font-semibold">دوره‌های هوش مصنوعی کودکان و نوجوانان دیجی‌نورون</a> همین تمرین‌ها بخشی از پروژه‌های کلاسی است؛ برای والدینی که تازه شروع کرده‌اند، <a href="/fa/blog/what-age-should-kids-start-learning-ai" class="text-indigo-700 underline font-semibold">این راهنمای سنِ شروع یادگیری هوش مصنوعی</a> نقطهٔ خوبی است.
+  </p>
+
+  <!-- Section 7 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چه باید کرد؟ راهنمای عملی برای خانواده‌ها و تیم‌ها</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    سه عادت ساده ریسک را کم می‌کند: (۱) نسخهٔ اصلی عکس‌های مهم را نگه دارید و ویرایش را روی یک کپی انجام دهید؛ (۲) برای خاطره‌های مهم و شخصی، محتوای صحنه را تغییر ندهید؛ (۳) دربارهٔ ویرایش با فرزندانتان حرف بزنید تا «تغییرِ عکس» در خانواده موضوعی عادی و قابل‌گفتن باشد.
+  </p>
+  <p>
+    برای کسب‌وکارها هم پیام روشنی دارد: در محتوای بازاریابی، تصویرِ واقعی سرمایهٔ اعتماد است. به‌سازی کیفی یک عکس (روشنایی، حذف سیم برق) با بازسازی صحنه (حذف آدم‌ها، اضافه‌کردن عناصر) تفاوت ماهوی دارد و مرز این دو باید شفاف بماند. تحلیل ما دربارهٔ <a href="/fa/blog/what-ai-cant-do-yet" class="text-indigo-700 underline font-semibold">مرزهای هوش مصنوعی در کارهای انسانی</a> همین زاویه را عمیق‌تر بررسی می‌کند.
+  </p>
+
+  <!-- Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: ویرایش دستی، فیلترهای معمولی و ویرایش هوشمند عکس</h2>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 text-right">ویژگی</th>
+          <th class="p-3 text-right">ویرایش دستی (فتوشاپ)</th>
+          <th class="p-3 text-right">فیلترهای معمولی</th>
+          <th class="p-3 text-right">ویرایش هوشمند (AI)</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">سرعت و مهارت لازم</td>
+          <td class="p-3">ساعت‌ها + مهارت تخصصی</td>
+          <td class="p-3">ثانیه‌ها، یک‌ضربه</td>
+          <td class="p-3">ثانیه‌ها، با یک دستور زبان طبیعی</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">نوع تغییر</td>
+          <td class="p-3">دقیق و کنترل‌شده</td>
+          <td class="p-3">محدود (روشنایی، رنگ، چهره)</td>
+          <td class="p-3">ساختاری (حذف شیء/آدم، افزودن ابر، بازسازی صحنه)</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">واقع‌نمایی خروجی</td>
+          <td class="p-3">بسته به مهارت کاربر</td>
+          <td class="p-3">کم تا متوسط</td>
+          <td class="p-3">بسیار بالا و تقریباً بی‌نقص</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">ریسک بازنویسی خاطره*</td>
+          <td class="p-3">کم (به‌ندرت مرور می‌شود)</td>
+          <td class="p-3">متوسط</td>
+          <td class="p-3">بالاتر (خروجی باورپذیر + مرور مکرر در گالری)</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">توصیهٔ پژوهشگران</td>
+          <td class="p-3">نسخهٔ اصلی را نگه دارید</td>
+          <td class="p-3">اعتدال</td>
+          <td class="p-3">اعتدال + نگهداری نسخهٔ اصلی («نگاتیوها»)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    * این ستون تحلیل تحریریه بر پایهٔ منطق پژوهش است (نشانهٔ پس از رویداد + واقع‌نمایی بالاتر خروجی)، نه عددِ گزارش‌شده در مطالعه. خلاصهٔ جدول: هرچه ویرایش سریع‌تر و باورپذیرتر شده، مراقبت از «نسخهٔ واقعیت» مهم‌تر شده است.
+  </p>
+
+  <!-- CTA 2 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید تیم یا فرزندتان استفادهٔ درست و آگاهانه از ابزارهای هوش مصنوعی را یاد بگیرد؟ مشاورهٔ تخصصی ما را رزرو کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Pitfalls -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پنج اشتباه رایج دربارهٔ ویرایش عکس با هوش مصنوعی</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۱. فکر می‌کنم ویرایش فقط روی عکس می‌ماند</p>
+      <p>عکسِ ویرایش‌شده یک «نشانهٔ پس از رویداد» است؛ هر مرور آن در گالری، فرصتی برای جابه‌جایی روایت ذهنی است. اثر یک‌باره نیست، تجمعی است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۲. نسخهٔ اصلی را حذف می‌کنم و همان نسخهٔ ویرایش‌شده را نگه می‌دارم</p>
+      <p>بدون نسخهٔ اصلی، بعداً هیچ مرجعی برای بازبینی واقعیت ندارید؛ مخصوصاً که مطالعهٔ CHI ۲۰۲۶ نشان می‌دهد جزئیاتِ تغییرکرده ظرف حدود هفت روز از یاد می‌رود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۳. گمان می‌کنم «خاطرهٔ دروغین» یعنی دروغ گفتن</p>
+      <p>فرد واقعاً به یادِ تحریف‌شده باور دارد؛ آزمایش MIT حتی نشان داد اطمینانِ افراد به یادِ غلط حدود ۱٫۱۹ برابر می‌شود. صداقتِ فردی مانعِ تحریفِ حافظه نیست.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۴. فقط ابزار ویرایش را مقصر می‌دانم</p>
+      <p>گزینش الگوریتمی هم مؤثر است: ریلزهای قبل از سفر انتظارات را می‌سازند و مرورهای خودکارِ سالانه تصمیم می‌گیرند کدام لحظه تقویت شود. عکسِ ویرایش‌شده فقط یک لایهٔ ماجراست.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
+      <p class="font-bold text-slate-900 mb-2">۵. کودک را از فیلتر و ویرایش منع می‌کنم، به‌جای آموزش</p>
+      <p>ممنوعیتِ خالی معمولاً استفادهٔ پنهان می‌سازد. مؤثرتر آن است که با هم «قبل و بعد» را مقایسه کنید و بپرسید «کدام نسخه واقعی است؟» — سواد تصویری با تمرین ساخته می‌شود، نه با جریمه.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Q&As -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار (جست‌وجوی صوتی)</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا ویرایش عکس با هوش مصنوعی خاطره را واقعاً تغییر می‌دهد؟</p>
+      <p>می‌تواند. طبق مرور پژوهشی دانشگاه کلرادو بولدر، عکسِ ویرایش‌شده مثل نشانهٔ پس از رویداد عمل می‌کند و مرور مکررش می‌تواند روایت ذهنی شما از گذشته را آرام بازنویسی کند؛ آزمایش MIT هم کاشت خاطرهٔ دروغین با تصویرِ دستکاری‌شده را نشان داده است.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">خاطرهٔ کاذب (False Memory) چیست؟</p>
+      <p>یعنی فرد رویدادی را به یاد می‌آورد که آن‌گونه اتفاق نیفتاده — با جزئیات و احساسِ کاملاً واقعی. دانشمند حافظه الیزابت لوفتوس نشان داده تصاویر دستکاری‌شده می‌توانند چنین خاطره‌ای بسازند و اطمینان فرد به آن را هم بالا ببرند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">حذف یک نفر اضافی از عکس ضرری دارد؟</p>
+      <p>به خودیِ خود یک‌بار ویرایش فاجعه نیست؛ مسئله مرورِ مکررِ نسخهٔ تغییرکرده است که به‌مرور جای خاطرهٔ واقعی را می‌گیرد. راه حوشیدن ساده است: نسخهٔ اصلی را نگه دارید و ویرایش را روی کپی انجام دهید.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چطور جلوی بازنویسی خاطره را بگیرم؟</p>
+      <p>سه کار: نسخهٔ اصلی عکس‌های مهم را نگه دارید؛ برای خاطره‌های شخصی، محتوای صحنه را تغییر ندهید؛ و دربارهٔ ویرایش با اعضای خانواده حرف بزنید تا آگاهانه ببینند و انتخاب کنند.</p>
+    </div>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">برای برنامه‌ریزی آموزش سوادِ هوش مصنوعی و تصویری در خانواده یا سازمان‌تان، با گروه دیجی نورون تماس بگیرید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">این پژوهش‌ها کی منتشر شده‌اند و اعتبارشان چقدر است؟</p>
+      <p>مرور پژوهشی ویل وو و الکساندرا باراش (دانشگاه کلرادو بولدر) به‌زودی در Current Opinion in Psychology منتشر می‌شود و ماهیتاً «برنامهٔ پژوهشی» است؛ یعنی علم هنوز در حال بررسی اثر بلندمدت است. در کنارش، آزمایش تجربی پژوهشگران MIT با الیزابت لوفتوس نشان داده تصاویر ویرایش‌شده با AI می‌توانند خاطرهٔ دروغین ایجاد کنند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">عدد «۱٫۱۹ برابر» دقیقاً یعنی چه؟</p>
+      <p>یعنی افرادی که تصویر ویرایش‌شده را دیده بودند، حدود ۱٫۱۹ برابرِ گروه کنترل به یادِ تحریف‌شده‌شان اطمینان داشتند؛ نه‌فقط محتوای خاطره، بلکه اطمینان به آن هم تحریف می‌شود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا باید ویرایش عکس را کلاً کنار بگذارم؟</p>
+      <p>نه؛ پیام پژوهشگران اعتدال است نه ممنوعیت: ویرایش کنید، اما نسخهٔ اصلی را نگه دارید و برای خاطره‌های مهم و شخصی محتوای صحنه را تغییر ندهید.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">مطالعهٔ CHI ۲۰۲۶ چه کشف کرد؟</p>
+      <p>نشان داد کاربران معمولاً ظرف حدود هفت روز فراموش می‌کنند کدام جزئیات عکس با هوش مصنوعی تغییر کرده بود؛ برای همین بدون نسخهٔ اصلی، تمایز واقعیت و ویرایش خیلی زود گم می‌شود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">این هشدار چه ربطی به گوشی‌های امروزی دارد؟</p>
+      <p>تقریباً همهٔ گوشی‌های مدرن حذف شیء، حذف آدم اضافی، افزودن ابر و بهسازی چهره را دارند؛ هرچه خروجی واقعی‌تر شود، تفکیک عکسِ واقعی از نسخهٔ ویرایش‌شده سخت‌تر و سوادِ تصویری مهم‌تر می‌شود.</p>
+    </div>
+  </div>
+
+  <!-- Author Box -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm mt-8">
+    <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
+    <p class="text-sm text-slate-700 leading-relaxed mt-3">
+      گروه تخصصی دیجی نورون با بیش از ۵ سال سابقه در پروژه‌های واقعی هوش مصنوعی — از صنایع نفت، آب و مدیریت شهری تا خرده‌فروشی بزرگ — مقالات و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌گیری آگاهانه در عصر هوش مصنوعی آماده می‌کند.
+    </p>
+    <div class="mt-5 p-4 bg-white/70 border border-indigo-200 rounded-xl">
+      <img src="/images/blog/diginoron-logo.png" alt="لوگوی گروه تخصصی دیجی نورون" class="w-full max-w-xs mx-auto rounded-lg" />
+    </div>
+  </div>
+
+  <!-- Section 5 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مقایسه نانو بانانا ۳ با ابزارهای قبلی ویرایش تصویر</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    ابزارهای قبلی ویرایش تصویر دو دسته اصلی هستند:(۱) ابزارهای سنتی مثل فتوشاپ که نیاز به مهارت و زمان دارند و (۲) ابزارهای AI قبلی که تصویر را از ابتدا بازسازی می‌کردند و جزئیات را از دست می‌دادند. نانو بانانا ۳ یک مسیر متوسطی است: روی تصویر موجود کار می‌کند و جزئیات را حفظ می‌کند.
+  </p>
+  <p>
+    برای سازمان‌های که هر ماه ده‌ها بنر و عکس تولید می‌کنند، این یعنی کاهش زمان تولید تا اندازه‌ی زیادی. برای دigiNoron، این یعنی مشتریانمان می‌توانند محتوای بوم‌تر بسازند بدون نیاز به بازطراحی کامل.
+  </p>
+
+  <!-- Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: نانو بانانا ۳ در برابر ابزارهای قبلی</h2>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 text-right">ویژگی</th>
+          <th class="p-3 text-right">ابزارهای سنتی (فتوشاپ و شرکت)</th>
+          <th class="p-3 text-right">ابزارهای AI قبلی</th>
+          <th class="p-3 text-right">نانو بانانا ۳</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">ورودی</td>
+          <td class="p-3">عکس دستی + maskediting</td>
+          <td class="p-3">متنprompt → عکس جدید</td>
+          <td class="p-3">عکس موجود + دستور ویرایش</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">حفظ جزئیات</td>
+          <td class="p-3">بالي (دستی)</td>
+          <td class="p-3">ضعیف (بازسازی کامل)</td>
+          <td class="p-3">بالاتر (ویرایش لایه‌ای)</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">ساخت لایه</td>
+          <td class="p-3">دستی وComplex</td>
+          <td class="p-3">ندارد</td>
+          <td class="p-3">لایه‌های مجزا قابل ذخیره</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">سرعت</td>
+          <td class="p-3">ساعت‌ها</td>
+          <td class="p-3">دقیقه‌ها اما بازسازی</td>
+          <td class="p-3">دقایقی و ویرایش المباشر</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">مهارت لازم</td>
+          <td class="p-3">بالا (متخصص گرافیک)</td>
+          <td class="p-3">میان‌وبال</td>
+          <td class="p-3">پایین (دستور زبان طبیعی)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="text-sm text-slate-600">
+    جمع‌بندی جدول: نانو بانانا ۳ سریع‌تر از ابزارهای سنتی است و دقیق‌تر از ابزارهای AI قبلی که تصویر را از ابتدا بازسازی می‌کردند. برای سازمان‌هایی که محتوای بصری پرحجم تولید می‌کنند، این تفاوت حیاتی است.
+  </p>
+  <!-- Pitfalls -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">۵ اشتباه رایج در فهم نانو بانانا ۳</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">۱. فکر کردن نانو بانانا ۳ عکس از ابتدا می‌سازد</p>
+      <p class="text-sm text-slate-700">خیر. این مدل روی عکس موجود ویرایش می‌کند نه تصویر جدید از هیچی. برای تولید عکس جدید از صفر، مدل‌های دیگری مثل ایمیجنت در Gemini وجود دارد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">۲. انتظار دقت ۱۰۰٪ در ویرایش متن تصویر</p>
+      <p class="text-sm text-slate-700">تغییر متن روی تصویر ممکن است خطا داشته باشد، به‌ویژه در فونت‌های پیچیده یا متن نااضح. همیشه نتیجه را بررسی کنید.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">۳. غفلت از حفظ لایه‌ها</p>
+      <p class="text-sm text-slate-700">لایه‌های مجزا را ذخیره کنید تا بعداً بتوانید آن‌ها را جداگانه ویرایش کنید، نه اینکه کل تصویر را دوباره بازسازی کنید.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">۴. استفاده برای محتوای حساس بدون بررسی</p>
+      <p class="text-sm text-slate-700">ویرایش عکس‌های شناسایی یا اسناد رسمی با AI نیاز به بازبینی انسانی دارد تا از جعل یا خطا جلوگیری شود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
+      <p class="font-bold text-slate-900 mb-1">۵. فکر کردن جایگزین متخصص گرافیک است</p>
+      <p class="text-sm text-slate-700">نانو بانانا ۳ برای ویرایش سریع و پرحجم مناسب است، اما برای طراحی‌های پیچیده و برندینگ هنوز متخصص گرافیک نیاز است.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Q&A -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های سریع (دستیارهای صوتی)</h2>
+  <div class="space-y-3">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">نانو بانانا ۳ چیست؟</p>
+      <p class="text-sm text-slate-700">مدل ویرایش تصویر گوگل که روی عکس موجود edit می‌کند نه تولید از صفر، از طریق Gemini و Flow قابل دسترسی است.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">آیا می‌توان متن روی عکس تغییر داد؟</p>
+      <p class="text-sm text-slate-700">بله، نانو بانانا ۳ امکان تغییر متن موجود یا افزودن متن جدید روی تصویر را فراهم می‌کند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">آیا نانو بانانا ۳ رایگان است؟</p>
+      <p class="text-sm text-slate-700">از طریق Gemini قابل استفاده است؛ مشترکین پлан‌های گوگل کووتا و ویژگی‌های بیشتر دارند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">چه حرفه‌ای‌هایی می‌توانند استفاده کنند؟</p>
+      <p class="text-sm text-slate-700">گرافیک-designers، بازاریابان، مدیران محتوا و هر کسی که نیاز به ویرایش سریع تصویر دارد.</p>
+    </div>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا تیم شما نیاز به ویرایش سریع تصاویر و محتوای بصری دارد؟ با ما مشورت کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- DigiNoron Group -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">گروه تخصصی دیجی نورون: شریک شما در تولید محتوای بصری هوشمند</h2>
+  <p>
+    گروه تخصصی دیجی نورون با بیش از ۵ سال تجربه در پروژه‌های واقعی هوش مصنوعی — از صنایع نفت و گاز، آب و شهری تا خرده‌فروشی بزرگ — مقالات و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌گیری آگاهانه در عصر هوش مصنوعی آماده می‌کند.
+  </p>
+  <p>
+    رویکرد ما با موج‌های تازهٔ فناوری تغییر نمی‌کند: هر پروژه با ممیزی شروع می‌شود، نه با وعده. اگر می‌خواهید دربارهٔ تولید محتوای بصری با هوش مصنوعی یا <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">راهکارهای هوش مصنوعی سازمانی</a> بیشتر بدانید، <a href="/fa/contact" class="text-indigo-700 underline font-semibold">با ما در تماس باشید</a>.
+  </p>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">نانو بانانا ۳ چه زمانی عرضه شد؟</p>
+      <p>گوگل نانو بانانا ۳ را در دسامبر ۲۰۲۶ عرضه کرد و از طریق Gemini و Flow قابل دسترسی است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا نانو بانانا ۳ عکس از ابتدا می‌سازد؟</p>
+      <p>خیر. این مدل روی عکس موجود ویرایش می‌کند (لایه‌ای، سایه تطبیقی، تغییر متن) نه تولید عکس جدید از صفر.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چه حرفه‌ای‌هایی می‌توانند از نانو بانانا ۳ بهره ببرند؟</p>
+      <p>گرافیک-designers، بازاریابان، مدیران محتوا و سازمان‌هایی که نیاز به تولید محتوای بصری پرحجم دارند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا نتیجه‌ای که نانو بانانا ۳ می‌دهد دقیق است؟</p>
+      <p>بسیار خوب است اما همیشه باید بررسی شود، به‌ویژه در متن روی تصویر و فونت‌های پیچیده.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چطور می‌توانم از نانو بانانا ۳ استفاده کنم؟</p>
+      <p>از طریق Gemini چت‌بات گوگل یا فضای خلاقانه Flow. کاربران رایگان به تعداد محدودی دسترسی دارند و مشترکین کووتا بیشتر دارند.</p>
+    </div>
+  </div>
+
+  <!-- Section 5 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مقایسه نانو بانانا ۳ با ابزارهای قبلی ویرایش تصویر</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    ابزارهای قبلی ویرایش تصویر دو دسته اصلی هستند:(۱) ابزارهای سنتی مثل فتوشاپ که نیاز به مهارت و زمان دارند و (۲) ابزارهای AI قبلی که تصویر را از ابتدا بازسازی می‌کردند و جزئیات را از دست می‌دادند. نانو بانانا ۳ یک مسیر متوسطی است: روی تصویر موجود کار می‌کند و جزئیات را حفظ می‌کند.
+  </p>
+  <p>
+    برای سازمان‌های که هر ماه ده‌ها بنر و عکس تولید می‌کنند، این یعنی کاهش زمان تولید تا اندازه‌ی زیادی. برای دigiNoron، این یعنی مشتریانمان می‌توانند محتوای بوم‌تر بسازند بدون نیاز به بازطراحی کامل.
+  </p>
+
+  <!-- Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: نانو بانانا ۳ در برابر ابزارهای قبلی</h2>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-200 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 text-right">ویژگی</th>
+          <th class="p-3 text-right">ابزارهای سنتی (فتوشاپ و شرکت)</th>
+          <th class="p-3 text-right">ابزارهای AI قبلی</th>
+          <th class="p-3 text-right">نانو بانانا ۳</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">ورودی</td>
+          <td class="p-3">عکس دستی + maskediting</td>
+          <td class="p-3">متنprompt → عکس جدید</td>
+          <td class="p-3">عکس موجود + دستور ویرایش</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">حفظ جزئیات</td>
+          <td class="p-3">بالي (دستی)</td>
+          <td class="p-3">ضعیف (بازسازی کامل)</td>
+          <td class="p-3">بالاتر (ویرایش لایه‌ای)</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">ساخت لایه</td>
+          <td class="p-3">دستی وComplex</td>
+          <td class="p-3">ندارد</td>
+          <td class="p-3">لایه‌های مجزا قابل ذخیره</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">سرعت</td>
+          <td class="p-3">ساعت‌ها</td>
+          <td class="p-3">دقیقه‌ها اما بازسازی</td>
+          <td class="p-3">دقایقی و ویرایش المباشر</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">مهارت لازم</td>
+          <td class="p-3">بالا (متخصص گرافیک)</td>
+          <td class="p-3">میان‌وبال</td>
+          <td class="p-3">پایین (دستور زبان طبیعی)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="text-sm text-slate-600">
+    جمع‌بندی جدول: نانو بانانا ۳ سریع‌تر از ابزارهای سنتی است و دقیق‌تر از ابزارهای AI قبلی که تصویر را از ابتدا بازسازی می‌کردند. برای سازمان‌هایی که محتوای بصری پرحجم تولید می‌کنند، این تفاوت حیاتی است.
+  </p>
+  <!-- Pitfalls -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">۵ اشتباه رایج در فهم نانو بانانا ۳</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">۱. فکر کردن نانو بانانا ۳ عکس از ابتدا می‌سازد</p>
+      <p class="text-sm text-slate-700">خیر. این مدل روی عکس موجود ویرایش می‌کند نه تصویر جدید از هیچی. برای تولید عکس جدید از صفر، مدل‌های دیگری مثل ایمیجنت در Gemini وجود دارد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">۲. انتظار دقت ۱۰۰٪ در ویرایش متن تصویر</p>
+      <p class="text-sm text-slate-700">تغییر متن روی تصویر ممکن است خطا داشته باشد، به‌ویژه در فونت‌های پیچیده یا متن نااضح. همیشه نتیجه را بررسی کنید.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">۳. غفلت از حفظ لایه‌ها</p>
+      <p class="text-sm text-slate-700">لایه‌های مجزا را ذخیره کنید تا بعداً بتوانید آن‌ها را جداگانه ویرایش کنید، نه اینکه کل تصویر را دوباره بازسازی کنید.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">۴. استفاده برای محتوای حساس بدون بررسی</p>
+      <p class="text-sm text-slate-700">ویرایش عکس‌های شناسایی یا اسناد رسمی با AI نیاز به بازبینی انسانی دارد تا از جعل یا خطا جلوگیری شود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
+      <p class="font-bold text-slate-900 mb-1">۵. فکر کردن جایگزین متخصص گرافیک است</p>
+      <p class="text-sm text-slate-700">نانو بانانا ۳ برای ویرایش سریع و پرحجم مناسب است، اما برای طراحی‌های پیچیده و برندینگ هنوز متخصص گرافیک نیاز است.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Q&A -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های سریع (دستیارهای صوتی)</h2>
+  <div class="space-y-3">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">نانو بانانا ۳ چیست؟</p>
+      <p class="text-sm text-slate-700">مدل ویرایش تصویر گوگل که روی عکس موجود edit می‌کند نه تولید از صفر، از طریق Gemini و Flow قابل دسترسی است.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">آیا می‌توان متن روی عکس تغییر داد؟</p>
+      <p class="text-sm text-slate-700">بله، نانو بانانا ۳ امکان تغییر متن موجود یا افزودن متن جدید روی تصویر را فراهم می‌کند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">آیا نانو بانانا ۳ رایگان است؟</p>
+      <p class="text-sm text-slate-700">از طریق Gemini قابل استفاده است؛ مشترکین پлан‌های گوگل کووتا و ویژگی‌های بیشتر دارند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-1">چه حرفه‌ای‌هایی می‌توانند استفاده کنند؟</p>
+      <p class="text-sm text-slate-700">گرافیک-designers، بازاریابان، مدیران محتوا و هر کسی که نیاز به ویرایش سریع تصویر دارد.</p>
+    </div>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا تیم شما نیاز به ویرایش سریع تصاویر و محتوای بصری دارد؟ با ما مشورت کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- DigiNoron Group -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">گروه تخصصی دیجی نورون: شریک شما در تولید محتوای بصری هوشمند</h2>
+  <p>
+    گروه تخصصی دیجی نورون با بیش از ۵ سال تجربه در پروژه‌های واقعی هوش مصنوعی — از صنایع نفت و گاز، آب و شهری تا خرده‌فروشی بزرگ — مقالات و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌گیری آگاهانه در عصر هوش مصنوعی آماده می‌کند.
+  </p>
+  <p>
+    رویکرد ما با موج‌های تازهٔ فناوری تغییر نمی‌کند: هر پروژه با ممیزی شروع می‌شود، نه با وعده. اگر می‌خواهید دربارهٔ تولید محتوای بصری با هوش مصنوعی یا <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">راهکارهای هوش مصنوعی سازمانی</a> بیشتر بدانید، <a href="/fa/contact" class="text-indigo-700 underline font-semibold">با ما در تماس باشید</a>.
+  </p>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">نانو بانانا ۳ چه زمانی عرضه شد؟</p>
+      <p>گوگل نانو بانانا ۳ را در دسامبر ۲۰۲۶ عرضه کرد و از طریق Gemini و Flow قابل دسترسی است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا نانو بانانا ۳ عکس از ابتدا می‌سازد؟</p>
+      <p>خیر. این مدل روی عکس موجود ویرایش می‌کند (لایه‌ای، سایه تطبیقی، تغییر متن) نه تولید عکس جدید از صفر.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چه حرفه‌ای‌هایی می‌توانند از نانو بانانا ۳ بهره ببرند؟</p>
+      <p>گرافیک-designers، بازاریابان، مدیران محتوا و سازمان‌هایی که نیاز به تولید محتوای بصری پرحجم دارند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا نتیجه‌ای که نانو بانانا ۳ می‌دهد دقیق است؟</p>
+      <p>بسیار خوب است اما همیشه باید بررسی شود، به‌ویژه در متن روی تصویر و فونت‌های پیچیده.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چطور می‌توانم از نانو بانانا ۳ استفاده کنم؟</p>
+      <p>از طریق Gemini چت‌بات گوگل یا فضای خلاقانه Flow. کاربران رایگان به تعداد محدودی دسترسی دارند و مشترکین کووتا بیشتر دارند.</p>
+    </div>
+  </div>
+
 </div>`,
     category: "trends",
-    categoryName: "روندها و اخبار AI",
+    categoryName: "روندها و اخبار هوش مصنوعی",
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "تیم پژوهش و توسعه دیجی نورون",
       avatar: "/images/blog/diginoron-logo.png",
     },
-    date: "۲۳ آذر ۱۴۰۵",
+    date: "۲۰ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
-    image: "/images/blog/nano-banana-3-image-model.jpg",
+    image: "/images/blog/ai-photo-editing-false-memory.jpg",
     featured: true,
-    tags: ["نانو بانانا ۳", "ویرایش تصویر AI", "گوگل Gemini", "هوش مصنوعی-generative", "طراحی گرافیک", "تولید تصویر"],
-    faq: [],
+    tags: ["هوش مصنوعی", "ویرایش عکس", "خاطرهٔ دروغین", "الیزابت لوفتوس", "سواد رسانه‌ای", "سلامت دیجیتال"],
+    faq: [
+      {
+        question: "این پژوهش‌ها کی منتشر شده‌اند و اعتبارشان چقدر است؟",
+        answer: "مرور پژوهشی ویل وو و الکساندرا باراش (دانشگاه کلرادو بولدر) به‌زودی در Current Opinion in Psychology منتشر می‌شود و ماهیتاً «برنامهٔ پژوهشی» است؛ یعنی علم هنوز در حال بررسی اثر بلندمدت است. در کنارش، آزمایش تجربی پژوهشگران MIT با الیزابت لوفتوس نشان داده تصاویر ویرایش‌شده با AI می‌توانند خاطرهٔ دروغین ایجاد کنند."
+      },
+      {
+        question: "عدد «۱٫۱۹ برابر» در مطالعهٔ MIT دقیقاً یعنی چه؟",
+        answer: "یعنی افرادی که تصویر ویرایش‌شده را دیده بودند، حدود ۱٫۱۹ برابرِ گروه کنترل به یادِ تحریف‌شده‌شان اطمینان داشتند. نکته مهم این است که نه‌فقط محتوای خاطره، بلکه میزان «مطمئن بودن» فرد هم تحت تأثیر تصویرِ دستکاری‌شده قرار می‌گیرد."
+      },
+      {
+        question: "آیا باید ویرایش عکس را کلاً کنار بگذارم؟",
+        answer: "نه. پیام اصلی پژوهشگران اعتدال است، نه ممنوعیت: با AI هرچقدر می‌خواهید ویرایش کنید، اما نسخهٔ اصلی (مثل «نگاتیو» دوران آنالوگ) را نگه دارید و برای خاطره‌های مهم و شخصی، محتوای صحنه را تغییر ندهید."
+      },
+      {
+        question: "مطالعهٔ CHI ۲۰۲۶ چه کشف کرد؟",
+        answer: "یک مطالعهٔ ارائه‌شده در کنفرانس CHI ۲۰۲۶ نشان داد کاربران معمولاً ظرف حدود هفت روز فراموش می‌کنند کدام جزئیات عکس با هوش مصنوعی تغییر کرده بود؛ یعنی مرز عکس واقعی و نسخهٔ دستکاری‌شده خیلی زود در ذهن محو می‌شود."
+      },
+      {
+        question: "این موضوع چه ربطی به ابزارهای ویرایش گوشی‌های امروزی دارد؟",
+        answer: "تقریباً همهٔ گوشی‌های مدرن ابزارهای مشابهی دارند: حذف شیء، حذف آدم اضافی، افزودن ابر و بهسازی چهره. هرچه خروجی واقعی‌تر شود، تفکیک عکس واقعی از نسخهٔ ویرایش‌شده سخت‌تر می‌شود و سوادِ تصویری مهم‌تر."
+      },
+    ],
   },
   {
     id: "64",
@@ -101,7 +591,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
     <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
     <p class="text-sm text-slate-700 leading-relaxed font-medium">
-      <strong>گوگل «پیلوَفورت» (Pillowfort) را منتشر کرده: یک ابزار آزمایشیِ هوش مصنوعی که ایده‌ها، توصیف‌های متنی و اسکِچ‌های دستی را در ثانیه‌ها به بازی‌های ویدیوییِ سبک، قابل‌عبور و قابل‌ریمیکس تبدیل می‌کند — بدون اینکه کاربر نیاز به دانش برنامه‌نویسی داشته باشد.</strong> برخلاف موتورهای بازی‌سازی سنتی که منحنی یادگیری د دارند، پیلوَفورت از مدل‌های مولد گوگل (شامل جمینای ۴) استفاده می‌کند تا مکانیک،Assets، سطح‌بندی و منطق بازی را از توضیحات زبان طبیعی بسازد. طبق گزارش <a href="https://www.digitaltrends.com/cool-tech/google-pillowfort-lets-you-create-tweak-and-remix-lightweight-video-games-without-writing-code/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Digital Trends (۳ دسامبر ۲۰۲۶)</a>، شیخار مِهرترا می‌نویسد: «پیلوَفورت ایده‌ها را به نمونه‌های اولیهِ بازی‌پذیر تبدیل می‌کند که می‌توانید کنترل کنید، ریمیکس کنید و صادر کنید.» دسترسی در حال حاضر به‌صورت محدود و به دعوت ارائه شده است.
+      <strong>گوگل «پیلوَفورت» (Pillowfort) را منتشر کرده: یک ابزار آزمایشیِ هوش مصنوعی که ایده‌ها، توصیف‌های متنی و اسکِچ‌های دستی را در ثانیه‌ها به بازی‌های ویدیوییِ سبک، قابل‌عبور و قابل‌ریمیکس تبدیل می‌کند — بدون اینکه کاربر نیاز به دانش برنامه‌نویسی داشته باشد.</strong> برخلاف موتورهای بازی‌سازی سنتی که منحنی یادگیری دارند، پیلوَفورت از مدل‌های مولد گوگل (شامل جمینای ۴) استفاده می‌کند تا مکانیک، Assets، سطح‌بندی و منطق بازی را از توضیحات زبان طبیعی بسازد. طبق گزارش <a href="https://www.digitaltrends.com/cool-tech/google-pillowfort-lets-you-create-tweak-and-remix-lightweight-video-games-without-writing-code/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Digital Trends (۳ دسامبر ۲۰۲۶)</a>، شیخار مِهرترا می‌نویسد: «پیلوَفورت ایده‌ها را به نمونه‌های اولیهِ بازی‌پذیر تبدیل می‌کند که می‌توانید کنترل کنید، ریمیکس کنید و صادر کنید.» دسترسی در حال حاضر به‌صورت محدود و به دعوت ارائه شده است.
     </p>
   </div>
 
@@ -125,28 +615,28 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Section 2 -->
   <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جمینای ۴ چگونه موتورِ خلاقیتِ پیلوَفورت را تغذیه می‌کند؟</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    پیلوَفورت بر روی زیرساخت مدل‌های چندرسانه‌ای گوگل — به‌ویژه جمینای ۴ — ساخته شده. این مدل‌ها هم متن، هم تصویر و هم کد را درک و تولید می‌کنند. وقتی شما یک اسکِچ کاغذی را آپلود می‌کنید یا می‌نویسید «فضانوردی که با تیرهای یخ‌زده دشمن را می‌ستیزد»، جمینای ۴: (۱) صحنه را تجسم می‌کند و Assets دوبعدی/سه‌بعدی ساده تولید می‌کند، (۲) منطق بازی (حرکت، برخورد، امتیاز) را به کد/javascript تبدیل می‌کند، (۳) سطح‌بندی (Level Design) را با توازن چالش/مکافأت می‌سازد.
+    پیلوَفورت بر روی زیرساخت مدل‌های چندرسانه‌ای گوگل — به‌ویژه جمینای ۴ — ساخته شده. این مدل‌ها هم متن، هم تصویر و هم کد را درک و تولید می‌کنند. وقتی شما یک اسکِچ کاغذی را آپلود می‌کنید یا می‌نویسید «فضانوردی که با تیرهای یخ‌زده دشمن را می‌ستیزد»، جمینای ۴: (۱) صحنه را تجسم می‌کند و Assets دوبعدی/سه‌بعدی ساده تولید می‌کند، (۲) منطق بازی (حرکت، برخورد، امتیاز) را به کد/javascript تبدیل می‌کند، (۳) سطح‌بندی (Level Design) را با توازن چالش و پاداش می‌سازد.
   </p>
   <p>
     برخلاف ابزارهای «کدنویسی به کمک AI» مثل GitHub Copilot که همچنان نیاز به دانش برنامه‌نویسی دارند، پیلوَفورت خروجی نهایی را مستقیماً در یک محیط مرورگر‌محور (Browser-based runtime) اجرا می‌کند — کاربر بلافاصله بازی را می‌تواند تست، تغییر و به اشتراک بگذارد.
   </p>
 
   <!-- Section 3 -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چهار قابلیت کلیدی: بساز، قيادة کن، ریمیکس کن، صادر کن</h2>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چهار قابلیت کلیدی: بساز، کنترل کن، ریمیکس کن، صادر کن</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    گردش کار (Workflow) پیلوَفورت در چهار مرحله خلاصه می‌شود: <strong>بساز</strong> (ایده/اسکِچ → بازی‌پذیر در ثانیه‌ها)، <strong>قيادة کن</strong> (بازی را در مرورگر chơi کنید، کنترل‌های لمسی/صفحه‌کلید تست کنید)، <strong>ریمیکس کن</strong> (با دستور زبان طبیعی تغییر دهید: «敵 را سریع‌تر کن»، «موسیقی ترسناک اضافه کن»، «مکانیک پرشِ دیواری اضافه کن»)، <strong>صادر کن</strong> (فایل پروژه را دانلود کنید یا لینک اشتراک‌گذاری بسازید).
+    گردش کار (Workflow) پیلوَفورت در چهار مرحله خلاصه می‌شود: <strong>بساز</strong> (ایده/اسکِچ → بازی‌پذیر در ثانیه‌ها)، <strong>کنترل کن</strong> (بازی را در مرورگر chơi کنید، کنترل‌های لمسی/صفحه‌کلید تست کنید)، <strong>ریمیکس کن</strong> (با دستور زبان طبیعی تغییر دهید: «دشمن را سریع‌تر کن»، «موسیقی ترسناک اضافه کن»، «مکانیک پرشِ دیواری اضافه کن»)، <strong>صادر کن</strong> (فایل پروژه را دانلود کنید یا لینک اشتراک‌گذاری بسازید).
   </p>
   <p>
     قابلیت «ریمیکس» قدرتمندترین بخش است: شما کد را نمی‌بینید، ولی رفتار بازی را با گفتار طبیعی تغییر می‌دهید. برای کودکان و نوجوانان این یعنی تمرکز روی «طراحی تجربه» به جای «سینتکس کد» — دقیقاً فلسفه آموزشی دیجی‌نورون در <a href="/fa/services/kids-and-teens" class="text-indigo-700 underline font-semibold">دوره‌های هوش مصنوعی برای کودکان و نوجوانان</a>.
   </p>
 
   <!-- Section 4 -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مقایسه: پیلوَفورت در برابر ابزارهای_No-code/low-code موجود</h2>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مقایسه: پیلوَفورت در برابر ابزارهای No-code/low-code موجود</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
     ابزارهایی مثل Construct، GDevelop، Buildbox یا Core Games هم «بدون کد» هستند، اما همه بر پایه «رویدادها و فعالیت‌ها» (Event Sheets) کار می‌کنند: شما همچنان باید منطق را با بلوک‌های بصری یا جداول رویداد برنامه‌ریزی کنید. پیلوَفورت این لایه را هم حذف می‌کند — منطق از زبان طبیعی استنتاج می‌شود.
   </p>
   <p>
-    تفاوت حیاتی: ابزارهای سنتی_no-code خروجی «پروژه کامل» می‌دهند که بعداً در موتور اصلی قابل‌توسعه است؛ پیلوَفورت خروجی «نمونه اولیه سریع» می‌دهد که برای یادگیری، پروتوتایپینگ و خلاقیت آنی طراحی شده. هر دو جای خود را دارند: پیلوَفورت برای «ایده از ۰ تا ۱ در ۶۰ ثانیه»، ابزارهای سنتی برای «از ۱ تا ۱۰۰ با کنترل کامل».
+    تفاوت حیاتی: ابزارهای سنتی No-code خروجی «پروژه کامل» می‌دهند که بعداً در موتور اصلی قابل‌توسعه است؛ پیلوَفورت خروجی «نمونه اولیه سریع» می‌دهد که برای یادگیری، پروتوتایپینگ و خلاقیت آنی طراحی شده. هر دو جای خود را دارند: پیلوَفورت برای «ایده از ۰ تا ۱ در ۶۰ ثانیه»، ابزارهای سنتی برای «از ۱ تا ۱۰۰ با کنترل کامل».
   </p>
 
   <!-- Section 5 -->
@@ -253,7 +743,7 @@ export const BLOG_POSTS: BlogPost[] = [
     </div>
     <div class="p-4 bg-white border border-slate-200 rounded-xl">
       <p class="font-bold text-slate-900 mb-2">۳. گمان اینکه «بدون کد» یعنی «بدون تفکر فنی»</p>
-      <p>طراحی بازی نیاز به تفکر سیستمی دارد: توازن چالش/مکافأت، economia، progression. AI کد می‌نویسد، شما «معماری تجربه» را طراحی می‌کنید — مهارتی که قابل‌انتقال است.</p>
+      <p>طراحی بازی نیاز به تفکر سیستمی دارد: توازن چالش و پاداش، اقتصاد بازی (Economy)، روند پیشرفت (Progression). AI کد می‌نویسد، شما «معماری تجربه» را طراحی می‌کنید — مهارتی که قابل‌انتقال است.</p>
     </div>
     <div class="p-4 bg-white border border-slate-200 rounded-xl">
       <p class="font-bold text-slate-900 mb-2">۴. نادیده گرفتن محدودیت‌های دسترسی و حریم خصوصی</p>
@@ -261,7 +751,7 @@ export const BLOG_POSTS: BlogPost[] = [
     </div>
     <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
       <p class="font-bold text-slate-900 mb-2">۵. فکر کردن این فقط برای «بازی‌های ویدیویی» است</p>
-      <p>معماری «متن به تجربه تعاملی» قابل تعمیم به شبیه‌سازی‌های آموزشی، سناریوهای учебتی،プロتوタイپ‌های UX و داستان‌های تعاملی است. مهارت «ریمیکس با زبان طبیعی» فراتر از بازی کاربرد دارد.</p>
+      <p>معماری «متن به تجربه تعاملی» قابل تعمیم به شبیه‌سازی‌های علمی، سناریوهای آموزشی، پروتوتایپ‌های UX و داستان‌های تعاملی است. مهارت «ریمیکس با زبان طبیعی» فراتر از بازی کاربرد دارد.</p>
     </div>
   </div>
 
@@ -281,8 +771,8 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>در حال حاضر دسترسی محدود و به دعوت است. می‌توانید در سایت رسمی گوگل Labs برای انتظار‌لیست (Waitlist) ثبت‌نام کنید. گوگل به تدریج دسترسی را گسترش می‌دهد.</p>
     </div>
     <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">تفاوت پیلوَفورت با یوتیوب گیم‌بیlder یا کانسِتراکت چیست؟</p>
-      <p>ابزارهای_No-code سنتی (Construct، GDevelop) از بلوک‌های بصری/رویدادها استفاده می‌کنند — همچنان نیاز به منطق برنامه‌ریزی دارید. پیلوَفورت منطق را از زبان طبیعی استنتاج می‌کند: «دشمن‌ها سریع‌تر شوند» کافیست، بلوک‌ها را وصل نکنید.</p>
+      <p class="font-bold text-slate-900 mb-2">تفاوت پیلوَفورت با گیم‌بیلدر یوتیوب یا کانسِتراکت چیست؟</p>
+      <p>ابزارهای No-code سنتی (Construct، GDevelop) از بلوک‌های بصری/رویدادها استفاده می‌کنند — همچنان نیاز به منطق برنامه‌ریزی دارید. پیلوَفورت منطق را از زبان طبیعی استنتاج می‌کند: «دشمن‌ها سریع‌تر شوند» کافیست، بلوک‌ها را وصل نکنید.</p>
     </div>
   </div>
 
@@ -302,20 +792,20 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>گوگل تاریخ دقیق انتشار عمومی اعلام نکرده. ابزار در فاز آزمایشی (Experimental) است و دسترسی از طریق انتظار‌لیست Labs گوگل امکان‌پذیر است. انتظار می‌رود در ماه‌های آینده به تدریج گسترش یابد.</p>
     </div>
     <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">آیا بازی‌های ساخته‌شده با پیلو{F}ورت قابل فروش در استورهای اپلیکیشن هستند؟</p>
+      <p class="font-bold text-slate-900 mb-2">آیا بازی‌های ساخته‌شده با پیلوفورت قابل فروش در استورهای اپلیکیشن هستند؟</p>
       <p>در نسخه فعلی، خروجی اصلی لینک اشتراک‌گذاری و اجرای مرورگر است. گوگل احتمالا صادرات PWA و بسته‌بندی برای استورهای موبایل را در آینده اضافه می‌کند، اما فعلاً برای انتشار تجاری نیاز به انتقال پروژه به موتور کامل دارید.</p>
     </div>
     <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">چه نوع بازی‌هایی با پیلو{F}ورت ساخته می‌شود؟</p>
-      <p>بازی‌های دو‌بعدی سبک: پلتفرمر، شوتر ساده، پازل، رانر،点击器 (Clicker)، داستان‌های تعاملی. گرافیک از Assets تولیدشده‌ی AI ساده است، مناسب برای پروتوتایپ و یادگیری، نه بازی‌های ۳D پیچیده یا AAA.</p>
+      <p class="font-bold text-slate-900 mb-2">چه نوع بازی‌هایی با پیلوفورت ساخته می‌شود؟</p>
+      <p>بازی‌های دو‌بعدی سبک: پلتفرمر، شوتر ساده، پازل، رانر، کلیکر (Clicker)، داستان‌های تعاملی. گرافیک از Assets تولیدشده‌ی AI ساده است، مناسب برای پروتوتایپ و یادگیری، نه بازی‌های ۳D پیچیده یا AAA.</p>
     </div>
     <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">آیا پیلو{F}ورت کد تولیدشده را نمایش می‌دهد تا بتوانم از آن یاد بگیرم؟</p>
+      <p class="font-bold text-slate-900 mb-2">آیا پیلوفورت کد تولیدشده را نمایش می‌دهد تا بتوانم از آن یاد بگیرم؟</p>
       <p>نسخه فعلی کد را مستقیماً نمایش نمی‌دهد (Black-box generation). با این حال، گوگل احتمالا گزینه «نمایش/صادرات کد» را برای اهداف آموزشی اضافه می‌کند. در دوره‌های ما، از این محدودیت به‌عنوان انگیزه برای یادگیری کدنویسی واقعی استفاده می‌کنیم.</p>
     </div>
     <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">چگونه می‌توانم کودکم را برای استفاده از پیلو{F}ورت و ابزارهای مشابه آماده کنم؟p>
-      <p>شجاعت برای آزمایش، صبر برای تکرار (Iteration) و تفکر سیستمی سه مهارت کلیدی‌اند. در <a href="/fa/services/kids-and-teens" class="text-indigo-700 underline font-semibold">دوره‌های هوش مصنوعی برای کودکان و نوجوانان دیجی‌نورون</a>، این مهارت‌ها را با پروژه‌های عملی، از پیلو{F}ورت تا کدنویسی پایتون و یونیتی، تدریجاً تقویت می‌کنیم.</p>
+      <p class="font-bold text-slate-900 mb-2">چگونه می‌توانم کودکم را برای استفاده از پیلوفورت و ابزارهای مشابه آماده کنم؟p>
+      <p>شجاعت برای آزمایش، صبر برای تکرار (Iteration) و تفکر سیستمی سه مهارت کلیدی‌اند. در <a href="/fa/services/kids-and-teens" class="text-indigo-700 underline font-semibold">دوره‌های هوش مصنوعی برای کودکان و نوجوانان دیجی‌نورون</a>، این مهارت‌ها را با پروژه‌های عملی، از پیلوفورت تا کدنویسی پایتون و یونیتی، تدریجاً تقویت می‌کنیم.</p>
     </div>
   </div>
 
@@ -345,24 +835,24 @@ export const BLOG_POSTS: BlogPost[] = [
     tags: ["گوگل", "پیلوَفورت", "جمینای ۴", "ساخت بازی", "بدون کد", "هوش مصنوعی مولد"],
     faq: [
       {
-        question: "پیلو{F}ورت چه زمانی به طور عمومی در دسترس خواهد بود؟",
+        question: "پیلوفورت چه زمانی به طور عمومی در دسترس خواهد بود؟",
         answer: "گوگل تاریخ دقیق انتشار عمومی اعلام نکرده. ابزار در فاز آزمایشی (Experimental) است و دسترسی از طریق انتظار‌لیست Labs گوگل امکان‌پذیر است. انتظار می‌رود در ماه‌های آینده به تدریج گسترش یابد."
       },
       {
-        question: "آیا بازی‌های ساخته‌شده با پیلو{F}ورت قابل فروش در استورهای اپلیکیشن هستند؟",
+        question: "آیا بازی‌های ساخته‌شده با پیلوفورت قابل فروش در استورهای اپلیکیشن هستند؟",
         answer: "در نسخه فعلی، خروجی اصلی لینک اشتراک‌گذاری و اجرای مرورگر است. گوگل احتمالا صادرات PWA و بسته‌بندی برای استورهای موبایل را در آینده اضافه می‌کند، اما فعلاً برای انتشار تجاری نیاز به انتقال پروژه به موتور کامل دارید."
       },
       {
-        question: "چه نوع بازی‌هایی با پیلو{F}ورت ساخته می‌شود؟",
+        question: "چه نوع بازی‌هایی با پیلوفورت ساخته می‌شود؟",
         answer: "بازی‌های دو‌بعدی سبک: پلتفرمر، شوتر ساده، پازل، رانر، کلیکر (Clicker)، داستان‌های تعاملی. گرافیک از Assets تولیدشده‌ی AI ساده است، مناسب برای پروتوتایپ و یادگیری، نه بازی‌های ۳D پیچیده یا AAA."
       },
       {
-        question: "آیا پیلو{F}ورت کد تولیدشده را نمایش می‌دهد تا بتوانم از آن یاد بگیرم؟",
+        question: "آیا پیلوفورت کد تولیدشده را نمایش می‌دهد تا بتوانم از آن یاد بگیرم؟",
         answer: "نسخه فعلی کد را مستقیماً نمایش نمی‌دهد (Black-box generation). با این حال، گوگل احتمالا گزینه «نمایش/صادرات کد» را برای اهداف آموزشی اضافه می‌کند. در دوره‌های ما، از این محدودیت به‌عنوان انگیزه برای یادگیری کدنویسی واقعی استفاده می‌کنیم."
       },
       {
-        question: "چگونه می‌توانم کودکم را برای استفاده از پیلو{F}ورت و ابزارهای مشابه آماده کنم؟",
-        answer: "شجاعت برای آزمایش، صبر برای تکرار (Iteration) و تفکر سیستمی سه مهارت کلیدی‌اند. در دوره‌های هوش مصنوعی برای کودکان و نوجوانان دیجی‌نورون، این مهارت‌ها را با پروژه‌های عملی، از پیلو{F}ورت تا کدنویسی پایتون و یونیتی، تدریجاً تقویت می‌کنیم."
+        question: "چگونه می‌توانم کودکم را برای استفاده از پیلوفورت و ابزارهای مشابه آماده کنم؟",
+        answer: "شجاعت برای آزمایش، صبر برای تکرار (Iteration) و تفکر سیستمی سه مهارت کلیدی‌اند. در دوره‌های هوش مصنوعی برای کودکان و نوجوانان دیجی‌نورون، این مهارت‌ها را با پروژه‌های عملی، از پیلوفورت تا کدنویسی پایتون و یونیتی، تدریجاً تقویت می‌کنیم."
       },
     ],
   },
@@ -400,7 +890,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Section 2 -->
   <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">حالت تداوم‌یافته (Persistent Mode): کار ۲۴ ساعته بدون توقف</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    قابلیت دومِ ستاره‌دار Astra، حالت «تداوم‌یافته» است که به چت‌جی‌پی‌تی اجازه می‌دهد روی یک وظیفه پیچیده بیش از ۲۴ ساعت به‌صورت خودکار کار کند، بدون نیاز به دخالت مداوم کاربر. این برای وظایفی مثل: تحلیل یک آرشیو کامل جلسات ویدیویی یک سازمان، خلاصه‌سازی و استخراج بینش از صدها ساعت پادکست، نظارت مداوم بر جریان‌های داده‌ای زنده، یا اجرای پروژه‌های برنامه‌نویسی چندمرحله‌ای که نیاز به تست، عیب‌یابی و استقرار پیاپی دارند،game-changer است.
+    قابلیت دومِ ستاره‌دار Astra، حالت «تداوم‌یافته» است که به چت‌جی‌پی‌تی اجازه می‌دهد روی یک وظیفه پیچیده بیش از ۲۴ ساعت به‌صورت خودکار کار کند، بدون نیاز به دخالت مداوم کاربر. این برای وظایفی مثل: تحلیل یک آرشیو کامل جلسات ویدیویی یک سازمان، خلاصه‌سازی و استخراج بینش از صدها ساعت پادکست، نظارت مداوم بر جریان‌های داده‌ای زنده، یا اجرای پروژه‌های برنامه‌نویسی چندمرحله‌ای که نیاز به تست، عیب‌یابی و استقرار پیاپی دارند — یک تغییر بازی (game-changer) است.
   </p>
   <p>
     تِیبُو (@thsottiaux) در توییتر (۱۱ دسامبر ۲۰۲۶) نوشت: «این اولین مدلی است که همه چیز جا می‌افتد؛ هوشمند، کارآمد، قابل استفاده. بهترین در کلاسش، ولی به‌شکلی شگفت‌انگیز ارزان هم هست بر اساس هزینه/وظیفه. و با ۳ برابر استفاده…» — اشاره به حداکثر استفاده روزانه ۳ برابر شده برای کاربران پلاگین/پیشرفته. برای سازمان‌ها یعنی: می‌توانید یک عامل هوش مصنوعی را روی یک پروژه بزرگ بگذارید و فردا صبح نتیجه نهایی را بگیرید، نه اینکه هر ساعت یک‌بار باید دستور جدید بدهید.
@@ -436,7 +926,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Section 6 -->
   <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چه کسانی از امروز به Astra دسترسی دارند؟</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    اُپن‌اِی انتشار را به صورت تدریجی (Rollout) آغاز کرده: ابتدا کاربران ChatGPT Pro و Team، سپس Enterprise و Edu، و در نهایت Plus. توسعه‌دهندگان API نیز به زودی دسترسی خواهند داشت. اگر سازمان شما اشتراک Team/Enterprise دارد، احتمالاً در هفته‌های آینده Astra را در介面 چت‌جی‌پی‌تی و API خواهید دید.
+    اُپن‌اِی انتشار را به صورت تدریجی (Rollout) آغاز کرده: ابتدا کاربران ChatGPT Pro و Team، سپس Enterprise و Edu، و در نهایت Plus. توسعه‌دهندگان API نیز به زودی دسترسی خواهند داشت. اگر سازمان شما اشتراک Team/Enterprise دارد، احتمالاً در هفته‌های آینده Astra را در رابط کاربری چت‌جی‌پی‌تی و API خواهید دید.
   </p>
   <p>
     نکته اجرایی: برای استفاده از حالت تداوم‌یافته (Persistent Mode) و آپلود فایل‌های طولانی، مطمئن شوید تنظیمات حفظ داده (Data Retention) و حریم خصوصی سازمانی با سیاست‌های اُپن‌اِی هم‌راستا است. ما در <a href="/fa/services/corporate" class="text-indigo-700 underline font-semibold">آموزش‌های سازمانی</a> تیم‌ها را برای استقرار ایمن و بهینه مدل‌های چندرسانه‌ای آماده می‌کنیم.
@@ -445,7 +935,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Section 7 -->
   <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">درس برای سازمان‌ها: چندرسانه‌ای شدنِ AI پایانِ «فقط متن» است</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    GPT-6.3 Astra نشان می‌دهد که آینده هوش مصنوعی، مدل‌هایی است که متن، صوت، و تصویر را به‌صورت یکپارچه درک می‌کنند — نه با پیوسته کردن چند مدل جداگانه. سازمان‌هایی که الانfangenند داده‌های صوتی/تصویری خود را (جلسات، تماس‌ها، ویدیوهای آموزشی، دوربین‌ها) katalog کنند و برای استهلاك چندرسانه‌ای آماده سازند، در ۶ تا ۱۲ ماه آینده پیشونت رقابتیِ نیرین خواهند داشت.
+    GPT-6.3 Astra نشان می‌دهد که آینده هوش مصنوعی، مدل‌هایی است که متن، صوت، و تصویر را به‌صورت یکپارچه درک می‌کنند — نه با پیوسته کردن چند مدل جداگانه. سازمان‌هایی که از همین حالا داده‌های صوتی و تصویری خود — جلسات، تماس‌ها، ویدیوهای آموزشی و دوربین‌ها — را فهرست‌بندی می‌کنند و برای جستجو و تحلیل چندرسانه‌ای آماده می‌سازند، در ۶ تا ۱۲ ماه آینده مزیت رقابتی روشنی خواهند داشت.
   </p>
   <p>
     پیام عملی: داده‌های غیرمتنی سازمان‌تان را «زباله» ندانید. هر جلسه ضبط‌شده، هر تماس پشتیبانی، هر ویدیو آموزشی، یک ذخیره‌سازی دانش است که Astra می‌تواند بفهمد، جستجو کند، و بینش استخراج کند. اگر نمی‌دانید از کجا شروع کنید، با <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">تیم دیجی‌نورون</a> تماس بگیرید تا نقشه‌راه داده‌های چندرسانه‌ای بسازیم.
@@ -16985,3 +17475,7 @@ export const BLOG_POSTS: BlogPost[] = [
     tags: ["آینده آموزش", "ایجنت هوشمند", "یادگیری شخصی سازی شده"]
   }
 ];
+
+
+
+
