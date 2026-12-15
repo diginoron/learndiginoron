@@ -20,7 +20,8 @@ import {
   ArrowRight,
   ArrowLeft,
   Globe,
-  Crown
+  Crown,
+  Scale
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -34,6 +35,7 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [enterpriseDropdownOpen, setEnterpriseDropdownOpen] = useState(false);
+  const [businessMenuOpen, setBusinessMenuOpen] = useState(false);
   const [educationDropdownOpen, setEducationDropdownOpen] = useState(false);
 
   const t = COMMON_TRANSLATIONS[locale] || COMMON_TRANSLATIONS.en;
@@ -218,7 +220,95 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
               )}
             </div>
 
-            {/* 2. Education Dropdown */}
+            {/* 2. Business Automation Mega Menu */}
+            <div
+              className="relative"
+              onMouseEnter={() => setBusinessMenuOpen(true)}
+              onMouseLeave={() => setBusinessMenuOpen(false)}
+            >
+              <Link
+                href={getLocalizedPath("/services/enterprise-ai", locale)}
+                className="px-2.5 py-1.5 font-medium text-slate-700 hover:text-indigo-700 hover:bg-indigo-50/60 rounded-lg transition-colors flex items-center gap-1 group"
+              >
+                <Scale className="w-3.5 h-3.5 text-indigo-500 group-hover:text-indigo-600" />
+                <span>{t.nav.businessAutomation}</span>
+                <ChevronDown className={`w-3 h-3 text-slate-400 group-hover:text-indigo-600 transition-transform duration-200 ${businessMenuOpen ? "rotate-180" : ""}`} />
+              </Link>
+
+              {businessMenuOpen && (
+                <div className={`absolute top-full ${isLtr ? "left-0" : "right-0"} pt-1.5 w-[540px] max-w-[calc(100vw-2rem)] z-50 animate-in fade-in slide-in-from-top-1 duration-150`}>
+                  <div className="p-2.5 bg-white border border-slate-200 rounded-2xl shadow-2xl backdrop-blur-xl">
+                    <div className="px-2.5 py-1.5 bg-slate-900 text-white rounded-xl mb-2 flex items-center justify-between text-[11px]">
+                      <span className="font-bold text-indigo-300">
+                        {locale === "en" ? "AI Automation by Business" : locale === "fa" ? "هوشمندسازی به تفکیک کسب‌وکار" : "التحول الذكي بحسب القطاعات"}
+                      </span>
+                      <span className="text-[9px] text-slate-400 font-mono">B2B Verticals</span>
+                    </div>
+
+                    {/* Featured Business: Legal Practice */}
+                    <div className="p-2 rounded-xl bg-indigo-50/50 border border-indigo-100 space-y-1">
+                      <Link
+                        href={getLocalizedPath("/services/legal-ai", locale)}
+                        className="flex items-start gap-2 p-1.5 hover:bg-white rounded-lg transition-colors group"
+                      >
+                        <div className="p-1.5 rounded-lg bg-indigo-600 text-white shrink-0 shadow-sm">
+                          <Scale className="w-3.5 h-3.5" />
+                        </div>
+                        <div className="min-w-0">
+                          <div className="font-bold text-slate-900 group-hover:text-indigo-800 text-[12px] flex items-center gap-1.5 flex-wrap">
+                            <span>{t.nav.legalAI}</span>
+                            <span className="text-[9px] px-1 rounded bg-indigo-500 text-white font-bold font-mono">NEW</span>
+                          </div>
+                          <div className="text-[10px] text-slate-500 leading-snug">{t.nav.legalAIDesc}</div>
+                        </div>
+                      </Link>
+
+                      <div className="grid grid-cols-3 gap-1 px-0.5 pb-0.5">
+                        <Link
+                          href={getLocalizedPath("/services/legal-ai#services", locale)}
+                          className="flex flex-col items-start gap-1 p-2 bg-white/70 hover:bg-white border border-slate-200/70 hover:border-indigo-300 rounded-lg transition-colors"
+                        >
+                          <Cpu className="w-3.5 h-3.5 text-indigo-500" />
+                          <span className="text-[10px] font-bold text-slate-700 leading-tight">
+                            {locale === "en" ? "Automation Services" : locale === "fa" ? "خدمات هوشمندسازی دفتر" : "خدمات الأتمتة"}
+                          </span>
+                        </Link>
+                        <Link
+                          href={getLocalizedPath("/services/legal-ai#agents", locale)}
+                          className="flex flex-col items-start gap-1 p-2 bg-white/70 hover:bg-white border border-slate-200/70 hover:border-indigo-300 rounded-lg transition-colors"
+                        >
+                          <Bot className="w-3.5 h-3.5 text-indigo-500" />
+                          <span className="text-[10px] font-bold text-slate-700 leading-tight">
+                            {locale === "en" ? "Legal AI Agents" : locale === "fa" ? "ایجنت‌های حقوقی" : "وكلاء القانون"}
+                          </span>
+                        </Link>
+                        <Link
+                          href={getLocalizedPath("/services/legal-ai#training", locale)}
+                          className="flex flex-col items-start gap-1 p-2 bg-white/70 hover:bg-white border border-slate-200/70 hover:border-indigo-300 rounded-lg transition-colors"
+                        >
+                          <GraduationCap className="w-3.5 h-3.5 text-indigo-500" />
+                          <span className="text-[10px] font-bold text-slate-700 leading-tight">
+                            {locale === "en" ? "Training for Lawyers" : locale === "fa" ? "آموزش ویژه وکلا" : "تدريب للمحامين"}
+                          </span>
+                        </Link>
+                      </div>
+                    </div>
+
+                    <div className="mt-2 pt-2 border-t border-slate-100 flex items-center justify-between px-1">
+                      <Link
+                        href={getLocalizedPath("/services/enterprise-ai", locale)}
+                        className="text-[11px] font-bold text-cyan-700 hover:text-cyan-800 flex items-center gap-1"
+                      >
+                        <span>{locale === "en" ? "All Business Automation Services" : locale === "fa" ? "همه خدمات هوشمندسازی کسب‌وکار" : "كل خدمات التحول الذكي للأعمال"}</span>
+                        {isLtr ? <ArrowRight className="w-3 h-3" /> : <ArrowLeft className="w-3 h-3" />}
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* 3. Education Dropdown */}
             <div 
               className="relative"
               onMouseEnter={() => setEducationDropdownOpen(true)}
@@ -409,6 +499,58 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                 <span>{locale === "en" ? "International Trade AI" : locale === "fa" ? "هوشمند سازی تجارت بین‌الملل" : "التحول الذكي للتجارة الدولية"}</span>
               </span>
               <span className="text-[9px] px-1.5 py-0.5 bg-emerald-200 text-emerald-900 rounded font-bold font-mono">NEW</span>
+            </Link>
+          </div>
+
+          {/* Business Automation Section */}
+          <div className="border-t border-slate-100 pt-1.5 space-y-0.5">
+            <div className="px-3 py-1 text-[11px] font-bold text-indigo-900 bg-indigo-50 rounded-md flex items-center gap-1.5">
+              <Scale className="w-3.5 h-3.5 text-indigo-600" />
+              <span>{t.nav.businessAutomation}</span>
+            </div>
+
+            <Link
+              href={getLocalizedPath("/services/legal-ai", locale)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center justify-between px-4 py-2 text-xs font-bold text-indigo-800 bg-indigo-50 rounded-lg mx-2 border border-indigo-100"
+            >
+              <span className="flex items-center gap-2">
+                <Scale className="w-3.5 h-3.5 text-indigo-600" />
+                <span>{t.nav.legalAI}</span>
+              </span>
+              <span className="text-[9px] px-1.5 py-0.5 bg-indigo-200 text-indigo-900 rounded font-bold font-mono">NEW</span>
+            </Link>
+
+            <Link
+              href={getLocalizedPath("/services/legal-ai#services", locale)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center gap-2 px-5 py-1.5 text-xs font-medium text-slate-700 hover:text-indigo-700"
+            >
+              <span>{locale === "en" ? "Automation Services for Law Firms" : locale === "fa" ? "خدمات هوشمندسازی دفتر وکالت" : "خدمات أتمتة مكاتب المحاماة"}</span>
+            </Link>
+
+            <Link
+              href={getLocalizedPath("/services/legal-ai#agents", locale)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center gap-2 px-5 py-1.5 text-xs font-medium text-slate-700 hover:text-indigo-700"
+            >
+              <span>{locale === "en" ? "Legal AI Agents & Multi-Agents" : locale === "fa" ? "ایجنت‌های تخصصی و مولتی‌ایجنت وکالت" : "وكلاء الذكاء الاصطناعي القانونيون"}</span>
+            </Link>
+
+            <Link
+              href={getLocalizedPath("/services/legal-ai#training", locale)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center gap-2 px-5 py-1.5 text-xs font-medium text-slate-700 hover:text-indigo-700"
+            >
+              <span>{locale === "en" ? "AI Training for Lawyers" : locale === "fa" ? "آموزش هوش مصنوعی برای وکلا" : "تدريب الذكاء الاصطناعي للمحامين"}</span>
+            </Link>
+
+            <Link
+              href={getLocalizedPath("/services/enterprise-ai", locale)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center gap-2 px-5 py-1.5 text-xs font-bold text-cyan-700"
+            >
+              <span>{locale === "en" ? "All Business Automation Services" : locale === "fa" ? "همه خدمات هوشمندسازی کسب‌وکار" : "كل خدمات التحول الذكي للأعمال"}</span>
             </Link>
           </div>
 

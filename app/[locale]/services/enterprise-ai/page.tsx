@@ -15,6 +15,9 @@ import {
   Lock,
   Scale,
   Server,
+  GraduationCap,
+  FileText,
+  Users,
 } from "lucide-react";
 import ContactTeaser from "@/components/ContactTeaser";
 import EnterpriseContactForm from "@/components/EnterpriseContactForm";
@@ -613,6 +616,52 @@ export default async function EnterpriseAIPage({ params }: PageProps) {
                 : locale === "fa"
                 ? "ورود به بخش هوشمندسازی تجارت"
                 : "عرض حلول التجارة الدولية"}
+            </span>
+            {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
+          </Link>
+        </div>
+      </section>
+
+      {/* Featured Sub-Division: Legal Practice AI */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-slate-950 via-slate-900 to-indigo-950/60 p-6 sm:p-10 rounded-3xl border border-indigo-500/30 shadow-xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-950 border border-indigo-500/40 text-indigo-300 text-xs font-bold">
+              <Scale className="w-3.5 h-3.5 text-indigo-400" />
+              <span>
+                {locale === "en"
+                  ? "Specialized Legal Practice Division"
+                  : locale === "fa"
+                  ? "دپارتمان تخصصی هوشمندسازی وکالت"
+                  : "القطاع التخصصي للمحاماة الذكية"}
+              </span>
+            </div>
+            <h3 className="text-xl sm:text-3xl font-black text-white">
+              {locale === "en"
+                ? "AI for Law Firms & Legal Practice Automation"
+                : locale === "fa"
+                ? "هوشمندسازی جامع وکالت، ایجنت‌های حقوقی و آموزش وکلا"
+                : "التحول الذكي الشامل للمحاماة وأتمتة المكاتب القانونية"}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              {locale === "en"
+                ? "Specialized multi-agent swarms for Legal Research, Contract Intelligence, Case Prediction, Law Office Automation (BPA), Trust Accounting, and AI Training for Lawyers. Fully On-Premise with Bar Association compliance."
+                : locale === "fa"
+                ? "راهکار تخصصی چندعامله دیجی نورون در سه رکن: اتوماسیون دفتر وکالت (BPA)، ایجنت‌های حقوقی و مولتی‌ایجنت‌های تخصصی، و آموزش هوش مصنوعی برای وکلا. با امنیت کامل On-Premise و انطباق با مقررات کانون وکلا."
+                : "حلول الوكلاء المتعددين المتخصصة في البحث القانوني، ذكاء العقود، توقع القضايا، أتمتة مكتب المحاماة (BPA)، الحسابات الائتمانية، وتدريب المحامين. نشر محلي بالكامل مع الامتثال لنقابة المحامين."}
+            </p>
+          </div>
+
+          <Link
+            href={getLocalizedPath("/services/legal-ai", locale)}
+            className="px-6 py-3.5 bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 self-start lg:self-center shrink-0 shadow-lg shadow-indigo-600/20"
+          >
+            <span>
+              {locale === "en"
+                ? "Explore Legal AI Solutions"
+                : locale === "fa"
+                ? "ورود به بخش هوشمندسازی وکالت"
+                : "عرض حلول المحاماة الذكية"}
             </span>
             {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
           </Link>

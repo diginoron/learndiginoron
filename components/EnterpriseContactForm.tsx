@@ -45,6 +45,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "10. Smart Logistics & Customs Clearance AI";
         case "trade-settlement":
           return "11. Trade Finance & Cross-Border Settlement AI";
+        case "legal-automation":
+          return "12. Law Office Automation (Legal BPA)";
+        case "legal-agents":
+          return "13. Legal AI Agents & Multi-Agent Swarms";
+        case "legal-training":
+          return "14. AI Training for Lawyers & Legal Teams";
         default:
           return type;
       }
@@ -72,6 +78,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "١٠. اللوجستيات الذكية والتخليص الجمركي وتصنيف HS";
         case "trade-settlement":
           return "١١. التمويل والتسوية المالية الدولية الذكية";
+        case "legal-automation":
+          return "١٢. أتمتة مكتب المحاماة (Legal BPA)";
+        case "legal-agents":
+          return "١٣. وكلاء الذكاء الاصطناعي القانونيين وأنظمة الوكلاء المتعددين";
+        case "legal-training":
+          return "١٤. تدريب الذكاء الاصطناعي للمحامين والفرق القانونية";
         default:
           return type;
       }
@@ -99,6 +111,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "۱۰. لجستیک، ترخیص کالا و کدهای تعرفه گمرکی هوشمند (HS Code)";
         case "trade-settlement":
           return "۱۱. تسویه مالی، مدیریت ارزی و LC با هوش مصنوعی";
+        case "legal-automation":
+          return "۱۲. اتوماسیون دفتر وکالت (Legal BPA)";
+        case "legal-agents":
+          return "۱۳. ایجنت‌های حقوقی و مولتی‌ایجنت‌های تخصصی وکالت";
+        case "legal-training":
+          return "۱۴. آموزش هوش مصنوعی برای وکلا و تیم‌های حقوقی";
         default:
           return type;
       }
@@ -281,6 +299,15 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
                 </option>
                 <option value="trade-settlement">
                   {locale === "en" ? "11. Trade Finance & Cross-Border Settlement AI" : locale === "fa" ? "۱۱. تسویه مالی، مدیریت ارزی و LC با هوش مصنوعی" : "١١. التمويل والتسوية المالية الدولية الذكية"}
+                </option>
+                <option value="legal-automation">
+                  {locale === "en" ? "12. Law Office Automation (Legal BPA)" : locale === "fa" ? "۱۲. اتوماسیون دفتر وکالت (Legal BPA)" : "١٢. أتمتة مكتب المحاماة (Legal BPA)"}
+                </option>
+                <option value="legal-agents">
+                  {locale === "en" ? "13. Legal AI Agents & Multi-Agent Swarms" : locale === "fa" ? "۱۳. ایجنت‌های حقوقی و مولتی‌ایجنت‌های تخصصی وکالت" : "١٣. وكلاء الذكاء الاصطناعي القانونيين وأنظمة الوكلاء المتعددين"}
+                </option>
+                <option value="legal-training">
+                  {locale === "en" ? "14. AI Training for Lawyers & Legal Teams" : locale === "fa" ? "۱۴. آموزش هوش مصنوعی برای وکلا و تیم‌های حقوقی" : "١٤. تدريب الذكاء الاصطناعي للمحامين والفرق القانونية"}
                 </option>
               </select>
             </div>

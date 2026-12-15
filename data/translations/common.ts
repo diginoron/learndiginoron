@@ -13,6 +13,10 @@ export interface CommonTranslations {
     home: string;
     enterpriseAI: string;
     enterpriseAIDesc: string;
+    businessAutomation: string;
+    businessAutomationDesc: string;
+    legalAI: string;
+    legalAIDesc: string;
     internationalTradeAI: string;
     internationalTradeAIDesc: string;
     corporateTraining: string;
@@ -80,6 +84,10 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       home: "Home",
       enterpriseAI: "Enterprise AI Solutions",
       enterpriseAIDesc: "Autonomous AI Agents, BPA Process Automation & Tech Transfer",
+      businessAutomation: "Business AI Automation",
+      businessAutomationDesc: "Industry-specific AI automation verticals, starting with legal practice",
+      legalAI: "Legal Practice AI",
+      legalAIDesc: "AI agents, office automation & training for lawyers and law firms",
       internationalTradeAI: "International Trade AI",
       internationalTradeAIDesc: "AI Agents for Global Trade Law, Smart Marketing, Logistics & Customs, and Cross-Border Settlement",
       corporateTraining: "Corporate AI Academy",
@@ -145,6 +153,10 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       home: "صفحه اصلی",
       enterpriseAI: "هوشمندسازی سازمانی",
       enterpriseAIDesc: "طراحی ایجنت‌های سازمانی، اتوماسیون فرآیندها (BPA) و انتقال تکنولوژی",
+      businessAutomation: "هوشمندسازی کسب‌وکار",
+      businessAutomationDesc: "مگا‌منوی هوشمندسازی به تفکیک کسب‌وکارها؛ نخستین حوزه: وکالت",
+      legalAI: "هوشمندسازی وکالت",
+      legalAIDesc: "ایجنت‌های حقوقی، اتوماسیون دفتر وکالت و آموزش هوش مصنوعی برای وکلا",
       internationalTradeAI: "هوشمند سازی تجارت بین‌الملل",
       internationalTradeAIDesc: "ایجنت‌های هوشمند حقوق تجارت، بازاریابی صادراتی، لجستیک و گمرک، و تسویه مالی بین‌الملل",
       corporateTraining: "آموزش هوش مصنوعی سازمانی",
@@ -210,6 +222,10 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       home: "الرئيسية",
       enterpriseAI: "حلول الذكاء الاصطناعي للشركات",
       enterpriseAIDesc: "وكلاء الذكاء الاصطناعي المستقلون، أتمتة BPA ونقل التكنولوجيا",
+      businessAutomation: "التحول الذكي للأعمال",
+      businessAutomationDesc: "قائمة ذكية للتحول الرقمي بحسب القطاعات، بدءًا بمهنة المحاماة",
+      legalAI: "التحول الذكي للمحاماة",
+      legalAIDesc: "وكلاء ذكاء اصطناعي، أتمتة مكتب المحاماة وتدريب للمحامين",
       internationalTradeAI: "التحول الذكي للتجارة الدولية",
       internationalTradeAIDesc: "وكلاء الذكاء الاصطناعي للقانون التجاري، التسويق الذكي، الجمارك، والتمويل والتسوية الدولية",
       corporateTraining: "التدريب المؤسسي المتخصص",

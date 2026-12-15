@@ -15,7 +15,9 @@ import {
   Award,
   BookOpen,
   Globe,
-  Crown
+  Crown,
+  Scale,
+  FileText
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -120,6 +122,15 @@ export default function Footer({ locale = "en" }: FooterProps) {
                 >
                   <Globe className="w-3.5 h-3.5 text-emerald-400" />
                   <span>{locale === "en" ? "International Trade AI" : locale === "fa" ? "هوشمند سازی تجارت بین‌الملل" : "التحول الذكي للتجارة الدولية"}</span>
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href={getLocalizedPath("/services/legal-ai", locale)} 
+                  className="hover:text-indigo-300 transition-colors flex items-center gap-2 text-indigo-400 font-semibold"
+                >
+                  <Scale className="w-3.5 h-3.5 text-indigo-400" />
+                  <span>{locale === "en" ? "Legal Practice AI" : locale === "fa" ? "هوشمندسازی وکالت" : "التحول الذكي للمحاماة"}</span>
                 </Link>
               </li>
               <li>
