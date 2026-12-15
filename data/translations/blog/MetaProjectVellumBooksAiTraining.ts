@@ -282,16 +282,16 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
   },
   ar: {
     title: "ميتا تكشف عن مشروع \"فيلوم\": تدمير ملايين الكتب لتدريب الذكاء الاصطناعي",
-    excerpt: "اشترت ميتا سراً ما يصل إلى 20 مليون كتاب مادي، أزالت تجليدها، ومسحتها لتدريب نماذج موز سبارك (Muse Spark) للذكاء الاصطناعي — بشراسة أدت إلى تعطيل سلسلة التوريد العالمية للماسحات الضوئية. كشفت وثائق المحكمة غير المغلقة في ديسمبر 2026 عن حجم مشروع فيلولم.",
+    excerpt: "اشترت ميتا سراً ما يصل إلى 20 مليون كتاب مادي، أزالت تجليدها، ومسحتها لتدريب نماذج موز سبارك (Muse Spark) للذكاء الاصطناعي — بشراسة أدت إلى تعطيل سلسلة التوريد العالمية للماسحات الضوئية. كشفت وثائق المحكمة غير المغلقة في ديسمبر 2026 عن حجم مشروع فيلوم.",
     categoryName: "اتجاهات وأخبار الذكاء الاصطناعي",
     readTime: "١٢ دقيقة للقراءة",
-    tags: ["ميتا", "مشروع فيلولم", "حقوق النشر", "تدريب الذكاء الاصطناعي", "الكتب", "الاستخدام العادل", "بيانات التدريب"],
+    tags: ["ميتا", "مشروع فيلوم", "حقوق النشر", "تدريب الذكاء الاصطناعي", "الكتب", "الاستخدام العادل", "بيانات التدريب"],
     content: `<div class="space-y-8 text-slate-800 leading-relaxed" dir="rtl">
   <!-- Hero Answer -->
   <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
     <h3 class="text-lg font-bold text-indigo-900 mb-2">إجابة سريعة:</h3>
     <p class="text-sm text-slate-700 leading-relaxed font-medium">
-      <strong>أجرت ميتا عملية سرية باسم «مشروع فيلولم» (Project Vellum) للاستحواذ على ما يصل إلى 20 مليون كتاب مادي، إزالة تجليدها، ومسح محتوياتها لتدريب عائلة نماذج موز سبارك (Muse Spark) للذكاء الاصطناعي — بسرعة اشترت معها كامل المعروض العالمي من الماسحات الضوئية لمدة شهرين.</strong> تدعي ميتا أن شراء الكتب المطبوعة أرخص من التراخيص الرقمية، لكن الناشرين يجادلون بأن ملكية نسخة مادية لا تمنح حقوق استنساخ لتدريب الذكاء الاصطناعي. الدعاوى، المقرر نظرها أمام هيئات محلفين في مايو 2027، قد تضع سابقة قانونية فارقة. وفق <a href="https://www.digitaltrends.com/cool-tech/meta-leak-reveals-plans-to-destroy-millions-of-books-for-ai-training-at-a-scale-that-shook-the-global-supply-of-scanners/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">ديجيتال تريندز (١٤ ديسمبر ٢٠٢٦)</a> استناداً إلى تقارير <a href="https://www.politico.com/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">بوليتيكو</a> عن وثائق المحكمة غير المغلقة.
+      <strong>أجرت ميتا عملية سرية باسم «مشروع فيلوم» (Project Vellum) للاستحواذ على ما يصل إلى 20 مليون كتاب مادي، إزالة تجليدها، ومسح محتوياتها لتدريب عائلة نماذج موز سبارك (Muse Spark) للذكاء الاصطناعي — بسرعة اشترت معها كامل المعروض العالمي من الماسحات الضوئية لمدة شهرين.</strong> تدعي ميتا أن شراء الكتب المطبوعة أرخص من التراخيص الرقمية، لكن الناشرين يجادلون بأن ملكية نسخة مادية لا تمنح حقوق استنساخ لتدريب الذكاء الاصطناعي. الدعاوى، المقرر نظرها أمام هيئات محلفين في مايو 2027، قد تضع سابقة قانونية فارقة. وفق <a href="https://www.digitaltrends.com/cool-tech/meta-leak-reveals-plans-to-destroy-millions-of-books-for-ai-training-at-a-scale-that-shook-the-global-supply-of-scanners/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">ديجيتال تريندز (١٤ ديسمبر ٢٠٢٦)</a> استناداً إلى تقارير <a href="https://www.politico.com/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">بوليتيكو</a> عن وثائق المحكمة غير المغلقة.
     </p>
   </div>
 
@@ -304,9 +304,9 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
   </div>
 
   <!-- Section 1 -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">ما هو مشروع فيلولم وكيف كُشف؟</h2>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">ما هو مشروع فيلوم وكيف كُشف؟</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    مشروع فيلولم كان برنامج ميتا السري للحصول على كوربورات نصية ضخمة عبر مسح الكتب المادية. كشفت وثائق المحكمة غير المغلقة في ديسمبر 2026 (عبر تقارير بوليتيكو) أن ميتا اشترت الكتب بكميات كبيرة، أزالت تجليدها، ورقمنت محتوياتها لتدريب نماذج موز سبارك (Muse Spark) للذكاء الاصطناعي — تحول من استخدام مجموعات بيانات الكتب المقرصنة بعد حكم قضائي أثار الشكوك حول ذلك النهج.
+    مشروع فيلوم كان برنامج ميتا السري للحصول على كوربورات نصية ضخمة عبر مسح الكتب المادية. كشفت وثائق المحكمة غير المغلقة في ديسمبر 2026 (عبر تقارير بوليتيكو) أن ميتا اشترت الكتب بكميات كبيرة، أزالت تجليدها، ورقمنت محتوياتها لتدريب نماذج موز سبارك (Muse Spark) للذكاء الاصطناعي — تحول من استخدام مجموعات بيانات الكتب المقرصنة بعد حكم قضائي أثار الشكوك حول ذلك النهج.
   </p>
   <p>
     تُظهر العروض التقديمية الداخلية هدفاً بمسح مليون كتاب في ١-٢ أسبوع بتكلفة ٢٠-٨٠ مليون دولار. كان الحجم كبيراً لدرجة أن ميتا ومورديها اشتروا كامل مخزون الماسحات الضوئية الواردة عالمياً، مما جمد سلسلة توريد الماسحات العالمية لمدة شهرين — حقيقة أقر بها موظفو ميتا في مذكرات داخلية.
@@ -333,7 +333,7 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
   <!-- Section 4 -->
   <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">الوضع القانوني: ثلاث محاكمات في مايو 2027، تعويضات قانونية تصل إلى ١٥٠ ألف دولار للعمل</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    ثلاث دعاوى قضائية متعلقة بحق النشر محددة لجلسات محلفين في ٣ مايو ٢٠٢٧. يطلب الناشرون تعويضات قانونية تصل إلى ١٥٠ ألف دولار لكل عمل (الحد الأقصى للانتهاك العمد). قد تربط أدلة مخفية مارك زوكربيرج مباشرة بمشروع فيلولم. امتنعت ميتا عن مناقشة الميزانية أو تأكيد ما إذا كان فيلولم مستمراً.
+    ثلاث دعاوى قضائية متعلقة بحق النشر محددة لجلسات محلفين في ٣ مايو ٢٠٢٧. يطلب الناشرون تعويضات قانونية تصل إلى ١٥٠ ألف دولار لكل عمل (الحد الأقصى للانتهاك العمد). قد تربط أدلة مخفية مارك زوكربيرج مباشرة بمشروع فيلوم. امتنعت ميتا عن مناقشة الميزانية أو تأكيد ما إذا كان فيلوم مستمراً.
   </p>
   <p>
     نقطة محورية: حكم <em>Bartz v. Anthropic</em> هو سابقة قضائية واحدة على مستوى المحكمة الجزئية، وليس قانوناً ملزماً. مسألة الاستخدام العادل لتدريب الذكاء الاصطناعي على الكتب المحمية بحق النشر لا تزال مفتوحة — مخاطرة حرجة لأي مؤسسة تنشر نماذج دربت على مثل هذه البيانات.
@@ -351,7 +351,7 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
   <!-- Section 6 -->
   <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">درس للباحثين والناشرين والمؤسسات: أصل البيانات (Data Provenance) لم يعد اختيارياً</h2>
   <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
-    يحذر مشروع فيلولم من أن بيانات تدريب الذكاء الاصطناعي أصبحت «صندوقاً أسود» (Black Box). عندما تتدرب النماذج الأساسية على كتب محمية بحق النشر ممسوحة، فإن مخرجاتها قد تستنسخ محتوى محمياً — مما يخلق مسؤولية قانونية للمستخدمين النهائيين والمؤسسات الناشرة للنموذج.
+    يحذر مشروع فيلوم من أن بيانات تدريب الذكاء الاصطناعي أصبحت «صندوقاً أسود» (Black Box). عندما تتدرب النماذج الأساسية على كتب محمية بحق النشر ممسوحة، فإن مخرجاتها قد تستنسخ محتوى محمياً — مما يخلق مسؤولية قانونية للمستخدمين النهائيين والمؤسسات الناشرة للنموذج.
   </p>
   <p>
     أفضل دفاع هو شفافية أصل البيانات: في <a href="/ar/services/enterprise-ai" class="text-indigo-700 underline font-semibold">حلول الذكاء الاصطناعي المؤسسي من ديجي نورون</a> نقدم أدوات وأطر عمل لتتبع نسب البيانات، تقييم مخاطر حق النشر، وحوكمة نشر النماذج.
@@ -373,7 +373,7 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
       <thead>
         <tr class="bg-indigo-600 text-white">
           <th class="p-3 text-right">المعيار</th>
-          <th class="p-3 text-right">مسح الكتب المادية (مشروع فيلولم)</th>
+          <th class="p-3 text-right">مسح الكتب المادية (مشروع فيلوم)</th>
           <th class="p-3 text-right">التراخيص الرقمية من الناشرين</th>
           <th class="p-3 text-right">زحف الويب المفتوح (Common Crawl وغيره)</th>
           <th class="p-3 text-right">بيانات الملكية العامة/المرخصة (جوتنبرغ، ويكيبيديا، إلخ)</th>
@@ -433,7 +433,7 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
     </table>
   </div>
   <p>
-    ملخص الجدول: مشروع فيلولم هو المسار «الرخيص والسريع» للمقياس الضخم، لكن يحمل مسؤولية قانونية ومخاطر استنساخ حق النشر. الترخيص وبيانات الملكية العامة هما المساران المستديمان.
+    ملخص الجدول: مشروع فيلوم هو المسار «الرخيص والسريع» للمقياس الضخم، لكن يحمل مسؤولية قانونية ومخاطر استنساخ حق النشر. الترخيص وبيانات الملكية العامة هما المساران المستديمان.
   </p>
 
   <!-- CTA 2 -->
@@ -445,7 +445,7 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
   </div>
 
   <!-- Pitfalls -->
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">خمسة مفاهيم خاطئة شائعة حول مشروع فيلولم وبيانات تدريب الذكاء الاصطناعي</h2>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">خمسة مفاهيم خاطئة شائعة حول مشروع فيلوم وبيانات تدريب الذكاء الاصطناعي</h2>
   <div class="grid gap-4 sm:grid-cols-2">
     <div class="p-4 bg-white border border-slate-200 rounded-xl">
       <p class="font-bold text-slate-900 mb-2">١. الافتراض أن شراء كتاب مادي يمنح حقوق تدريب الذكاء الاصطناعي</p>
@@ -473,8 +473,8 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
   <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">الأسئلة الشائعة (البحث الصوتي)</h2>
   <div class="space-y-4">
     <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">ما هو مشروع فيلولم الخاص بميتا؟</p>
-      <p>مشروع فيلولم كان برنامج ميتا السري لشراء ملايين الكتب المادية، إزالة تجليدها، ومسحها لتدريب نماذج موز سبارك (Muse Spark) للذكاء الاصطناعي. كشفت وثائق المحكمة غير المغلقة في ديسمبر 2026 عن الحجم.</p>
+      <p class="font-bold text-slate-900 mb-2">ما هو مشروع فيلوم الخاص بميتا؟</p>
+      <p>مشروع فيلوم كان برنامج ميتا السري لشراء ملايين الكتب المادية، إزالة تجليدها، ومسحها لتدريب نماذج موز سبارك (Muse Spark) للذكاء الاصطناعي. كشفت وثائق المحكمة غير المغلقة في ديسمبر 2026 عن الحجم.</p>
     </div>
     <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
       <p class="font-bold text-slate-900 mb-2">هل مسح الكتب لتدريب الذكاء الاصطناعي قانوني؟</p>
@@ -502,7 +502,7 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
   <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">الأسئلة المتكررة</h2>
   <div class="space-y-4">
     <div class="p-4 bg-white border border-slate-200 rounded-xl">
-      <p class="font-bold text-slate-900 mb-2">متى كُشف مشروع فيلولم وما مصدر الخبر؟</p>
+      <p class="font-bold text-slate-900 mb-2">متى كُشف مشروع فيلوم وما مصدر الخبر؟</p>
       <p>كُشفت وثائق المحكمة التي كانت مختومة سابقاً في ديسمبر 2026 عبر <a href="https://www.politico.com/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">بوليتيكو</a>. نشرت Digital Trends تحليلاً في ١٤ ديسمبر ٢٠٢٦.</p>
     </div>
     <div class="p-4 bg-white border border-slate-200 rounded-xl">
@@ -536,7 +536,7 @@ export const metaProjectVellumBooksAiTrainingTranslation: Record<Locale, Partial
 </div>`,
     faq: [
       {
-        question: "متى كُشف مشروع فيلولم وما مصدر الخبر؟",
+        question: "متى كُشف مشروع فيلوم وما مصدر الخبر؟",
         answer: "كُشفت وثائق المحكمة التي كانت مختومة سابقاً في ديسمبر 2026 عبر بوليتيكو. نشرت Digital Trends تحليلاً في ١٤ ديسمبر ٢٠٢٦."
       },
       {
