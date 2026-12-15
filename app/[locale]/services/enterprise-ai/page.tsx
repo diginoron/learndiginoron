@@ -18,6 +18,7 @@ import {
   GraduationCap,
   FileText,
   Users,
+  HeartPulse,
 } from "lucide-react";
 import ContactTeaser from "@/components/ContactTeaser";
 import EnterpriseContactForm from "@/components/EnterpriseContactForm";
@@ -662,6 +663,52 @@ export default async function EnterpriseAIPage({ params }: PageProps) {
                 : locale === "fa"
                 ? "ورود به بخش هوشمندسازی وکالت"
                 : "عرض حلول المحاماة الذكية"}
+            </span>
+            {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
+          </Link>
+        </div>
+      </section>
+
+      {/* Featured Sub-Division: Medical & Healthcare AI */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-slate-950 via-slate-900 to-emerald-950/60 p-6 sm:p-10 rounded-3xl border border-emerald-500/30 shadow-xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950 border border-emerald-500/40 text-emerald-300 text-xs font-bold">
+              <HeartPulse className="w-3.5 h-3.5 text-emerald-400" />
+              <span>
+                {locale === "en"
+                  ? "Specialized Healthcare AI Division"
+                  : locale === "fa"
+                  ? "دپارتمان تخصصی هوشمندسازی سلامت"
+                  : "القطاع التخصصي للرعاية الصحية الذكية"}
+              </span>
+            </div>
+            <h3 className="text-xl sm:text-3xl font-black text-white">
+              {locale === "en"
+                ? "AI for Hospitals, Clinics & Medical Practices"
+                : locale === "fa"
+                ? "هوشمندسازی جامع بیمارستان، مطب و مراکز درمانی"
+                : "التحول الذكي الشامل للمستشفيات، العيادات والممارسات الطبية"}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              {locale === "en"
+                ? "Specialized multi-agent swarms for Radiology, Pathology, Cardiology, Oncology, Clinical Decision Support, Hospital Automation (BPA), RCM, and AI Training for Physicians/Nurses. Fully On-Premise with HIPAA/GDPR/Ministry of Health compliance."
+                : locale === "fa"
+                ? "راهکار تخصصی چندعامله دیجی نورون در سه رکن: اتوماسیون بیمارستان و مطب (BPA)، ایجنت‌های پزشکی و مولتی‌ایجنت‌های تخصصی، و آموزش هوش مصنوعی برای کادر درمانی. با امنیت کامل On-Premise و انطباق با HIPAA/GDPR/وزارت بهداشت."
+                : "حلول الوكلاء المتعددين المتخصصة في الأشعة، الباثولوجيا، القلب، الأورام، الدعم السريري، أتمتة المستشفى (BPA)، دورة الإيرادات، وتدريب الأطباء/الممرضين. نشر محلي بالكامل مع الامتثال لـ HIPAA/GDPR/وزارة الصحة."}
+            </p>
+          </div>
+
+          <Link
+            href={getLocalizedPath("/services/medical-ai", locale)}
+            className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 self-start lg:self-center shrink-0 shadow-lg shadow-emerald-600/20"
+          >
+            <span>
+              {locale === "en"
+                ? "Explore Healthcare AI Solutions"
+                : locale === "fa"
+                ? "ورود به بخش هوشمندسازی سلامت"
+                : "عرض حلول الرعاية الصحية الذكية"}
             </span>
             {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
           </Link>

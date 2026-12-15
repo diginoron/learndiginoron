@@ -17,6 +17,8 @@ export interface CommonTranslations {
     businessAutomationDesc: string;
     legalAI: string;
     legalAIDesc: string;
+    medicalAI: string;
+    medicalAIDesc: string;
     internationalTradeAI: string;
     internationalTradeAIDesc: string;
     corporateTraining: string;
@@ -88,6 +90,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       businessAutomationDesc: "Industry-specific AI automation verticals, starting with legal practice",
       legalAI: "Legal Practice AI",
       legalAIDesc: "AI agents, office automation & training for lawyers and law firms",
+      medicalAI: "Healthcare AI",
+      medicalAIDesc: "Clinical AI agents, hospital automation & training for physicians, nurses & hospitals",
       internationalTradeAI: "International Trade AI",
       internationalTradeAIDesc: "AI Agents for Global Trade Law, Smart Marketing, Logistics & Customs, and Cross-Border Settlement",
       corporateTraining: "Corporate AI Academy",
@@ -157,6 +161,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       businessAutomationDesc: "مگا‌منوی هوشمندسازی به تفکیک کسب‌وکارها؛ نخستین حوزه: وکالت",
       legalAI: "هوشمندسازی وکالت",
       legalAIDesc: "ایجنت‌های حقوقی، اتوماسیون دفتر وکالت و آموزش هوش مصنوعی برای وکلا",
+      medicalAI: "هوشمندسازی سلامت",
+      medicalAIDesc: "ایجنت‌های بالینی، اتوماسیون بیمارستان و آموزش هوش مصنوعی برای پزشکان، پرستاران و بیمارستان‌ها",
       internationalTradeAI: "هوشمند سازی تجارت بین‌الملل",
       internationalTradeAIDesc: "ایجنت‌های هوشمند حقوق تجارت، بازاریابی صادراتی، لجستیک و گمرک، و تسویه مالی بین‌الملل",
       corporateTraining: "آموزش هوش مصنوعی سازمانی",
@@ -226,6 +232,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       businessAutomationDesc: "قائمة ذكية للتحول الرقمي بحسب القطاعات، بدءًا بمهنة المحاماة",
       legalAI: "التحول الذكي للمحاماة",
       legalAIDesc: "وكلاء ذكاء اصطناعي، أتمتة مكتب المحاماة وتدريب للمحامين",
+      medicalAI: "الرعاية الصحية الذكية",
+      medicalAIDesc: "وكلاء ذكاء اصطناعي سريريون، أتمتة المستشفيات وتدريب للأطباء والممرضين والمستشفيات",
       internationalTradeAI: "التحول الذكي للتجارة الدولية",
       internationalTradeAIDesc: "وكلاء الذكاء الاصطناعي للقانون التجاري، التسويق الذكي، الجمارك، والتمويل والتسوية الدولية",
       corporateTraining: "التدريب المؤسسي المتخصص",

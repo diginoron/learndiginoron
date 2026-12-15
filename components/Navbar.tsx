@@ -21,7 +21,8 @@ import {
   ArrowLeft,
   Globe,
   Crown,
-  Scale
+  Scale,
+  HeartPulse
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -294,6 +295,55 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                       </div>
                     </div>
 
+                    {/* Featured Business: Medical & Healthcare */}
+                    <div className="p-2 rounded-xl bg-emerald-50/50 border border-emerald-100 space-y-1 mt-2">
+                      <Link
+                        href={getLocalizedPath("/services/medical-ai", locale)}
+                        className="flex items-start gap-2 p-1.5 hover:bg-white rounded-lg transition-colors group"
+                      >
+                        <div className="p-1.5 rounded-lg bg-emerald-600 text-white shrink-0 shadow-sm">
+                          <HeartPulse className="w-3.5 h-3.5" />
+                        </div>
+                        <div className="min-w-0">
+                          <div className="font-bold text-slate-900 group-hover:text-emerald-800 text-[12px] flex items-center gap-1.5 flex-wrap">
+                            <span>{t.nav.medicalAI}</span>
+                            <span className="text-[9px] px-1 rounded bg-emerald-500 text-white font-bold font-mono">NEW</span>
+                          </div>
+                          <div className="text-[10px] text-slate-500 leading-snug">{t.nav.medicalAIDesc}</div>
+                        </div>
+                      </Link>
+
+                      <div className="grid grid-cols-3 gap-1 px-0.5 pb-0.5">
+                        <Link
+                          href={getLocalizedPath("/services/medical-ai#services", locale)}
+                          className="flex flex-col items-start gap-1 p-2 bg-white/70 hover:bg-white border border-slate-200/70 hover:border-emerald-300 rounded-lg transition-colors"
+                        >
+                          <Cpu className="w-3.5 h-3.5 text-emerald-500" />
+                          <span className="text-[10px] font-bold text-slate-700 leading-tight">
+                            {locale === "en" ? "Hospital Automation" : locale === "fa" ? "اتوماسیون بیمارستان" : "أتمتة المستشفى"}
+                          </span>
+                        </Link>
+                        <Link
+                          href={getLocalizedPath("/services/medical-ai#agents", locale)}
+                          className="flex flex-col items-start gap-1 p-2 bg-white/70 hover:bg-white border border-slate-200/70 hover:border-emerald-300 rounded-lg transition-colors"
+                        >
+                          <Bot className="w-3.5 h-3.5 text-emerald-500" />
+                          <span className="text-[10px] font-bold text-slate-700 leading-tight">
+                            {locale === "en" ? "Clinical AI Agents" : locale === "fa" ? "ایجنت‌های بالینی" : "وكلاء سريريون"}
+                          </span>
+                        </Link>
+                        <Link
+                          href={getLocalizedPath("/services/medical-ai#training", locale)}
+                          className="flex flex-col items-start gap-1 p-2 bg-white/70 hover:bg-white border border-slate-200/70 hover:border-emerald-300 rounded-lg transition-colors"
+                        >
+                          <GraduationCap className="w-3.5 h-3.5 text-emerald-500" />
+                          <span className="text-[10px] font-bold text-slate-700 leading-tight">
+                            {locale === "en" ? "Training for Clinicians" : locale === "fa" ? "آموزش کادر درمانی" : "تدريب للكادر الطبي"}
+                          </span>
+                        </Link>
+                      </div>
+                    </div>
+
                     <div className="mt-2 pt-2 border-t border-slate-100 flex items-center justify-between px-1">
                       <Link
                         href={getLocalizedPath("/services/enterprise-ai", locale)}
@@ -543,6 +593,42 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
               className="flex items-center gap-2 px-5 py-1.5 text-xs font-medium text-slate-700 hover:text-indigo-700"
             >
               <span>{locale === "en" ? "AI Training for Lawyers" : locale === "fa" ? "آموزش هوش مصنوعی برای وکلا" : "تدريب الذكاء الاصطناعي للمحامين"}</span>
+            </Link>
+
+            <Link
+              href={getLocalizedPath("/services/medical-ai", locale)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center justify-between px-4 py-2 text-xs font-bold text-emerald-800 bg-emerald-50 rounded-lg mx-2 border border-emerald-100"
+            >
+              <span className="flex items-center gap-2">
+                <HeartPulse className="w-3.5 h-3.5 text-emerald-600" />
+                <span>{t.nav.medicalAI}</span>
+              </span>
+              <span className="text-[9px] px-1.5 py-0.5 bg-emerald-200 text-emerald-900 rounded font-bold font-mono">NEW</span>
+            </Link>
+
+            <Link
+              href={getLocalizedPath("/services/medical-ai#services", locale)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center gap-2 px-5 py-1.5 text-xs font-medium text-slate-700 hover:text-emerald-700"
+            >
+              <span>{locale === "en" ? "Hospital & Clinic Automation" : locale === "fa" ? "اتوماسیون بیمارستان و مطب" : "أتمتة المستشفيات والعيادات"}</span>
+            </Link>
+
+            <Link
+              href={getLocalizedPath("/services/medical-ai#agents", locale)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center gap-2 px-5 py-1.5 text-xs font-medium text-slate-700 hover:text-emerald-700"
+            >
+              <span>{locale === "en" ? "Clinical AI Agents & Multi-Agents" : locale === "fa" ? "ایجنت‌های بالینی و مولتی‌ایجنت‌های تخصصی" : "وكلاء سريريون متعددون"}</span>
+            </Link>
+
+            <Link
+              href={getLocalizedPath("/services/medical-ai#training", locale)}
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center gap-2 px-5 py-1.5 text-xs font-medium text-slate-700 hover:text-emerald-700"
+            >
+              <span>{locale === "en" ? "AI Training for Clinicians" : locale === "fa" ? "آموزش هوش مصنوعی برای کادر درمانی" : "تدريب الذكاء الاصطناعي للكادر الطبي"}</span>
             </Link>
 
             <Link

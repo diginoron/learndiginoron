@@ -51,6 +51,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "13. Legal AI Agents & Multi-Agent Swarms";
         case "legal-training":
           return "14. AI Training for Lawyers & Legal Teams";
+        case "medical-automation":
+          return "15. Medical Practice & Hospital Automation (Healthcare BPA)";
+        case "medical-agents":
+          return "16. Clinical AI Agents & Multi-Agent Swarms";
+        case "medical-training":
+          return "17. AI Training for Physicians, Nurses & Hospital Staff";
         default:
           return type;
       }
@@ -84,6 +90,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "١٣. وكلاء الذكاء الاصطناعي القانونيين وأنظمة الوكلاء المتعددين";
         case "legal-training":
           return "١٤. تدريب الذكاء الاصطناعي للمحامين والفرق القانونية";
+        case "medical-automation":
+          return "١٥. أتمتة الممارسة الطبية والمستشفى (Healthcare BPA)";
+        case "medical-agents":
+          return "١٦. وكلاء الذكاء الاصطناعي السريريين وأنظمة الوكلاء المتعددين";
+        case "medical-training":
+          return "١٧. تدريب الذكاء الاصطناعي للأطباء، الممرضين وكادر المستشفى";
         default:
           return type;
       }
@@ -117,6 +129,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "۱۳. ایجنت‌های حقوقی و مولتی‌ایجنت‌های تخصصی وکالت";
         case "legal-training":
           return "۱۴. آموزش هوش مصنوعی برای وکلا و تیم‌های حقوقی";
+        case "medical-automation":
+          return "۱۵. اتوماسیون مطب، بیمارستان و مراکز درمانی (Healthcare BPA)";
+        case "medical-agents":
+          return "۱۶. ایجنت‌های پزشکی و مولتی‌ایجنت‌های تخصصی بالینی";
+        case "medical-training":
+          return "۱۷. آموزش هوش مصنوعی برای پزشکان، پرستاران و کادر بیمارستان";
         default:
           return type;
       }
@@ -308,6 +326,15 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
                 </option>
                 <option value="legal-training">
                   {locale === "en" ? "14. AI Training for Lawyers & Legal Teams" : locale === "fa" ? "۱۴. آموزش هوش مصنوعی برای وکلا و تیم‌های حقوقی" : "١٤. تدريب الذكاء الاصطناعي للمحامين والفرق القانونية"}
+                </option>
+                <option value="medical-automation">
+                  {locale === "en" ? "15. Medical Practice & Hospital Automation (Healthcare BPA)" : locale === "fa" ? "۱۵. اتوماسیون مطب، بیمارستان و مراکز درمانی (Healthcare BPA)" : "١٥. أتمتة الممارسة الطبية والمستشفى (Healthcare BPA)"}
+                </option>
+                <option value="medical-agents">
+                  {locale === "en" ? "16. Clinical AI Agents & Multi-Agent Swarms" : locale === "fa" ? "۱۶. ایجنت‌های پزشکی و مولتی‌ایجنت‌های تخصصی بالینی" : "١٦. وكلاء الذكاء الاصطناعي السريريين وأنظمة الوكلاء المتعددين"}
+                </option>
+                <option value="medical-training">
+                  {locale === "en" ? "17. AI Training for Physicians, Nurses & Hospital Staff" : locale === "fa" ? "۱۷. آموزش هوش مصنوعی برای پزشکان، پرستاران و کادر بیمارستان" : "١٧. تدريب الذكاء الاصطناعي للأطباء، الممرضين وكادر المستشفى"}
                 </option>
               </select>
             </div>
