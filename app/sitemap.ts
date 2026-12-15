@@ -75,6 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   post.slug === "microsoft-ai-safety-law-model-halt" ||
   post.slug === "new-york-ai-policy-sludge" ||
       post.slug === "google-pillowfort-ai-game-creation" ||
+      post.slug === "meta-project-vellum-books-ai-training" ||
       post.slug === "banks-block-ai-agents-open-banking" ||
       post.slug === "introducing-gemini-4-hydrogen" ||
       post.slug === "introducing-gemini-4-neon" ||
