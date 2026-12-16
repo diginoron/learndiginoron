@@ -259,7 +259,7 @@ export default async function BeautyAIPage({ params }: PageProps) {
                 </div>
 
                 <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400">
-                  <span>{locale === "en" ? "Client Data Sovereignty & On-Premise Ready" : locale === "fa" ? "سيادت داده مشتری و آماده On-Premise" : "سيادة بيانات العميل وجاهز للنشر المحلي"}</span>
+                  <span>{locale === "en" ? "Client Data Sovereignty & On-Premise Ready" : locale === "fa" ? "مالکیت کامل دادهٔ مشتری و آمادهٔ استقرار On-Premise" : "سيادة بيانات العميل وجاهز للنشر المحلي"}</span>
                   <span className="text-rose-400 font-mono font-bold">100% Beauty-First AI</span>
                 </div>
               </div>
@@ -625,7 +625,7 @@ export default async function BeautyAIPage({ params }: PageProps) {
 
       {/* ENTERPRISE LEAD INBOUND FORM */}
       <section id="consultation-form" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
-        <EnterpriseContactForm locale={locale} initialServiceType="beauty-salon-automation" />
+        <EnterpriseContactForm locale={locale} initialServiceType="beauty-automation" />
       </section>
 
       {/* GENERAL CONTACT TEASER */}
