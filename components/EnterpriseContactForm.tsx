@@ -57,6 +57,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "16. Clinical AI Agents & Multi-Agent Swarms";
         case "medical-training":
           return "17. AI Training for Physicians, Nurses & Hospital Staff";
+        case "finance-automation":
+          return "18. Banking & Finance Automation (Finance BPA)";
+        case "finance-agents":
+          return "19. Financial AI Agents & Multi-Agent Swarms";
+        case "finance-training":
+          return "20. AI Training for Banking & Finance Staff";
         default:
           return type;
       }
@@ -96,6 +102,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "١٦. وكلاء الذكاء الاصطناعي السريريين وأنظمة الوكلاء المتعددين";
         case "medical-training":
           return "١٧. تدريب الذكاء الاصطناعي للأطباء، الممرضين وكادر المستشفى";
+        case "finance-automation":
+          return "١٨. أتمتة البنوك والمؤسسات المالية (Finance BPA)";
+        case "finance-agents":
+          return "١٩. وكلاء الذكاء الاصطناعي الماليون وأنظمة الوكلاء المتعددة";
+        case "finance-training":
+          return "٢٠. تدريب الذكاء الاصطناعي للكادر البنكي والمالي";
         default:
           return type;
       }
@@ -135,6 +147,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "۱۶. ایجنت‌های پزشکی و مولتی‌ایجنت‌های تخصصی بالینی";
         case "medical-training":
           return "۱۷. آموزش هوش مصنوعی برای پزشکان، پرستاران و کادر بیمارستان";
+        case "finance-automation":
+          return "۱۸. اتوماسیون بانک و مؤسسه مالی (Finance BPA)";
+        case "finance-agents":
+          return "۱۹. ایجنت‌های مالی و مولتی‌ایجنت‌های تخصصی بانکداری";
+        case "finance-training":
+          return "۲۰. آموزش هوش مصنوعی برای کادر بانکی و مالی";
         default:
           return type;
       }
@@ -335,6 +353,15 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
                 </option>
                 <option value="medical-training">
                   {locale === "en" ? "17. AI Training for Physicians, Nurses & Hospital Staff" : locale === "fa" ? "۱۷. آموزش هوش مصنوعی برای پزشکان، پرستاران و کادر بیمارستان" : "١٧. تدريب الذكاء الاصطناعي للأطباء، الممرضين وكادر المستشفى"}
+                </option>
+                <option value="finance-automation">
+                  {locale === "en" ? "18. Banking & Finance Automation (Finance BPA)" : locale === "fa" ? "۱۸. اتوماسیون بانک و مؤسسه مالی (Finance BPA)" : "١٨. أتمتة البنوك والمؤسسات المالية (Finance BPA)"}
+                </option>
+                <option value="finance-agents">
+                  {locale === "en" ? "19. Financial AI Agents & Multi-Agent Swarms" : locale === "fa" ? "۱۹. ایجنت‌های مالی و مولتی‌ایجنت‌های تخصصی بانکداری" : "١٩. وكلاء الذكاء الاصطناعي الماليون وأنظمة الوكلاء المتعددة"}
+                </option>
+                <option value="finance-training">
+                  {locale === "en" ? "20. AI Training for Banking & Finance Staff" : locale === "fa" ? "۲۰. آموزش هوش مصنوعی برای کادر بانکی و مالی" : "٢٠. تدريب الذكاء الاصطناعي للكادر البنكي والمالي"}
                 </option>
               </select>
             </div>

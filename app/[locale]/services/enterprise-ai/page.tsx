@@ -19,6 +19,7 @@ import {
   FileText,
   Users,
   HeartPulse,
+  Landmark,
 } from "lucide-react";
 import ContactTeaser from "@/components/ContactTeaser";
 import EnterpriseContactForm from "@/components/EnterpriseContactForm";
@@ -709,6 +710,52 @@ export default async function EnterpriseAIPage({ params }: PageProps) {
                 : locale === "fa"
                 ? "ورود به بخش هوشمندسازی سلامت"
                 : "عرض حلول الرعاية الصحية الذكية"}
+            </span>
+            {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
+          </Link>
+        </div>
+      </section>
+
+      {/* Featured Sub-Division: Banking & Finance AI */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-slate-950 via-slate-900 to-blue-950/60 p-6 sm:p-10 rounded-3xl border border-blue-500/30 shadow-xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-950 border border-blue-500/40 text-blue-300 text-xs font-bold">
+              <Landmark className="w-3.5 h-3.5 text-blue-400" />
+              <span>
+                {locale === "en"
+                  ? "Specialized Banking & Finance AI Division"
+                  : locale === "fa"
+                  ? "دپارتمان تخصصی هوشمندسازی مالی و بانکداری"
+                  : "القطاع التخصصي للمال والمصرفية الذكية"}
+              </span>
+            </div>
+            <h3 className="text-xl sm:text-3xl font-black text-white">
+              {locale === "en"
+                ? "AI for Banks, Fintechs & Financial Institutions"
+                : locale === "fa"
+                ? "هوشمندسازی جامع بانک، فین‌تک و مؤسسات مالی"
+                : "التحول الذكي الشامل للبنوك والتكنولوجيا المالية والمؤسسات المالية"}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              {locale === "en"
+                ? "Specialized multi-agent swarms for Fraud Detection, Credit Scoring, AML/KYC Compliance, Banking Automation (BPA), Wealth Management, and AI Training for Banking Staff. Fully On-Premise with Central Bank/AML-KYC/PCI DSS compliance."
+                : locale === "fa"
+                ? "راهکار تخصصی چندعامله دیجی نورون در سه رکن: اتوماسیون بانک و مؤسسه مالی (BPA)، ایجنت‌های مالی و مولتی‌ایجنت‌های تخصصی، و آموزش هوش مصنوعی برای کادر بانکی. با امنیت کامل On-Premise و انطباق با مقررات بانک مرکزی/AML-KYC/PCI DSS."
+                : "حلول الوكلاء المتعددين المتخصصة في كشف الاحتيال، التقييم الائتماني، الامتثال AML/KYC، أتمتة البنوك (BPA)، إدارة الثروات، وتدريب الكادر البنكي. نشر محلي بالكامل مع الامتثال للبنك المركزي/AML-KYC/PCI DSS."}
+            </p>
+          </div>
+
+          <Link
+            href={getLocalizedPath("/services/finance-ai", locale)}
+            className="px-6 py-3.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 self-start lg:self-center shrink-0 shadow-lg shadow-blue-600/20"
+          >
+            <span>
+              {locale === "en"
+                ? "Explore Banking & Finance AI Solutions"
+                : locale === "fa"
+                ? "ورود به بخش هوشمندسازی مالی و بانکداری"
+                : "عرض حلول المال والمصرفية الذكية"}
             </span>
             {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
           </Link>

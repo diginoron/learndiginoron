@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services/international-trade-ai", changeFrequency: "weekly", priority: 0.95 },
     { path: "/services/legal-ai", changeFrequency: "weekly", priority: 0.95 },
     { path: "/services/medical-ai", changeFrequency: "weekly", priority: 0.95 },
+    { path: "/services/finance-ai", changeFrequency: "weekly", priority: 0.95 },
     { path: "/services/corporate", changeFrequency: "weekly", priority: 0.9 },
     { path: "/services/executive-ai-courses", changeFrequency: "weekly", priority: 0.9 },
     { path: "/services/kids-and-teens", changeFrequency: "weekly", priority: 0.85 },

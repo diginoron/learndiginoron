@@ -21,6 +21,8 @@ export interface CommonTranslations {
     medicalAIDesc: string;
     internationalTradeAI: string;
     internationalTradeAIDesc: string;
+    financeAI: string;
+    financeAIDesc: string;
     corporateTraining: string;
     corporateTrainingDesc: string;
     executiveCourses: string;
@@ -94,6 +96,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       medicalAIDesc: "Clinical AI agents, hospital automation & training for physicians, nurses & hospitals",
       internationalTradeAI: "International Trade AI",
       internationalTradeAIDesc: "AI Agents for Global Trade Law, Smart Marketing, Logistics & Customs, and Cross-Border Settlement",
+      financeAI: "Banking & Finance AI",
+      financeAIDesc: "AI agents, banking process automation & training for banks, fintechs & financial institutions",
       corporateTraining: "Corporate AI Academy",
       corporateTrainingDesc: "Specialized in-house workshops for executives and specialists",
       executiveCourses: "Private Courses for Executives",
@@ -165,6 +169,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       medicalAIDesc: "ایجنت‌های بالینی، اتوماسیون بیمارستان و آموزش هوش مصنوعی برای پزشکان، پرستاران و بیمارستان‌ها",
       internationalTradeAI: "هوشمند سازی تجارت بین‌الملل",
       internationalTradeAIDesc: "ایجنت‌های هوشمند حقوق تجارت، بازاریابی صادراتی، لجستیک و گمرک، و تسویه مالی بین‌الملل",
+      financeAI: "هوشمندسازی مالی و بانکداری",
+      financeAIDesc: "ایجنت‌های مالی، اتوماسیون فرآیندهای بانکی و آموزش هوش مصنوعی برای بانک‌ها، فین‌تک‌ها و مؤسسات مالی",
       corporateTraining: "آموزش هوش مصنوعی سازمانی",
       corporateTrainingDesc: "دوره‌ها و کارگاه‌های تخصصی برای مدیران و کارشناسان صنایع",
       executiveCourses: "دوره‌های خصوصی مدیران",
@@ -236,6 +242,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       medicalAIDesc: "وكلاء ذكاء اصطناعي سريريون، أتمتة المستشفيات وتدريب للأطباء والممرضين والمستشفيات",
       internationalTradeAI: "التحول الذكي للتجارة الدولية",
       internationalTradeAIDesc: "وكلاء الذكاء الاصطناعي للقانون التجاري، التسويق الذكي، الجمارك، والتمويل والتسوية الدولية",
+      financeAI: "التحول الذكي للمال والمصرفية",
+      financeAIDesc: "وكلاء ماليون، أتمتة العمليات البنكية وتدريب للبنوك وشركات التكنولوجيا المالية والمؤسسات المالية",
       corporateTraining: "التدريب المؤسسي المتخصص",
       corporateTrainingDesc: "ورش عمل مخصصة للمديرين التنفيذيين والخبراء والمهندسين",
       executiveCourses: "الدورات الخاصة للمديرين",

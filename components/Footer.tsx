@@ -18,7 +18,8 @@ import {
   Crown,
   Scale,
   FileText,
-  HeartPulse
+  HeartPulse,
+  Landmark
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -141,6 +142,15 @@ export default function Footer({ locale = "en" }: FooterProps) {
                 >
                   <HeartPulse className="w-3.5 h-3.5 text-emerald-400" />
                   <span>{locale === "en" ? "Healthcare AI" : locale === "fa" ? "هوشمندسازی سلامت" : "الرعاية الصحية الذكية"}</span>
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href={getLocalizedPath("/services/finance-ai", locale)} 
+                  className="hover:text-blue-300 transition-colors flex items-center gap-2 text-blue-400 font-semibold"
+                >
+                  <Landmark className="w-3.5 h-3.5 text-blue-400" />
+                  <span>{locale === "en" ? "Banking & Finance AI" : locale === "fa" ? "هوشمندسازی مالی و بانکداری" : "التحول الذكي للمال والمصرفية"}</span>
                 </Link>
               </li>
               <li>

@@ -22,7 +22,8 @@ import {
   Globe,
   Crown,
   Scale,
-  HeartPulse
+  HeartPulse,
+  Landmark
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -246,7 +247,7 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                       <span className="text-[9px] text-slate-400 font-mono">Vertical Solutions</span>
                     </div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
                       
                       {/* Legal AI */}
                       <div className="border-l-2 border-indigo-500 pl-3 -ml-1 p-2 hover:bg-indigo-50/50 rounded-r-lg transition-colors">
@@ -278,6 +279,17 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                         >
                           <Globe className="w-4 h-4 text-amber-600 shrink-0" />
                           <span className="font-medium text-slate-900 group-hover:text-amber-700 text-[12px]">{t.nav.internationalTradeAI}</span>
+                        </Link>
+                      </div>
+
+                      {/* Finance & Banking AI */}
+                      <div className="border-l-2 border-blue-500 pl-3 -ml-1 p-2 hover:bg-blue-50/50 rounded-r-lg transition-colors">
+                        <Link
+                          href={getLocalizedPath("/services/finance-ai", locale)}
+                          className="flex items-center gap-2 p-2 hover:bg-blue-50/30 rounded-lg transition-colors group"
+                        >
+                          <Landmark className="w-4 h-4 text-blue-600 shrink-0" />
+                          <span className="font-medium text-slate-900 group-hover:text-blue-700 text-[12px]">{t.nav.financeAI}</span>
                         </Link>
                       </div>
 
@@ -540,6 +552,18 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                   >
                     <Globe className="w-3.5 h-3.5 text-amber-600" />
                     <span>{t.nav.internationalTradeAI}</span>
+                  </Link>
+                </div>
+
+                {/* Finance & Banking AI */}
+                <div className="border-l-2 border-blue-500 pl-3 -ml-1 mt-2 pt-2 border-t border-slate-100">
+                  <Link
+                    href={getLocalizedPath("/services/finance-ai", locale)}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex items-center gap-2 px-2 py-1.5 text-xs font-bold text-blue-800 hover:bg-blue-50 rounded-lg"
+                  >
+                    <Landmark className="w-3.5 h-3.5 text-blue-600" />
+                    <span>{t.nav.financeAI}</span>
                   </Link>
                 </div>
 
