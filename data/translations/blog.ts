@@ -68,6 +68,7 @@ import { aiPhotoEditingFalseMemoryTranslation } from "./blog/AiPhotoEditingFalse
 import { geminiChromeAiSkillsBrowserAutomationTranslation } from "./blog/GeminiChromeAiSkillsBrowserAutomation";
 import { aiJobsMicrosoftCautionaryTaleTranslation } from "./blog/AiJobsMicrosoftCautionaryTale";
 import { metaProjectVellumBooksAiTrainingTranslation } from "./blog/MetaProjectVellumBooksAiTraining";
+import { metaMuseWindowsAiAgentExpansionTranslation } from "./blog/MetaMuseWindowsAiAgentExpansion";
 
 export interface BlogTranslation {
   title: string;
@@ -80,6 +81,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "meta-muse-windows-ai-agent-expansion": metaMuseWindowsAiAgentExpansionTranslation,
   "ai-extinction-warnings-and-risks": aiExtinctionTranslation,
   "smart-organization-ai-2026": smartOrgTranslation,
   "why-kids-should-learn-ai-early": whyKidsTranslation,
