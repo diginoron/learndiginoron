@@ -22,9 +22,7 @@ import {
   Globe,
   Crown,
   Scale,
-  HeartPulse,
-  FileText,
-  Users
+  HeartPulse
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -248,13 +246,13 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                       <span className="text-[9px] text-slate-400 font-mono">Vertical Solutions</span>
                     </div>
 
-                    <div className="space-y-0.5 text-xs">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
                       
                       {/* Legal AI */}
-                      <div className="border-l-2 border-indigo-500 pl-3 -ml-1">
+                      <div className="border-l-2 border-indigo-500 pl-3 -ml-1 p-2 hover:bg-indigo-50/50 rounded-r-lg transition-colors">
                         <Link
                           href={getLocalizedPath("/services/legal-ai", locale)}
-                          className="flex items-center gap-2 p-2 hover:bg-indigo-50 rounded-lg transition-colors group"
+                          className="flex items-center gap-2 p-1.5 hover:bg-indigo-50/30 rounded-lg transition-colors group"
                         >
                           <Scale className="w-4 h-4 text-indigo-600 shrink-0" />
                           <div>
@@ -266,44 +264,13 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                             </div>
                           </div>
                         </Link>
-                        
-                        {/* Legal AI Sub-links */}
-                        <div className="space-y-0.5 pl-6">
-                          <Link
-                            href={getLocalizedPath("/services/legal-ai", locale) + "?tab=services"}
-                            className="flex items-center gap-2 px-2 py-1.5 hover:bg-slate-50 rounded-lg transition-colors group text-[11px]"
-                          >
-                            <FileText className="w-3.5 h-3.5 text-indigo-500 shrink-0" />
-                            <span className="text-slate-700 group-hover:text-indigo-700">
-                              {locale === "en" ? "Legal Services & Automation" : locale === "fa" ? "خدمات و اتوماسیون وکالت" : "خدمات المحاماة والأتمتة"}
-                            </span>
-                          </Link>
-                          <Link
-                            href={getLocalizedPath("/services/legal-ai", locale) + "?tab=agents"}
-                            className="flex items-center gap-2 px-2 py-1.5 hover:bg-slate-50 rounded-lg transition-colors group text-[11px]"
-                          >
-                            <Bot className="w-3.5 h-3.5 text-indigo-500 shrink-0" />
-                            <span className="text-slate-700 group-hover:text-indigo-700">
-                              {locale === "en" ? "AI Agents & Multi-Agent Systems" : locale === "fa" ? "ایجنت‌ها و مولتی‌ایجنت‌های حقوقی" : "وكلاء الذكاء الاصطناعي والأنظمة متعددة الوكلاء"}
-                            </span>
-                          </Link>
-                          <Link
-                            href={getLocalizedPath("/services/legal-ai", locale) + "?tab=training"}
-                            className="flex items-center gap-2 px-2 py-1.5 hover:bg-slate-50 rounded-lg transition-colors group text-[11px]"
-                          >
-                            <GraduationCap className="w-3.5 h-3.5 text-indigo-500 shrink-0" />
-                            <span className="text-slate-700 group-hover:text-indigo-700">
-                              {locale === "en" ? "AI Training for Lawyers" : locale === "fa" ? "آموزش هوش مصنوعی برای وکلا" : "تدريب الذكاء الاصطناعي للمحامين"}
-                            </span>
-                          </Link>
-                        </div>
                       </div>
 
                       {/* Medical AI */}
-                      <div className="border-l-2 border-emerald-500 pl-3 -ml-1 mt-2 pt-2 border-t border-slate-100">
+                      <div className="border-l-2 border-emerald-500 pl-3 -ml-1 p-2 hover:bg-emerald-50/50 rounded-r-lg transition-colors">
                         <Link
                           href={getLocalizedPath("/services/medical-ai", locale)}
-                          className="flex items-center gap-2 p-2 hover:bg-emerald-50 rounded-lg transition-colors group"
+                          className="flex items-center gap-2 p-1.5 hover:bg-emerald-50/30 rounded-lg transition-colors group"
                         >
                           <HeartPulse className="w-4 h-4 text-emerald-600 shrink-0" />
                           <div>
@@ -315,44 +282,13 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                             </div>
                           </div>
                         </Link>
-                        
-                        {/* Medical AI Sub-links */}
-                        <div className="space-y-0.5 pl-6">
-                          <Link
-                            href={getLocalizedPath("/services/medical-ai", locale) + "?tab=services"}
-                            className="flex items-center gap-2 px-2 py-1.5 hover:bg-slate-50 rounded-lg transition-colors group text-[11px]"
-                          >
-                            <FileText className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                            <span className="text-slate-700 group-hover:text-emerald-700">
-                              {locale === "en" ? "Healthcare Services & Automation" : locale === "fa" ? "خدمات و اتوماسیون پزشکی" : "خدمات الرعاية الصحية والأتمتة"}
-                            </span>
-                          </Link>
-                          <Link
-                            href={getLocalizedPath("/services/medical-ai", locale) + "?tab=agents"}
-                            className="flex items-center gap-2 px-2 py-1.5 hover:bg-slate-50 rounded-lg transition-colors group text-[11px]"
-                          >
-                            <Bot className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                            <span className="text-slate-700 group-hover:text-emerald-700">
-                              {locale === "en" ? "Clinical AI Agents & Multi-Agent" : locale === "fa" ? "ایجنت‌های بالینی و مولتی‌ایجنت" : "وكلاء سريريون والوكلاء المتعددون"}
-                            </span>
-                          </Link>
-                          <Link
-                            href={getLocalizedPath("/services/medical-ai", locale) + "?tab=training"}
-                            className="flex items-center gap-2 px-2 py-1.5 hover:bg-slate-50 rounded-lg transition-colors group text-[11px]"
-                          >
-                            <GraduationCap className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                            <span className="text-slate-700 group-hover:text-emerald-700">
-                              {locale === "en" ? "AI Training for Healthcare" : locale === "fa" ? "آموزش هوش مصنوعی پزشکی" : "تدريب الذكاء الاصطناعي للرعاية الصحية"}
-                            </span>
-                          </Link>
-                        </div>
                       </div>
 
                       {/* International Trade AI */}
-                      <div className="border-l-2 border-amber-500 pl-3 -ml-1 mt-2 pt-2 border-t border-slate-100">
+                      <div className="border-l-2 border-amber-500 pl-3 -ml-1 p-2 hover:bg-amber-50/50 rounded-r-lg transition-colors">
                         <Link
                           href={getLocalizedPath("/services/international-trade-ai", locale)}
-                          className="flex items-center gap-2 p-2 hover:bg-amber-50 rounded-lg transition-colors group bg-amber-50/40 border border-amber-100"
+                          className="flex items-center gap-2 p-1.5 hover:bg-amber-50/30 rounded-lg transition-colors group bg-amber-50/40 border border-amber-100"
                         >
                           <Globe className="w-4 h-4 text-amber-600 shrink-0" />
                           <div>
@@ -365,37 +301,6 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                             </div>
                           </div>
                         </Link>
-                        
-                        {/* International Trade AI Sub-links */}
-                        <div className="space-y-0.5 pl-6">
-                          <Link
-                            href={getLocalizedPath("/services/international-trade-ai", locale) + "?tab=services"}
-                            className="flex items-center gap-2 px-2 py-1.5 hover:bg-slate-50 rounded-lg transition-colors group text-[11px]"
-                          >
-                            <FileText className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                            <span className="text-slate-700 group-hover:text-amber-700">
-                              {locale === "en" ? "Trade Law & Smart Marketing" : locale === "fa" ? "حقوق تجارت و بازاریابی هوشمند" : "قانون التجارة والتسويق الذكي"}
-                            </span>
-                          </Link>
-                          <Link
-                            href={getLocalizedPath("/services/international-trade-ai", locale) + "?tab=agents"}
-                            className="flex items-center gap-2 px-2 py-1.5 hover:bg-slate-50 rounded-lg transition-colors group text-[11px]"
-                          >
-                            <Bot className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                            <span className="text-slate-700 group-hover:text-amber-700">
-                              {locale === "en" ? "Trade AI Agents" : locale === "fa" ? "ایجنت‌های تجارت بین‌الملل" : "وكلاء التجارة بالذكاء الاصطناعي"}
-                            </span>
-                          </Link>
-                          <Link
-                            href={getLocalizedPath("/services/international-trade-ai", locale) + "?tab=training"}
-                            className="flex items-center gap-2 px-2 py-1.5 hover:bg-slate-50 rounded-lg transition-colors group text-[11px]"
-                          >
-                            <GraduationCap className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                            <span className="text-slate-700 group-hover:text-amber-700">
-                              {locale === "en" ? "AI Training for Trade Professionals" : locale === "fa" ? "آموزش هوش مصنوعی کسب‌وکار" : "تدريب الذكاء الاصطناعي للمهنيين التجاريين"}
-                            </span>
-                          </Link>
-                        </div>
                       </div>
 
                     </div>
@@ -634,32 +539,6 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                     <Scale className="w-3.5 h-3.5 text-indigo-600" />
                     <span>{t.nav.legalAI}</span>
                   </Link>
-                  <div className="space-y-0.5 pl-6">
-                    <Link
-                      href={getLocalizedPath("/services/legal-ai", locale) + "?tab=services"}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-2 py-1 text-[11px] text-slate-700 hover:text-indigo-700 hover:bg-slate-50 rounded-lg"
-                    >
-                      <FileText className="w-3 h-3 text-indigo-500" />
-                      <span>{locale === "en" ? "Legal Services & Automation" : locale === "fa" ? "خدمات و اتوماسیون وکالت" : "خدمات المحاماة والأتمتة"}</span>
-                    </Link>
-                    <Link
-                      href={getLocalizedPath("/services/legal-ai", locale) + "?tab=agents"}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-2 py-1 text-[11px] text-slate-700 hover:text-indigo-700 hover:bg-slate-50 rounded-lg"
-                    >
-                      <Bot className="w-3 h-3 text-indigo-500" />
-                      <span>{locale === "en" ? "AI Agents & Multi-Agent" : locale === "fa" ? "ایجنت‌ها و مولتی‌ایجنت‌های حقوقی" : "وكلاء الذكاء الاصطناعي والأنظمة متعددة الوكلاء"}</span>
-                    </Link>
-                    <Link
-                      href={getLocalizedPath("/services/legal-ai", locale) + "?tab=training"}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-2 py-1 text-[11px] text-slate-700 hover:text-indigo-700 hover:bg-slate-50 rounded-lg"
-                    >
-                      <GraduationCap className="w-3 h-3 text-indigo-500" />
-                      <span>{locale === "en" ? "AI Training for Lawyers" : locale === "fa" ? "آموزش هوش مصنوعی برای وکلا" : "تدريب الذكاء الاصطناعي للمحامين"}</span>
-                    </Link>
-                  </div>
                 </div>
 
                 {/* Medical AI */}
@@ -672,32 +551,6 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                     <HeartPulse className="w-3.5 h-3.5 text-emerald-600" />
                     <span>{t.nav.medicalAI}</span>
                   </Link>
-                  <div className="space-y-0.5 pl-6">
-                    <Link
-                      href={getLocalizedPath("/services/medical-ai", locale) + "?tab=services"}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-2 py-1 text-[11px] text-slate-700 hover:text-emerald-700 hover:bg-slate-50 rounded-lg"
-                    >
-                      <FileText className="w-3 h-3 text-emerald-500" />
-                      <span>{locale === "en" ? "Healthcare Services & Automation" : locale === "fa" ? "خدمات و اتوماسیون پزشکی" : "خدمات الرعاية الصحية والأتمتة"}</span>
-                    </Link>
-                    <Link
-                      href={getLocalizedPath("/services/medical-ai", locale) + "?tab=agents"}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-2 py-1 text-[11px] text-slate-700 hover:text-emerald-700 hover:bg-slate-50 rounded-lg"
-                    >
-                      <Bot className="w-3 h-3 text-emerald-500" />
-                      <span>{locale === "en" ? "Clinical AI Agents & Multi-Agent" : locale === "fa" ? "ایجنت‌های بالینی و مولتی‌ایجنت" : "وكلاء سريريون والوكلاء المتعددون"}</span>
-                    </Link>
-                    <Link
-                      href={getLocalizedPath("/services/medical-ai", locale) + "?tab=training"}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-2 py-1 text-[11px] text-slate-700 hover:text-emerald-700 hover:bg-slate-50 rounded-lg"
-                    >
-                      <GraduationCap className="w-3 h-3 text-emerald-500" />
-                      <span>{locale === "en" ? "AI Training for Healthcare" : locale === "fa" ? "آموزش هوش مصنوعی پزشکی" : "تدريب الذكاء الاصطناعي للرعاية الصحية"}</span>
-                    </Link>
-                  </div>
                 </div>
 
                 {/* International Trade AI */}
@@ -710,32 +563,6 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                     <Globe className="w-3.5 h-3.5 text-amber-600" />
                     <span>{t.nav.internationalTradeAI}</span>
                   </Link>
-                  <div className="space-y-0.5 pl-6">
-                    <Link
-                      href={getLocalizedPath("/services/international-trade-ai", locale) + "?tab=services"}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-2 py-1 text-[11px] text-slate-700 hover:text-amber-700 hover:bg-slate-50 rounded-lg"
-                    >
-                      <FileText className="w-3 h-3 text-amber-500" />
-                      <span>{locale === "en" ? "Trade Law & Smart Marketing" : locale === "fa" ? "حقوق تجارت و بازاریابی هوشمند" : "قانون التجارة والتسويق الذكي"}</span>
-                    </Link>
-                    <Link
-                      href={getLocalizedPath("/services/international-trade-ai", locale) + "?tab=agents"}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-2 py-1 text-[11px] text-slate-700 hover:text-amber-700 hover:bg-slate-50 rounded-lg"
-                    >
-                      <Bot className="w-3 h-3 text-amber-500" />
-                      <span>{locale === "en" ? "Trade AI Agents" : locale === "fa" ? "ایجنت‌های تجارت بین‌الملل" : "وكلاء التجارة بالذكاء الاصطناعي"}</span>
-                    </Link>
-                    <Link
-                      href={getLocalizedPath("/services/international-trade-ai", locale) + "?tab=training"}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="flex items-center gap-2 px-2 py-1 text-[11px] text-slate-700 hover:text-amber-700 hover:bg-slate-50 rounded-lg"
-                    >
-                      <GraduationCap className="w-3 h-3 text-amber-500" />
-                      <span>{locale === "en" ? "AI Training for Trade Professionals" : locale === "fa" ? "آموزش هوش مصنوعی کسب‌وکار" : "تدريب الذكاء الاصطناعي للمهنيين التجاريين"}</span>
-                    </Link>
-                  </div>
                 </div>
 
               </div>
