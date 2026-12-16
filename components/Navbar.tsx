@@ -23,7 +23,8 @@ import {
   Crown,
   Scale,
   HeartPulse,
-  Landmark
+  Landmark,
+  Sparkles
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -290,6 +291,17 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                         >
                           <Landmark className="w-4 h-4 text-blue-600 shrink-0" />
                           <span className="font-medium text-slate-900 group-hover:text-blue-700 text-[12px]">{t.nav.financeAI}</span>
+                        </Link>
+                      </div>
+
+                      {/* Beauty Salon AI */}
+                      <div className="border-l-2 border-pink-500 pl-3 -ml-1 p-2 hover:bg-pink-50/50 rounded-r-lg transition-colors">
+                        <Link
+                          href={getLocalizedPath("/services/beauty-ai", locale)}
+                          className="flex items-center gap-2 p-2 hover:bg-pink-50/30 rounded-lg transition-colors group"
+                        >
+                          <Sparkles className="w-4 h-4 text-pink-600 shrink-0" />
+                          <span className="font-medium text-slate-900 group-hover:text-pink-700 text-[12px]">{t.nav.beautyAI}</span>
                         </Link>
                       </div>
 
@@ -564,6 +576,18 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                   >
                     <Landmark className="w-3.5 h-3.5 text-blue-600" />
                     <span>{t.nav.financeAI}</span>
+                  </Link>
+                </div>
+
+                {/* Beauty Salon AI */}
+                <div className="border-l-2 border-pink-500 pl-3 -ml-1 mt-2 pt-2 border-t border-slate-100">
+                  <Link
+                    href={getLocalizedPath("/services/beauty-ai", locale)}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex items-center gap-2 px-2 py-1.5 text-xs font-bold text-pink-800 hover:bg-pink-50 rounded-lg"
+                  >
+                    <Sparkles className="w-3.5 h-3.5 text-pink-600" />
+                    <span>{t.nav.beautyAI}</span>
                   </Link>
                 </div>
 

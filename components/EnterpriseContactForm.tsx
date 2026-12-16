@@ -63,6 +63,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "19. Financial AI Agents & Multi-Agent Swarms";
         case "finance-training":
           return "20. AI Training for Banking & Finance Staff";
+        case "beauty-automation":
+          return "21. Beauty Salon Reception & Booking Automation (Salon BPA)";
+        case "beauty-agents":
+          return "22. Beauty Advisor AI Agents & Multi-Agent Swarms";
+        case "beauty-training":
+          return "23. AI Training for Salon Owners & Beauty Staff";
         default:
           return type;
       }
@@ -108,6 +114,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "١٩. وكلاء الذكاء الاصطناعي الماليون وأنظمة الوكلاء المتعددة";
         case "finance-training":
           return "٢٠. تدريب الذكاء الاصطناعي للكادر البنكي والمالي";
+        case "beauty-automation":
+          return "٢١. أتمتة الاستقبال والحجز لصالونات التجميل (Salon BPA)";
+        case "beauty-agents":
+          return "٢٢. وكلاء الاستشارات التجميلية وأنظمة الوكلاء المتعددة";
+        case "beauty-training":
+          return "٢٣. تدريب الذكاء الاصطناعي لمالكي الصالونات وفرق التجميل";
         default:
           return type;
       }
@@ -153,6 +165,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "۱۹. ایجنت‌های مالی و مولتی‌ایجنت‌های تخصصی بانکداری";
         case "finance-training":
           return "۲۰. آموزش هوش مصنوعی برای کادر بانکی و مالی";
+        case "beauty-automation":
+          return "۲۱. پذیرش و نوبت‌دهی هوشمند سالن زیبایی (Salon BPA)";
+        case "beauty-agents":
+          return "۲۲. ایجنت‌های مشاور زیبایی و مولتی‌ایجنت‌های تخصصی";
+        case "beauty-training":
+          return "۲۳. آموزش هوش مصنوعی برای مالکان و کادر سالن‌های زیبایی";
         default:
           return type;
       }
@@ -362,6 +380,15 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
                 </option>
                 <option value="finance-training">
                   {locale === "en" ? "20. AI Training for Banking & Finance Staff" : locale === "fa" ? "۲۰. آموزش هوش مصنوعی برای کادر بانکی و مالی" : "٢٠. تدريب الذكاء الاصطناعي للكادر البنكي والمالي"}
+                </option>
+                <option value="beauty-automation">
+                  {locale === "en" ? "21. Beauty Salon Reception & Booking Automation (Salon BPA)" : locale === "fa" ? "۲۱. پذیرش و نوبت‌دهی هوشمند سالن زیبایی (Salon BPA)" : "٢١. أتمتة الاستقبال والحجز لصالونات التجميل (Salon BPA)"}
+                </option>
+                <option value="beauty-agents">
+                  {locale === "en" ? "22. Beauty Advisor AI Agents & Multi-Agent Swarms" : locale === "fa" ? "۲۲. ایجنت‌های مشاور زیبایی و مولتی‌ایجنت‌های تخصصی" : "٢٢. وكلاء الاستشارات التجميلية وأنظمة الوكلاء المتعددة"}
+                </option>
+                <option value="beauty-training">
+                  {locale === "en" ? "23. AI Training for Salon Owners & Beauty Staff" : locale === "fa" ? "۲۳. آموزش هوش مصنوعی برای مالکان و کادر سالن‌های زیبایی" : "٢٣. تدريب الذكاء الاصطناعي لمالكي الصالونات وفرق التجميل"}
                 </option>
               </select>
             </div>

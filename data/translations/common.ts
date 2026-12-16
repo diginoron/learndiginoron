@@ -23,6 +23,8 @@ export interface CommonTranslations {
     internationalTradeAIDesc: string;
     financeAI: string;
     financeAIDesc: string;
+    beautyAI: string;
+    beautyAIDesc: string;
     corporateTraining: string;
     corporateTrainingDesc: string;
     executiveCourses: string;
@@ -98,6 +100,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       internationalTradeAIDesc: "AI Agents for Global Trade Law, Smart Marketing, Logistics & Customs, and Cross-Border Settlement",
       financeAI: "Banking & Finance AI",
       financeAIDesc: "AI agents, banking process automation & training for banks, fintechs & financial institutions",
+      beautyAI: "Beauty Salon AI",
+      beautyAIDesc: "AI agents, salon automation & training for beauty salons, clinics & artists",
       corporateTraining: "Corporate AI Academy",
       corporateTrainingDesc: "Specialized in-house workshops for executives and specialists",
       executiveCourses: "Private Courses for Executives",
@@ -171,6 +175,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       internationalTradeAIDesc: "ایجنت‌های هوشمند حقوق تجارت، بازاریابی صادراتی، لجستیک و گمرک، و تسویه مالی بین‌الملل",
       financeAI: "هوشمندسازی مالی و بانکداری",
       financeAIDesc: "ایجنت‌های مالی، اتوماسیون فرآیندهای بانکی و آموزش هوش مصنوعی برای بانک‌ها، فین‌تک‌ها و مؤسسات مالی",
+      beautyAI: "هوشمندسازی صنعت زیبایی",
+      beautyAIDesc: "ایجنت‌های مشاور، نوبت‌دهی و پذیرش خودکار و آموزش دیجیتال برای سالن‌های زیبایی و کلینیک‌های زیبایی",
       corporateTraining: "آموزش هوش مصنوعی سازمانی",
       corporateTrainingDesc: "دوره‌ها و کارگاه‌های تخصصی برای مدیران و کارشناسان صنایع",
       executiveCourses: "دوره‌های خصوصی مدیران",
@@ -244,6 +250,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       internationalTradeAIDesc: "وكلاء الذكاء الاصطناعي للقانون التجاري، التسويق الذكي، الجمارك، والتمويل والتسوية الدولية",
       financeAI: "التحول الذكي للمال والمصرفية",
       financeAIDesc: "وكلاء ماليون، أتمتة العمليات البنكية وتدريب للبنوك وشركات التكنولوجيا المالية والمؤسسات المالية",
+      beautyAI: "التحول الذكي لصناعة التجميل",
+      beautyAIDesc: "وكلاء استشاريون، حجز واستقبال آلي وتدريب رقمي للصالونات التجميلية ومراكز التجميل",
       corporateTraining: "التدريب المؤسسي المتخصص",
       corporateTrainingDesc: "ورش عمل مخصصة للمديرين التنفيذيين والخبراء والمهندسين",
       executiveCourses: "الدورات الخاصة للمديرين",

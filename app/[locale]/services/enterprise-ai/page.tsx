@@ -20,6 +20,7 @@ import {
   Users,
   HeartPulse,
   Landmark,
+  Sparkles,
 } from "lucide-react";
 import ContactTeaser from "@/components/ContactTeaser";
 import EnterpriseContactForm from "@/components/EnterpriseContactForm";
@@ -756,6 +757,52 @@ export default async function EnterpriseAIPage({ params }: PageProps) {
                 : locale === "fa"
                 ? "ورود به بخش هوشمندسازی مالی و بانکداری"
                 : "عرض حلول المال والمصرفية الذكية"}
+            </span>
+            {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
+          </Link>
+        </div>
+      </section>
+
+      {/* Featured Sub-Division: Beauty & Salon AI */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-slate-950 via-slate-900 to-pink-950/60 p-6 sm:p-10 rounded-3xl border border-pink-500/30 shadow-xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-950 border border-pink-500/40 text-pink-300 text-xs font-bold">
+              <Sparkles className="w-3.5 h-3.5 text-pink-400" />
+              <span>
+                {locale === "en"
+                  ? "Specialized Beauty Industry AI Division"
+                  : locale === "fa"
+                  ? "دپارتمان تخصصی هوشمندسازی صنعت زیبایی"
+                  : "القطاع التخصصي للتحول الذكي لصناعة التجميل"}
+              </span>
+            </div>
+            <h3 className="text-xl sm:text-3xl font-black text-white">
+              {locale === "en"
+                ? "AI for Beauty Salons, Aesthetic Clinics & Makeup Artists"
+                : locale === "fa"
+                ? "هوش مصنوعی برای سالن‌های زیبایی، کلینیک‌های زیبایی و میکاپ‌آرتیست‌ها"
+                : "الذكاء الاصطناعي للصالونات وعيادات التجميل وخبراء المكياج"}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              {locale === "en"
+                ? "Advisor agents for skin & hair consultations, automated reception and multi-channel booking, smart loyalty and win-back swarms, salon BPA, and digital training for salon teams. Full client data ownership with On-Premise deployment."
+                : locale === "fa"
+                ? "ایجنت‌های مشاور پوست و مو، پذیرش و نوبت‌دهی چندکاناله، باشگاه مشتریان هوشمند و تیم‌های بازگشت مشتری، اتوماسیون فرآیندهای سالن، و آموزش دیجیتال کادر. با مالکیت کامل دادهٔ مشتریان و استقرار On-Premise."
+                : "وكلاء استشاريون للبشرة والشعر، استقبال وحجز متعدد القنوات، ولاء ذكي وأسراب استعادة العملاء، أتمتة عمليات الصالون، وتدريب رقمي لفرق الصالون. بملكية كاملة لبيانات العملاء والنشر المحلي."}
+            </p>
+          </div>
+
+          <Link
+            href={getLocalizedPath("/services/beauty-ai", locale)}
+            className="px-6 py-3.5 bg-pink-600 hover:bg-pink-500 text-white rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 self-start lg:self-center shrink-0 shadow-lg shadow-pink-600/20"
+          >
+            <span>
+              {locale === "en"
+                ? "Explore Beauty Salon AI Solutions"
+                : locale === "fa"
+                ? "ورود به بخش هوشمندسازی صنعت زیبایی"
+                : "عرض حلول التحول الذكي للتجميل"}
             </span>
             {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
           </Link>

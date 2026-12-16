@@ -19,7 +19,8 @@ import {
   Scale,
   FileText,
   HeartPulse,
-  Landmark
+  Landmark,
+  Sparkles
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -151,6 +152,15 @@ export default function Footer({ locale = "en" }: FooterProps) {
                 >
                   <Landmark className="w-3.5 h-3.5 text-blue-400" />
                   <span>{locale === "en" ? "Banking & Finance AI" : locale === "fa" ? "هوشمندسازی مالی و بانکداری" : "التحول الذكي للمال والمصرفية"}</span>
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href={getLocalizedPath("/services/beauty-ai", locale)} 
+                  className="hover:text-pink-300 transition-colors flex items-center gap-2 text-pink-400 font-semibold"
+                >
+                  <Sparkles className="w-3.5 h-3.5 text-pink-400" />
+                  <span>{locale === "en" ? "Beauty Salon AI" : locale === "fa" ? "هوشمندسازی صنعت زیبایی" : "التحول الذكي لصناعة التجميل"}</span>
                 </Link>
               </li>
               <li>
