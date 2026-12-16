@@ -246,23 +246,16 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                       <span className="text-[9px] text-slate-400 font-mono">Vertical Solutions</span>
                     </div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
                       
                       {/* Legal AI */}
                       <div className="border-l-2 border-indigo-500 pl-3 -ml-1 p-2 hover:bg-indigo-50/50 rounded-r-lg transition-colors">
                         <Link
                           href={getLocalizedPath("/services/legal-ai", locale)}
-                          className="flex items-center gap-2 p-1.5 hover:bg-indigo-50/30 rounded-lg transition-colors group"
+                          className="flex items-center gap-2 p-2 hover:bg-indigo-50/30 rounded-lg transition-colors group"
                         >
                           <Scale className="w-4 h-4 text-indigo-600 shrink-0" />
-                          <div>
-                            <div className="font-bold text-slate-900 group-hover:text-indigo-800 text-[12px] flex items-center gap-1.5">
-                              <span>{t.nav.legalAI}</span>
-                            </div>
-                            <div className="text-[10px] text-slate-500">
-                              {t.nav.legalAIDesc}
-                            </div>
-                          </div>
+                          <span className="font-medium text-slate-900 group-hover:text-indigo-700 text-[12px]">{t.nav.legalAI}</span>
                         </Link>
                       </div>
 
@@ -270,17 +263,10 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                       <div className="border-l-2 border-emerald-500 pl-3 -ml-1 p-2 hover:bg-emerald-50/50 rounded-r-lg transition-colors">
                         <Link
                           href={getLocalizedPath("/services/medical-ai", locale)}
-                          className="flex items-center gap-2 p-1.5 hover:bg-emerald-50/30 rounded-lg transition-colors group"
+                          className="flex items-center gap-2 p-2 hover:bg-emerald-50/30 rounded-lg transition-colors group"
                         >
                           <HeartPulse className="w-4 h-4 text-emerald-600 shrink-0" />
-                          <div>
-                            <div className="font-bold text-slate-900 group-hover:text-emerald-800 text-[12px] flex items-center gap-1.5">
-                              <span>{t.nav.medicalAI}</span>
-                            </div>
-                            <div className="text-[10px] text-slate-500">
-                              {t.nav.medicalAIDesc}
-                            </div>
-                          </div>
+                          <span className="font-medium text-slate-900 group-hover:text-emerald-700 text-[12px]">{t.nav.medicalAI}</span>
                         </Link>
                       </div>
 
@@ -288,18 +274,10 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                       <div className="border-l-2 border-amber-500 pl-3 -ml-1 p-2 hover:bg-amber-50/50 rounded-r-lg transition-colors">
                         <Link
                           href={getLocalizedPath("/services/international-trade-ai", locale)}
-                          className="flex items-center gap-2 p-1.5 hover:bg-amber-50/30 rounded-lg transition-colors group bg-amber-50/40 border border-amber-100"
+                          className="flex items-center gap-2 p-2 hover:bg-amber-50/30 rounded-lg transition-colors group bg-amber-50/40 border border-amber-100"
                         >
                           <Globe className="w-4 h-4 text-amber-600 shrink-0" />
-                          <div>
-                            <div className="font-bold text-slate-900 group-hover:text-amber-800 text-[12px] flex items-center gap-1.5">
-                              <span>{t.nav.internationalTradeAI}</span>
-                              <span className="text-[9px] px-1 rounded bg-amber-500 text-white font-bold font-mono">Specialized</span>
-                            </div>
-                            <div className="text-[10px] text-slate-500">
-                              {t.nav.internationalTradeAIDesc}
-                            </div>
-                          </div>
+                          <span className="font-medium text-slate-900 group-hover:text-amber-700 text-[12px]">{t.nav.internationalTradeAI}</span>
                         </Link>
                       </div>
 
