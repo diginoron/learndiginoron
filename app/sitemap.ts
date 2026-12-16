@@ -90,6 +90,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       post.slug === "meta-muse-charm-300-ai-gadget" ||
       post.slug === "google-fake-internet-chrome-ai-agents" ||
       post.slug === "ai-jobs-microsoft-cautionary-tale" ||
+      post.slug === "meta-muse-windows-ai-agent-expansion" ||
       post.slug === "what-ai-cant-do-yet";
     return {
       path: `/blog/${post.slug}`,
