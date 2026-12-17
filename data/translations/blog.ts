@@ -69,6 +69,7 @@ import { geminiChromeAiSkillsBrowserAutomationTranslation } from "./blog/GeminiC
 import { aiJobsMicrosoftCautionaryTaleTranslation } from "./blog/AiJobsMicrosoftCautionaryTale";
 import { metaProjectVellumBooksAiTrainingTranslation } from "./blog/MetaProjectVellumBooksAiTraining";
 import { metaMuseWindowsAiAgentExpansionTranslation } from "./blog/MetaMuseWindowsAiAgentExpansion";
+import { tracebitRetroGamesHoneypotAiHackersTranslation } from "./blog/TracebitRetroGamesHoneypotAiHackers";
 
 export interface BlogTranslation {
   title: string;
@@ -81,6 +82,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "tracebit-retro-games-honeypot-ai-hackers": tracebitRetroGamesHoneypotAiHackersTranslation,
   "meta-muse-windows-ai-agent-expansion": metaMuseWindowsAiAgentExpansionTranslation,
   "ai-extinction-warnings-and-risks": aiExtinctionTranslation,
   "smart-organization-ai-2026": smartOrgTranslation,
@@ -153,6 +155,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۲۶ آذر ۱۴۰۵": { en: "December 17, 2026", fa: "۲۶ آذر ۱۴۰۵", ar: "١٧ ديسمبر ٢٠٢٦" },
   "۲۵ آذر ۱۴۰۵": { en: "December 15, 2026", fa: "۲۵ آذر ۱۴۰۵", ar: "١٥ ديسمبر ٢٠٢٦" },
   "۲۴ آذر ۱۴۰۵": { en: "December 14, 2026", fa: "۲۴ آذر ۱۴۰۵", ar: "١٤ ديسمبر ٢٠٢٦" },
   "۲۳ آذر ۱۴۰۵": { en: "December 14, 2026", fa: "۲۳ آذر ۱۴۰۵", ar: "١٤ ديسمبر ٢٠٢٦" },
