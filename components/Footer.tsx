@@ -165,6 +165,15 @@ export default function Footer({ locale = "en" }: FooterProps) {
               </li>
               <li>
                 <Link 
+                  href={getLocalizedPath("/services/hotel-ai", locale)} 
+                  className="hover:text-cyan-300 transition-colors flex items-center gap-2 text-cyan-400 font-semibold"
+                >
+                  <Building2 className="w-3.5 h-3.5 text-cyan-400" />
+                  <span>{locale === "en" ? "Hotels & Hospitality AI" : locale === "fa" ? "هوشمندسازی صنعت هتلداری" : "التحول الذكي لقطاع الضيافة والفنادق"}</span>
+                </Link>
+              </li>
+              <li>
+                <Link 
                   href={getLocalizedPath("/services/enterprise-ai#tech-transfer", locale)} 
                   className="hover:text-cyan-300 transition-colors flex items-center gap-2"
                 >

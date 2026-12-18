@@ -21,6 +21,7 @@ import {
   HeartPulse,
   Landmark,
   Sparkles,
+  Building2,
 } from "lucide-react";
 import ContactTeaser from "@/components/ContactTeaser";
 import EnterpriseContactForm from "@/components/EnterpriseContactForm";
@@ -803,6 +804,52 @@ export default async function EnterpriseAIPage({ params }: PageProps) {
                 : locale === "fa"
                 ? "ورود به بخش هوشمندسازی صنعت زیبایی"
                 : "عرض حلول التحول الذكي للتجميل"}
+            </span>
+            {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
+          </Link>
+        </div>
+      </section>
+
+      {/* Featured Sub-Division: Hotels & Hospitality AI */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-slate-950 via-slate-900 to-cyan-950/60 p-6 sm:p-10 rounded-3xl border border-cyan-500/30 shadow-xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-950 border border-cyan-500/40 text-cyan-300 text-xs font-bold">
+              <Building2 className="w-3.5 h-3.5 text-cyan-400" />
+              <span>
+                {locale === "en"
+                  ? "Specialized Hospitality Industry AI Division"
+                  : locale === "fa"
+                  ? "دپارتمان تخصصی هوشمندسازی صنعت هتلداری"
+                  : "القطاع التخصصي للتحول الذكي لقطاع الضيافة والفنادق"}
+              </span>
+            </div>
+            <h3 className="text-xl sm:text-3xl font-black text-white">
+              {locale === "en"
+                ? "AI for Hotels, Boutique Hotels & Guesthouses"
+                : locale === "fa"
+                ? "هوش مصنوعی برای هتل‌ها، بوتیک‌هتل‌ها و اقامتگاه‌ها"
+                : "الذكاء الاصطناعي للفنادق والفنادق البوتيك ودور الضيافة"}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              {locale === "en"
+                ? "Direct booking without intermediaries, digital check-in with no lobby queue, a multilingual virtual concierge, housekeeping and maintenance coordination, revenue management and digital staff training. Guest data stays on your own servers, fully owned by your hotel."
+                : locale === "fa"
+                ? "رزرو مستقیم بدون واسطه، چک‌این دیجیتال بدون صف لابی، کنسیرژ مجازی چندزبانه، هماهنگی خانه‌داری و تعمیرات، مدیریت درآمد و آموزش دیجیتال کادر هتل. دادهٔ مهمان روی سرور خودتان می‌ماند و کاملاً متعلق به هتل شماست."
+                : "حجز مباشر دون وسطاء، تسجيل وصول رقمي دون طوابير، كونسيرج افتراضي متعدد اللغات، تنسيق التدبير المنزلي والصيانة، إدارة الإيرادات وتدريب رقمي للفريق. تبقى بيانات الضيوف على خوادمكم وتعود ملكيتها بالكامل لفندقكم."}
+            </p>
+          </div>
+
+          <Link
+            href={getLocalizedPath("/services/hotel-ai", locale)}
+            className="px-6 py-3.5 bg-cyan-600 hover:bg-cyan-500 text-white rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 self-start lg:self-center shrink-0 shadow-lg shadow-cyan-600/20"
+          >
+            <span>
+              {locale === "en"
+                ? "Explore Hotels & Hospitality AI Solutions"
+                : locale === "fa"
+                ? "ورود به بخش هوشمندسازی صنعت هتلداری"
+                : "عرض حلول التحول الذكي للضيافة والفنادق"}
             </span>
             {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
           </Link>

@@ -69,6 +69,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "22. Beauty Advisor AI Agents & Multi-Agent Swarms";
         case "beauty-training":
           return "23. AI Training for Salon Owners & Beauty Staff";
+        case "hotel-automation":
+          return "24. Hotel Reception, Direct Booking & Housekeeping Automation (Hotel BPA)";
+        case "hotel-agents":
+          return "25. Multilingual Concierge & Guest Loyalty AI Agents";
+        case "hotel-training":
+          return "26. AI Training for Hotel Managers & Front-Desk Staff";
         default:
           return type;
       }
@@ -120,6 +126,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "٢٢. وكلاء الاستشارات التجميلية وأنظمة الوكلاء المتعددة";
         case "beauty-training":
           return "٢٣. تدريب الذكاء الاصطناعي لمالكي الصالونات وفرق التجميل";
+        case "hotel-automation":
+          return "٢٤. أتمتة استقبال وحجز وخدمة الغرف في الفنادق (Hotel BPA)";
+        case "hotel-agents":
+          return "٢٥. وكلاء الكونسيرج متعددي اللغات وولاء الضيوف";
+        case "hotel-training":
+          return "٢٦. تدريب الذكاء الاصطناعي لمديري الفنادق وموظفي الاستقبال";
         default:
           return type;
       }
@@ -171,6 +183,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "۲۲. ایجنت‌های مشاور زیبایی و مولتی‌ایجنت‌های تخصصی";
         case "beauty-training":
           return "۲۳. آموزش هوش مصنوعی برای مالکان و کادر سالن‌های زیبایی";
+        case "hotel-automation":
+          return "۲۴. پذیرش، رزرو مستقیم و خانه‌داری هوشمند هتل (Hotel BPA)";
+        case "hotel-agents":
+          return "۲۵. ایجنت‌های کنسیرژ چندزبانه و بازگردانی مهمان";
+        case "hotel-training":
+          return "۲۶. آموزش هوش مصنوعی برای مدیران و کادر پذیرش هتل";
         default:
           return type;
       }
@@ -389,6 +407,15 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
                 </option>
                 <option value="beauty-training">
                   {locale === "en" ? "23. AI Training for Salon Owners & Beauty Staff" : locale === "fa" ? "۲۳. آموزش هوش مصنوعی برای مالکان و کادر سالن‌های زیبایی" : "٢٣. تدريب الذكاء الاصطناعي لمالكي الصالونات وفرق التجميل"}
+                </option>
+                <option value="hotel-automation">
+                  {locale === "en" ? "24. Hotel Reception, Direct Booking & Housekeeping Automation (Hotel BPA)" : locale === "fa" ? "۲۴. پذیرش، رزرو مستقیم و خانه‌داری هوشمند هتل (Hotel BPA)" : "٢٤. أتمتة استقبال وحجز وخدمة الغرف في الفنادق (Hotel BPA)"}
+                </option>
+                <option value="hotel-agents">
+                  {locale === "en" ? "25. Multilingual Concierge & Guest Loyalty AI Agents" : locale === "fa" ? "۲۵. ایجنت‌های کنسیرژ چندزبانه و بازگردانی مهمان" : "٢٥. وكلاء الكونسيرج متعددي اللغات وولاء الضيوف"}
+                </option>
+                <option value="hotel-training">
+                  {locale === "en" ? "26. AI Training for Hotel Managers & Front-Desk Staff" : locale === "fa" ? "۲۶. آموزش هوش مصنوعی برای مدیران و کادر پذیرش هتل" : "٢٦. تدريب الذكاء الاصطناعي لمديري الفنادق وموظفي الاستقبال"}
                 </option>
               </select>
             </div>

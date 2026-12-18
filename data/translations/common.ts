@@ -25,6 +25,8 @@ export interface CommonTranslations {
     financeAIDesc: string;
     beautyAI: string;
     beautyAIDesc: string;
+    hotelAI: string;
+    hotelAIDesc: string;
     corporateTraining: string;
     corporateTrainingDesc: string;
     executiveCourses: string;
@@ -102,6 +104,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       financeAIDesc: "AI agents, banking process automation & training for banks, fintechs & financial institutions",
       beautyAI: "Beauty Salon AI",
       beautyAIDesc: "AI agents, salon automation & training for beauty salons, clinics & artists",
+      hotelAI: "Hospitality & Hotels AI",
+      hotelAIDesc: "Direct booking & digital reception, multilingual concierge agents and staff training for hotels & guesthouses",
       corporateTraining: "Corporate AI Academy",
       corporateTrainingDesc: "Specialized in-house workshops for executives and specialists",
       executiveCourses: "Private Courses for Executives",
@@ -177,6 +181,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       financeAIDesc: "ایجنت‌های مالی، اتوماسیون فرآیندهای بانکی و آموزش هوش مصنوعی برای بانک‌ها، فین‌تک‌ها و مؤسسات مالی",
       beautyAI: "هوشمندسازی صنعت زیبایی",
       beautyAIDesc: "ایجنت‌های مشاور، نوبت‌دهی و پذیرش خودکار و آموزش دیجیتال برای سالن‌های زیبایی و کلینیک‌های زیبایی",
+      hotelAI: "هوشمندسازی صنعت هتلداری",
+      hotelAIDesc: "رزرو مستقیم و پذیرش دیجیتال، کنسیرژ چندزبانه و آموزش کادر برای هتل‌ها، بوتیک‌هتل‌ها و اقامتگاه‌ها",
       corporateTraining: "آموزش هوش مصنوعی سازمانی",
       corporateTrainingDesc: "دوره‌ها و کارگاه‌های تخصصی برای مدیران و کارشناسان صنایع",
       executiveCourses: "دوره‌های خصوصی مدیران",
@@ -252,6 +258,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       financeAIDesc: "وكلاء ماليون، أتمتة العمليات البنكية وتدريب للبنوك وشركات التكنولوجيا المالية والمؤسسات المالية",
       beautyAI: "التحول الذكي لصناعة التجميل",
       beautyAIDesc: "وكلاء استشاريون، حجز واستقبال آلي وتدريب رقمي للصالونات التجميلية ومراكز التجميل",
+      hotelAI: "التحول الذكي لقطاع الضيافة والفنادق",
+      hotelAIDesc: "حجز مباشر واستقبال رقمي، وكلاء كونسيرج متعددو اللغات وتدريب رقمي للفنادق ودور الضيافة",
       corporateTraining: "التدريب المؤسسي المتخصص",
       corporateTrainingDesc: "ورش عمل مخصصة للمديرين التنفيذيين والخبراء والمهندسين",
       executiveCourses: "الدورات الخاصة للمديرين",

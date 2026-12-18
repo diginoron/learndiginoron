@@ -305,6 +305,17 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                         </Link>
                       </div>
 
+                      {/* Hospitality & Hotels AI */}
+                      <div className="border-l-2 border-cyan-500 pl-3 -ml-1 p-2 hover:bg-cyan-50/50 rounded-r-lg transition-colors">
+                        <Link
+                          href={getLocalizedPath("/services/hotel-ai", locale)}
+                          className="flex items-center gap-2 p-2 hover:bg-cyan-50/30 rounded-lg transition-colors group"
+                        >
+                          <Building2 className="w-4 h-4 text-cyan-600 shrink-0" />
+                          <span className="font-medium text-slate-900 group-hover:text-cyan-700 text-[12px]">{t.nav.hotelAI}</span>
+                        </Link>
+                      </div>
+
                     </div>
 
                     <div className="mt-1.5 pt-1.5 border-t border-slate-100 flex items-center justify-between px-1">
@@ -588,6 +599,18 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                   >
                     <Sparkles className="w-3.5 h-3.5 text-pink-600" />
                     <span>{t.nav.beautyAI}</span>
+                  </Link>
+                </div>
+
+                {/* Hospitality & Hotels AI */}
+                <div className="border-l-2 border-cyan-500 pl-3 -ml-1 mt-2 pt-2 border-t border-slate-100">
+                  <Link
+                    href={getLocalizedPath("/services/hotel-ai", locale)}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex items-center gap-2 px-2 py-1.5 text-xs font-bold text-cyan-800 hover:bg-cyan-50 rounded-lg"
+                  >
+                    <Building2 className="w-3.5 h-3.5 text-cyan-600" />
+                    <span>{t.nav.hotelAI}</span>
                   </Link>
                 </div>
 
