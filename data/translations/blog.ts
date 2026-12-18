@@ -73,6 +73,7 @@ import { tracebitRetroGamesHoneypotAiHackersTranslation } from "./blog/TracebitR
 import { aiDigitalHellsDecentTreatmentSafetyTranslation } from "./blog/AiDigitalHellsDecentTreatmentSafety";
 import { superheatI2cAiDataCenterWaterHeaterTranslation } from "./blog/SuperheatI2cAiDataCenterWaterHeater";
 import { duolingoAiFirstUserBacklashTranslation } from "./blog/DuolingoAiFirstUserBacklash";
+import { aiTokenEconomicsCostPerOutcomeTranslation } from "./blog/AiTokenEconomicsCostPerOutcome";
 
 export interface BlogTranslation {
   title: string;
@@ -85,6 +86,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "ai-token-economics-cost-per-outcome": aiTokenEconomicsCostPerOutcomeTranslation,
   "duolingo-ai-first-user-backlash": duolingoAiFirstUserBacklashTranslation,
   "superheat-i2c-ai-data-center-water-heater": superheatI2cAiDataCenterWaterHeaterTranslation,
   "ai-digital-hells-decent-treatment-safety": aiDigitalHellsDecentTreatmentSafetyTranslation,
@@ -161,6 +163,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۲۸ آذر ۱۴۰۵": { en: "December 19, 2026", fa: "۲۸ آذر ۱۴۰۵", ar: "١٩ ديسمبر ٢٠٢٦" },
   "۲۷ آذر ۱۴۰۵": { en: "December 18, 2026", fa: "۲۷ آذر ۱۴۰۵", ar: "١٨ ديسمبر ٢٠٢٦" },
   "۲۶ آذر ۱۴۰۵": { en: "December 17, 2026", fa: "۲۶ آذر ۱۴۰۵", ar: "١٧ ديسمبر ٢٠٢٦" },
   "۲۵ آذر ۱۴۰۵": { en: "December 15, 2026", fa: "۲۵ آذر ۱۴۰۵", ar: "١٥ ديسمبر ٢٠٢٦" },
@@ -230,6 +233,11 @@ export const BLOG_AUTHOR_NAME_TRANSLATIONS: Record<string, Record<Locale, string
     fa: "دکتر محمد کریمی",
     ar: "د. محمد كريمي",
   },
+  "دکتر شهریار کریمی": {
+    en: "Dr. Shahriar Karimi",
+    fa: "دکتر شهریار کریمی",
+    ar: "د. شهريار كريمي",
+  },
   "مریم صادقی": {
     en: "Maryam Sadeghi",
     fa: "مریم صادقی",
@@ -297,6 +305,11 @@ export const BLOG_AUTHOR_ROLE_TRANSLATIONS: Record<string, Record<Locale, string
     en: "Digital Marketing Strategy & Automation Specialist",
     fa: "متخصص استراتژی و اتوماسیون بازاریابی دیجیتال",
     ar: "متخصص استراتيجية وأتمتة التسويق الرقمي",
+  },
+  "متخصص معماری داده، اتوماسیون فرآیندها و هوش مصنوعی سازمانی": {
+    en: "Data Architecture, Process Automation & Enterprise AI Specialist",
+    fa: "متخصص معماری داده، اتوماسیون فرآیندها و هوش مصنوعی سازمانی",
+    ar: "متخصص معمارية البيانات وأتمتة العمليات والذكاء الاصطناعي المؤسسي",
   },
 };
 

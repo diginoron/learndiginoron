@@ -96,6 +96,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       post.slug === "ai-jobs-microsoft-cautionary-tale" ||
       post.slug === "meta-muse-windows-ai-agent-expansion" ||
       post.slug === "tracebit-retro-games-honeypot-ai-hackers" ||
+      post.slug === "ai-token-economics-cost-per-outcome" ||
       post.slug === "duolingo-ai-first-user-backlash" ||
       post.slug === "what-ai-cant-do-yet";
     return {

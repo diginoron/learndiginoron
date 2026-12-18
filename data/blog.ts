@@ -21,6 +21,156 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "75",
+    slug: "ai-token-economics-cost-per-outcome",
+    title: "اقتصاد توکن هوش مصنوعی؛ هزینه واقعی هر نتیجه موفق چقدر است؟",
+    excerpt: "هوش مصنوعی هزار برابر ارزان‌تر شده، اما هزینه کل شرکت‌ها لزوماً کم نشده است. چرا عامل‌های هوشمند تا هزار برابر توکن مصرف می‌کنند و معیار درست رقابت، هزینه هر نتیجه موفق است؟",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>اقتصاد توکن هوش مصنوعی چطور رقابت را عوض می‌کند؟</strong> قیمت هوش مصنوعی با کیفیت قابل‌مقایسه از حدود ۳۰ دلار برای هر یک میلیون توکن در اواخر ۲۰۲۳ به حدود ۳ سنت در اواخر ۲۰۲۵ رسید؛ یعنی تقریباً هزار برابر ارزان‌تر شد. اما مصرف کل شرکت‌ها الزاماً هزار برابر پایین نیامده، چون کارهای بیشتری به هوش مصنوعی سپرده شده و عامل‌های هوشمند در یک آزمایش تا هزار برابر گفت‌وگوی معمولی توکن مصرف کردند. نتیجه: برنده کسی است که «هزینه هر نتیجه موفق» را می‌سنجد، نه کسی که بیشتر توکن می‌سوزاند. منابع: <a href="https://aeaweb.org/articles?id=10.1257/jep.20261506" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Journal of Economic Perspectives (تابستان ۲۰۲۶)</a> و <a href="https://digitaleconomy.stanford.edu/publication/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Stanford Digital Economy Lab (۲۰۲۶)</a>.
+    </p>
+  </div>
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید بدانید هوش مصنوعی در سازمان شما واقعاً چقدر هزینه دارد و کجا هدر می‌رود؟</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">هوش مصنوعی چقدر ارزان شده است؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    پژوهشی در تابستان ۲۰۲۶ در Journal of Economic Perspectives با عنوان «بازار نوظهور هوشمندی» نوشته Demirer، Fradkin و Tadelis نشان می‌دهد قیمت هوش مصنوعی با کیفیت قابل‌مقایسه از حدود ۳۰ دلار برای هر یک میلیون توکن در اواخر ۲۰۲۳ به حدود ۳ سنت در اواخر ۲۰۲۵ رسیده است؛ کاهشی حدود هزاربرابری. مدل‌های متن‌باز هم به‌طور متوسط حدود ۹۰ درصد ارزان‌تر از مدل‌های بسته مشابه‌اند.
+  </p>
+  <p>
+    این افت قیمت شبیه ارزان شدن برق برای کارخانه‌هاست: با همان بودجه، ماشین‌های بیشتری به کار می‌گیرید. اما ارزان شدن هر واحد مصرف، با کاهش هزینه کل یکی نیست. هرچه هوش مصنوعی در دسترس‌تر می‌شود، شرکت‌ها کارهای بیشتری به آن می‌سپارند؛ از پاسخ‌گویی ساده تا تحلیل‌های پیچیده و فرایندهای چندمرحله‌ای. در نتیجه، کاهش قیمت هر توکن ممکن است با افزایش حجم استفاده و هزینه‌های جانبی جبران شود. چارچوب کلی این بازار را در <a href="https://aeaweb.org/articles?id=10.1257/jep.20261506" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">مقاله Journal of Economic Perspectives</a> ببینید.
+  </p>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چرا ارزان شدن توکن، هزینه کل را کم نمی‌کند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    چون تقاضا برای هوش مصنوعی بلافاصله با افت قیمت رشد می‌کند. وقتی یک پاسخ ارزان شد، شرکت به‌جای یک بار پرسیدن، تحلیل را ده بار تکرار می‌کند، نسخه‌های بیشتری تولید می‌کند و کار را به عامل‌هایی می‌سپارد که ده‌ها گام برمی‌دارند. هزینه هر واحد کم می‌شود، اما تعداد واحدهای مصرفی چند برابر می‌شود؛ دقیقاً همان‌جایی که بودجه هوش مصنوعی از کنترل خارج می‌شود.
+  </p>
+  <p>
+    در پروژه‌های واقعی سازمانی هم الگو همین است: یک دستیار ساده ارزان شروع می‌شود، بعد جست‌وجو در اسناد، خلاصه‌سازی، اعتبارسنجی و اجرای خودکار به آن اضافه می‌شود و هزینه به‌سرعت بالا می‌رود. راه درست، سقف گذاشتن روی «هزینه هر کار موفق» است، نه سقف گذاشتن روی تعداد سؤال‌ها. برای طراحی چنین نظامی، <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">خدمات هوش مصنوعی سازمانی دیجی نورون</a> از اول، معیار موفقیت هر فرایند را مشخص می‌کند.
+  </p>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">عامل‌های هوشمند چقدر توکن مصرف می‌کنند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    مطالعه Stanford Digital Economy Lab در ۲۰۲۶ با عنوان «عامل‌های هوشمند پول شما را چطور خرج می‌کنند؟» مصرف توکن هشت مدل پیشرفته را در وظایف برنامه‌نویسی بررسی کرد. وظایف عامل‌ها تا هزار برابر گفت‌وگوی معمولی توکن مصرف کردند و اجرای یک وظیفه یکسان در شرایط مختلف تا ۳۰ برابر اختلاف داشت. مهم‌تر اینکه توکن بیشتر، الزاماً دقت بیشتر نبود.
+  </p>
+  <p>
+    تصور کنید دو کارمند یک وظیفه را انجام می‌دهند؛ یکی با سه بار بررسی به نتیجه درست می‌رسد و دیگری سی بار همان اطلاعات را مرور می‌کند، بدون خروجی بهتر. در عامل‌های هوشمند هم حلقه‌های تکراری، جست‌وجوهای بی‌هدف و بازبینی‌های اضافه می‌توانند بودجه را بسوزانند. جزئیات این پژوهش را در <a href="https://digitaleconomy.stanford.edu/publication/how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic-coding-tasks" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Stanford Digital Economy Lab</a> بخوانید.
+  </p>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">هزینه واقعی هوش مصنوعی را چطور حساب کنیم؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    پژوهشی در IEEE Access در ۲۰۲۶ با عنوان چارچوب هزینه‌یابی بر مبنای فعالیت برای هزینه کل مالکیت خدمات مدل‌های زبانی نشان می‌دهد هزینه واقعی فقط توکن نیست: زیرساخت، بازیابی اطلاعات، اجرای عامل‌ها، نیروی انسانی، نظارت و مدیریت فناوری هم باید حساب شوند. در اعتبارسنجی زیرمدل هزینه زیرساخت روی یک سامانه عملیاتی RAG، خطای پیش‌بینی کمتر از پنج درصد گزارش شده است.
+  </p>
+  <p>برای محاسبه هزینه هر نتیجه موفق، این پنج گام را به‌ترتیب اجرا کنید:</p>
+  <ol class="list-decimal pr-6 space-y-2">
+    <li><strong>کار را تعریف کنید:</strong> پاسخ موفق یعنی چه؟ مثلاً پرونده حل‌شده، گزارش تأییدشده یا کد تحویل‌داده‌شده.</li>
+    <li><strong>توکن هر تلاش را ثبت کنید:</strong> ورودی، خروجی، جست‌وجو و گام‌های عامل را جدا بشمارید.</li>
+    <li><strong>هزینه‌های جانبی را اضافه کنید:</strong> زیرساخت، ذخیره و بازیابی اطلاعات، نیروی انسانی و نظارت.</li>
+    <li><strong>بر تلاش‌های ناموفق تقسیم کنید:</strong> هزینه هر نتیجه موفق یعنی کل هزینه تقسیم بر تعداد نتیجه‌های درست، نه تعداد تلاش‌ها.</li>
+    <li><strong>سقف و هشدار بگذارید:</strong> اگر هزینه هر نتیجه از آستانه گذشت، عامل متوقف یا به مدل ارزان‌تر منتقل شود.</li>
+  </ol>
+  <p>
+    به زبان ساده، همان‌طور که کارخانه فقط قیمت مواد اولیه را بهای تمام‌شده نمی‌داند، شرکت هم نباید فقط قبض توکن را هزینه واقعی هوش مصنوعی بداند. چارچوب کامل در <a href="https://ieeexplore.ieee.org/document/11664064/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">IEEE Access (۲۰۲۶)</a> منتشر شده است.
+  </p>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرداخت برای توکن یا پرداخت برای نتیجه؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    مقاله ۱۶ دسامبر ۲۰۲۶ در Frontiers in Artificial Intelligence با عنوان «از سیلیکون تا اتاق هیئت‌مدیره» نشان می‌دهد با ارزان شدن تولید پاسخ، حرکت به سمت قیمت‌گذاری مبتنی بر نتیجه بیشتر می‌شود: به‌جای پرداخت برای هر توکن، برای هر پرونده‌ای که با موفقیت حل شده هزینه پرداخت می‌کنید. این مدل وقتی عملی است که موفقیت کار، مستقل و کم‌هزینه قابل بررسی باشد.
+  </p>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
+      <thead><tr class="bg-indigo-600 text-white">
+        <th class="p-3 text-right">روش سنجش و قیمت‌گذاری</th><th class="p-3 text-right">چه چیزی خریده می‌شود؟</th><th class="p-3 text-right">مزیت</th><th class="p-3 text-right">ریسک پنهان</th>
+      </tr></thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200"><td class="p-3 font-bold">پرداخت به‌ازای توکن</td><td class="p-3">مصرف مدل</td><td class="p-3">ساده و قابل پیش‌بینی در قبض</td><td class="p-3">پول برای تلاش، نه نتیجه؛ عامل پرمصرف جریمه نمی‌شود</td></tr>
+        <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-bold">پرداخت به‌ازای کاربر</td><td class="p-3">دسترسی افراد</td><td class="p-3">بودجه ثابت ماهانه</td><td class="p-3">کاربرد کم یا زیاد دیده نمی‌شود</td></tr>
+        <tr class="border-t border-slate-200"><td class="p-3 font-bold">پرداخت به‌ازای نتیجه موفق</td><td class="p-3">کار حل‌شده و تأییدشده</td><td class="p-3">هزینه مستقیم به ارزش وصل می‌شود</td><td class="p-3">نیازمند سنجش مستقل موفقیت</td></tr>
+        <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-bold">هزینه کل مالکیت</td><td class="p-3">توکن + زیرساخت + انسان + نظارت</td><td class="p-3">تصویر واقعی سودآوری</td><td class="p-3">پیاده‌سازی حسابداری دقیق می‌خواهد</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">هنوز نمی‌دانید کدام فرایند شرکت‌تان ارزش پرداخت به‌ازای نتیجه دارد؟ نقشه هزینه هوش مصنوعی سازمان‌تان را با ما مشخص کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پنج اشتباه رایج در مدیریت هزینه توکن</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">۱. سنجیدن مصرف به‌جای نتیجه</p><p>گزارش «چقدر توکن مصرف کردیم» هیچ نمی‌گوید؛ هزینه هر نتیجه موفق است که سودآوری را نشان می‌دهد.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">۲. دادن کار پیچیده به مدل گران</p><p>همه کارها به قوی‌ترین مدل نیازی ندارند؛ کارهای روتین با مدل ارزان‌تر و سریع‌تر هم درست انجام می‌شوند.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">۳. حلقه بی‌پایان عامل‌ها</p><p>عامل بدون سقف گام و توکن، در بدترین حالت تا هزار برابر گفت‌وگوی معمولی مصرف می‌کند.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">۴. نادیده گرفتن هزینه‌های جانبی</p><p>زیرساخت، جست‌وجو در اسناد، نیروی انسانی و نظارت گاهی از خود قبض توکن بیشتر است.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2"><p class="font-bold text-slate-900 mb-2">۵. نداشتن معیار پذیرش نتیجه</p><p>بدون تعریف روشن «موفقیت»، نه قیمت‌گذاری نتیجه‌محور ممکن است و نه کنترل کیفیت؛ این همان نقطه‌ای است که در <a href="/fa/services/corporate" class="text-indigo-700 underline font-semibold">آموزش هوش مصنوعی سازمانی دیجی نورون</a> روی آن کار می‌کنیم.</p></div>
+  </div>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار درباره اقتصاد توکن</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">توکن چیست و چرا با آن صورت‌حساب می‌آید؟</p><p>توکن واحد اندازه‌گیری مصرف مدل‌های زبانی است؛ هر سؤال و هر پاسخ به توکن تبدیل و بر اساس آن قیمت‌گذاری می‌شود.</p></div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">چرا هوش مصنوعی هزار برابر ارزان‌تر شد ولی قبض ما کم نشد؟</p><p>چون حجم استفاده چند برابر شد و کارها به عامل‌های چندمرحله‌ای سپرده شد؛ قیمت هر واحد کم شد، تعداد واحدها زیاد شد.</p></div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">آیا مدل متن‌باز همیشه ارزان‌تر است؟</p><p>قیمت هر توکن مدل‌های متن‌باز به‌طور متوسط حدود ۹۰ درصد پایین‌تر است، اما هزینه اجرا و نگهداری روی زیرساخت خودتان باید جداگانه حساب شود.</p></div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">پرداخت به‌ازای نتیجه از کی عملی می‌شود؟</p><p>وقتی موفقیت کار را بتوان مستقل و کم‌هزینه بررسی کرد؛ مثلاً پرونده بسته‌شده یا گزارشی که بازبینی انسانی آن را تأیید کرده باشد.</p></div>
+  </div>
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید تیم‌تان هوش مصنوعی را ارزان‌تر و هوشمندانه‌تر مصرف کند؟ از همین امروز شروع کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">سؤال اصلی در اقتصاد جدید هوش مصنوعی چیست؟</p><p>به‌جای «چقدر هوش مصنوعی مصرف کردیم؟» بپرسید: «با هر دلار هزینه هوش مصنوعی، چقدر ارزش واقعی و نتیجه موفق خلق کردیم؟» همین عدد، مزیت رقابتی آینده است.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">هزینه واقعی هوش مصنوعی فقط قبض توکن است؟</p><p>نه. زیرساخت، بازیابی اطلاعات، اجرای عامل‌ها، نیروی انسانی، نظارت و مدیریت فناوری هم بخشی از هزینه کل مالکیت‌اند و باید در بهای تمام‌شده هر نتیجه بیایند.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">عامل‌های هوشمند چرا این‌قدر گران تمام می‌شوند؟</p><p>چون ده‌ها گام جست‌وجو، نوشتن و بازبینی برمی‌دارند؛ در مطالعه استنفورد تا هزار برابر گفت‌وگوی معمولی توکن مصرف کردند، بدون اینکه دقت‌شان الزاماً بیشتر شود.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">چطور هزینه هر نتیجه موفق را حساب کنیم؟</p><p>کل هزینه شامل توکن و هزینه‌های جانبی را بر تعداد نتیجه‌های درست و تأییدشده تقسیم کنید؛ تلاش‌های ناموفق هم در صورت هزینه حساب می‌شوند.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">آینده قیمت‌گذاری هوش مصنوعی به کدام سمت می‌رود؟</p><p>به سمت پرداخت به‌ازای نتیجه؛ پژوهش Frontiers در دسامبر ۲۰۲۶ نشان می‌دهد با ارزان شدن تولید پاسخ، پرداخت برای کار حل‌شده جای پرداخت برای توکن را می‌گیرد.</p></div>
+  </div>
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm mt-8">
+    <img src="/images/instructors/shahriar-karimi.jpg" alt="دکتر شهریار کریمی" class="w-24 h-24 rounded-full object-cover mb-4" />
+    <h3 class="text-base font-bold text-slate-900">دکتر شهریار کریمی</h3>
+    <p class="text-sm font-semibold text-indigo-700">متخصص معماری داده، اتوماسیون فرآیندها و هوش مصنوعی سازمانی</p>
+    <p class="text-sm text-slate-700 leading-relaxed mt-3">
+      دکتر شهریار کریمی در دیجی نورون روی معماری داده و هوش مصنوعی سازمانی کار می‌کند؛ از طراحی فرایندهای خودکار و عامل‌های هوشمند تا سنجش هزینه و بهره‌وری واقعی آن‌ها در سازمان. تمرکز کار ایشان این است که شرکت‌ها هوش مصنوعی را نه با تعداد توکن مصرفی، بلکه با هزینه هر نتیجه موفق بسنجند و همانجا مزیت رقابتی بسازند.
+    </p>
+  </div>
+</div>`,
+    category: "corporate-ai",
+    categoryName: "هوش مصنوعی سازمانی",
+    author: {
+      name: "دکتر شهریار کریمی",
+      role: "متخصص معماری داده، اتوماسیون فرآیندها و هوش مصنوعی سازمانی",
+      avatar: "/images/instructors/shahriar-karimi.jpg",
+    },
+    date: "۲۸ آذر ۱۴۰۵",
+    readTime: "۱۲ دقیقه",
+    image: "/images/blog/ai-business-transformation-2027.jpg",
+    featured: true,
+    tags: ["اقتصاد توکن", "هزینه هوش مصنوعی", "عامل‌های هوشمند", "هوش مصنوعی سازمانی", "قیمت‌گذاری نتیجه‌محور", "بهای تمام‌شده", "هوش مصنوعی"],
+    faq: [
+        {
+          question: "سؤال اصلی در اقتصاد جدید هوش مصنوعی چیست؟",
+          answer: "به‌جای «چقدر هوش مصنوعی مصرف کردیم؟» بپرسید: «با هر دلار هزینه هوش مصنوعی، چقدر ارزش واقعی و نتیجه موفق خلق کردیم؟» همین عدد، مزیت رقابتی آینده است."
+        },
+        {
+          question: "هزینه واقعی هوش مصنوعی فقط قبض توکن است؟",
+          answer: "نه. زیرساخت، بازیابی اطلاعات، اجرای عامل‌ها، نیروی انسانی، نظارت و مدیریت فناوری هم بخشی از هزینه کل مالکیت‌اند و باید در بهای تمام‌شده هر نتیجه بیایند."
+        },
+        {
+          question: "عامل‌های هوشمند چرا این‌قدر گران تمام می‌شوند؟",
+          answer: "چون ده‌ها گام جست‌وجو، نوشتن و بازبینی برمی‌دارند؛ در مطالعه استنفورد تا هزار برابر گفت‌وگوی معمولی توکن مصرف کردند، بدون اینکه دقت‌شان الزاماً بیشتر شود."
+        },
+        {
+          question: "چطور هزینه هر نتیجه موفق را حساب کنیم؟",
+          answer: "کل هزینه شامل توکن و هزینه‌های جانبی را بر تعداد نتیجه‌های درست و تأییدشده تقسیم کنید؛ تلاش‌های ناموفق هم در صورت هزینه حساب می‌شوند."
+        },
+        {
+          question: "آینده قیمت‌گذاری هوش مصنوعی به کدام سمت می‌رود؟",
+          answer: "به سمت پرداخت به‌ازای نتیجه؛ پژوهش Frontiers در دسامبر ۲۰۲۶ نشان می‌دهد با ارزان شدن تولید پاسخ، پرداخت برای کار حل‌شده جای پرداخت برای توکن را می‌گیرد."
+        },
+    ],
+  },
+  {
     id: "74",
     slug: "duolingo-ai-first-user-backlash",
     title: "قهر کاربران دولینگو پس از شعار AI-first؛ درسی در اعتماد مشتری برای هر کسب‌وکار",
