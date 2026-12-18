@@ -523,9 +523,9 @@ export default async function BeautyAIPage({ params }: PageProps) {
           <table className="w-full text-sm" role="table">
             <thead>
               <tr className="bg-slate-900 text-white text-xs font-bold">
-                <th className="p-3 sm:p-4 text-left sticky left-0 z-10">{t.comparison.headers.feature}</th>
-                <th className="p-3 sm:p-4 text-left">{t.comparison.headers.traditional}</th>
-                <th className="p-3 sm:p-4 text-left">{t.comparison.headers.diginoron}</th>
+                <th className="p-3 sm:p-4 text-center sticky left-0 z-10">{t.comparison.headers.feature}</th>
+                <th className="p-3 sm:p-4 text-center">{t.comparison.headers.traditional}</th>
+                <th className="p-3 sm:p-4 text-center">{t.comparison.headers.diginoron}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200">
