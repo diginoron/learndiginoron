@@ -72,6 +72,7 @@ import { metaMuseWindowsAiAgentExpansionTranslation } from "./blog/MetaMuseWindo
 import { tracebitRetroGamesHoneypotAiHackersTranslation } from "./blog/TracebitRetroGamesHoneypotAiHackers";
 import { aiDigitalHellsDecentTreatmentSafetyTranslation } from "./blog/AiDigitalHellsDecentTreatmentSafety";
 import { superheatI2cAiDataCenterWaterHeaterTranslation } from "./blog/SuperheatI2cAiDataCenterWaterHeater";
+import { duolingoAiFirstUserBacklashTranslation } from "./blog/DuolingoAiFirstUserBacklash";
 
 export interface BlogTranslation {
   title: string;
@@ -84,6 +85,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "duolingo-ai-first-user-backlash": duolingoAiFirstUserBacklashTranslation,
   "superheat-i2c-ai-data-center-water-heater": superheatI2cAiDataCenterWaterHeaterTranslation,
   "ai-digital-hells-decent-treatment-safety": aiDigitalHellsDecentTreatmentSafetyTranslation,
   "tracebit-retro-games-honeypot-ai-hackers": tracebitRetroGamesHoneypotAiHackersTranslation,

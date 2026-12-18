@@ -21,6 +21,247 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "74",
+    slug: "duolingo-ai-first-user-backlash",
+    title: "قهر کاربران دولینگو پس از شعار AI-first؛ درسی در اعتماد مشتری برای هر کسب‌وکار",
+    excerpt: "دولینگو با وعدهٔ AI-first شدن، محتوای هوش مصنوعی و مانع‌های تازه را به اپلیکیشن آورد؛ کاربران چندساله قهر کردند، سهم از بالای ۵۰۰ دلار به میانهٔ ۱۶۰ دلار رسید و دادخواست جمعی مطرح شد، اما کاربر روزانه از ۶۰ میلیون گذشت. درس این ماجرا برای کسب‌وکار شما چیست؟",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <!-- Hero Answer -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>چه اتفاقی برای دولینگو افتاد و چرا برای هر کسب‌وکاری مهم است؟</strong> دولینگو، اپلیکیشن یادگیری زبان با حدود ۱۳ میلیون کاربر پرداخت‌کننده، در سال ۲۰۲۵ به ابتکار مدیرعامل و هم‌بنیان‌گذارش لویس فون آن «شرکت AI-first» شد: هر جا ممکن باشد، کار پیمانکارها با هوش مصنوعی خودکار می‌شود. نتیجه برای بخشی از کاربران وفادار، محصولی بود با محتوای خطادار هوش مصنوعی، سیستم انرژی محدودکننده، تبلیغ‌های بیشتر و بازی‌های اجباری؛ برخی پس از سال‌ها حذف حساب کردند. سهم دولینگو از بالای ۵۰۰ دلار به میانهٔ ۱۶۰ دلار رسیده و گروهی از سهامداران در اکتبر دادخواست جمعی پیشنهاد داده‌اند؛ با این حال کاربر روزانه هنوز رشد می‌کند و در سه‌ماههٔ سوم ۲۰۲۶ از ۶۰ میلیون گذشت. منبع: <a href="https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">WIRED (۱۸ دسامبر ۲۰۲۶)</a>.
+    </p>
+  </div>
+
+  <!-- CTA 1 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید هوش مصنوعی را طوری در کسب‌وکارتان پیاده کنید که اعتماد مشتری حفظ شود؟ با کارشناسان دیجی نورون گفت‌وگو کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی
+    </a>
+  </div>
+
+  <!-- Section 1 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">شعار AI-first یعنی چه و دولینگو چه وعده‌ای داد؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    AI-first یعنی شرکت در هر تصمیم، اولویت را به خودکارسازی کار با هوش مصنوعی بدهد. مدیرعامل دولینگو در ۲۰۲۵ اعلام کرد هر جا ممکن باشد، کار به‌جای پیمانکارها خودکار می‌شود؛ شرکتی که از حداقل ۲۰۲۳ از مدل‌های زبانی بزرگ برای «ساخت سریع‌تر درس‌ها» استفاده می‌کرد و هم‌زمان دوره‌های ریاضی، موسیقی و شطرنج را هم اضافه کرد. وعدهٔ اصلی: هزینهٔ کمتر و محتوای بیشتر.
+  </p>
+  <p>
+    به زبان ساده، شعار AI-first یعنی «اول هوش مصنوعی، بعد انسان». در عمل یعنی درس‌ها و تمرین‌ها با مدل‌های زبانی بزرگ تولید شوند، بخشی از پشتیبانی و تولید محتوا خودکار شود و فرایند استخدام پیمانکاران متوقف شود. دولینگو این تغییر را راهی برای «آموزش باکیفیت‌تر برای افراد بیشتر» توصیف می‌کند و می‌گوید از این فناوری جایی استفاده می‌کند که «به آموزش بهتر کمک می‌کند». اما بخشی از کاربران قدیمی تجربهٔ تازه را یک قدم به عقب می‌دانند: جمله‌هایی که معنی ندارند، راهنماهای نادرست و صداهای مصنوعی که جای گویندگان واقعی را گرفته‌اند. ماجرای کامل را در <a href="https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">گزارش WIRED</a> بخوانید.
+  </p>
+
+  <!-- Section 2 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چرا کاربران چندساله قهر کردند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    سه تغییر فشار آورد: جایگزینی سیستم «قلب‌ها» با «انرژی» که با خودِ درس‌ها کم می‌شود و با انتظار یک‌روزه، زنجیرهٔ پاسخ‌های درست یا تماشای تبلیغ شارژ می‌شود؛ مأموریت‌های پازلی اجباری برای لباس آواتار که قابل رد شدن نیستند؛ و محتوای خطادار تولید هوش مصنوعی. کاربری با نزدیک به ۶۰۰ روز یادگیری ایتالیایی می‌گوید بعد از حدود دو سال هنوز نمی‌تواند یک مکالمهٔ پایه انجام دهد؛ حتی الفبا و شمردن تا ده به او درس داده نشده بود.
+  </p>
+  <p>
+    او می‌گوید: «الان یک درس دو دقیقه‌ای داری که با یک تبلیغ دو دقیقه‌ای و انبوهی از صفحه‌های بازی و یادآوریِ اجباریِ غیرقابل رد شدن قطع می‌شود؛ درس‌ها از فاصلهٔ میان‌شان کوتاه‌تر بود.» کاربری دیگر که از ۲۰۲۲ تا ۲۰۲۳ ژاپنی یاد می‌گرفت، می‌گوید از اواخر ۲۰۲۳ دوره‌ها خیلی گسترده شدند اما کیفیت پایین آمد: جمله‌هایی که معنی نداشتند و حرف‌های اشتباه؛ فروم‌های گفت‌وگوی کاربران هم حذف شد و او در ۲۰۲۴ اپلیکیشن را رها کرد. شکایت‌های مشابهی از جمله «جمله‌های بی‌معنی» و راهنماهای نادرست پاسخ‌ها در انجمن <a href="https://www.reddit.com/r/duolingo/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">r/duolingo</a> دیده می‌شود.
+  </p>
+
+  <!-- Section 3 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">هزینهٔ ماجرا برای بازار: قیمت سهم و دادخواست جمعی</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    سرمایه‌گذاران هم نگران شده‌اند؛ سهم دولینگو مدتی کوتاه پس از اعلام AI-first به بالای ۵۰۰ دلار رسید و اکنون در میانهٔ ۱۶۰ دلار معامله می‌شود. در اکتبر، گروهی از سهامداران دادخواست جمعی پیشنهادی ثبت کردند که می‌گوید تمرکز بر خودکارسازی و فشار برای درآمد، کیفیت محصول را حتی در اشتراک‌های پولی پایین آورده است.
+  </p>
+  <p>
+    شرکت می‌گوید بازخورد یادگیرندگان را جدی می‌گیرد و محصول را پیوسته بر اساس «چیزی که به یادگیری کمک می‌کند» تنظیم می‌کند و دربارهٔ پروندهٔ حقوقی و قیمت سهم اظهارنظر نمی‌کند. نکتهٔ مهم این است که قهر کاربران هنوز به اعداد رشد ضربه نزده: کاربر روزانه از ۲۰۲۱ پیوسته رشد کرده و در سه‌ماههٔ سوم ۲۰۲۶ از ۶۰ میلیون گذشت. یعنی ریسک اصلی فعلاً برند و اعتماد است نه اعداد رشد؛ الگویی که به درس مقالهٔ <a href="/fa/blog/ai-jobs-microsoft-cautionary-tale" class="text-indigo-700 underline font-semibold">هشدار مایکروسافت دربارهٔ مشاغل</a> نزدیک است.
+  </p>
+
+  <!-- Section 4 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">آیا خودِ هوش مصنوعی مقصر است؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    نه لزوماً. کاربری با استریک حدود ۲۴۰۰ روز و اشتراک پولی می‌گوید صداهای هوش مصنوعی را دوست ندارد و می‌خواهد گویندگان واقعی برگردند، اما تمرین مکالمهٔ تصویری با شخصیت‌های هوش مصنوعی برایش مفید بوده و در سطح یادگیری‌اش تنظیم شده است. پژوهشگر فناوری و حقوق بشر در دانشگاه هاروارد هم می‌گوید مشکل خودِ فناوری نیست؛ مشکل وقتی است که تجربه را محسوس بدتر کند و شرکت از کاهش هزینهٔ نیروی انسانی بگوید، بدون اینکه صرفه‌اش به مشتری برسد.
+  </p>
+  <p>
+    او الگوی رایج برخی استارتاپ‌ها را چنین توصیف می‌کند: جذب کاربر با سرویس رایگان، بعد افزودن اصطکاک برای فروش اشتراک و در آخر کاهش هزینه با خودکارسازی. تفاوت دولینگو این است که در یادگیری زبان انحصار ندارد؛ کاربر می‌تواند برود. نکتهٔ کلیدی برای هر کسب‌وکاری همین است: هوش مصنوعیِ نامحسوس و مفید پذیرفته می‌شود؛ هوش مصنوعی‌ای که کیفیت را پیدا و قابل‌لمس پایین بیاورد، نمی‌شود. همین تمایز مبنای <a href="/fa/services/corporate" class="text-indigo-700 underline font-semibold">دوره‌های آموزش هوش مصنوعی سازمانی دیجی نورون</a> است: اول معیار کیفیت، بعد خودکارسازی.
+  </p>
+
+  <!-- Section 5 + Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">قبل و بعد از شعار AI-first در یک نگاه</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    جدول زیر خلاصهٔ تغییرهایی است که کاربران در تجربهٔ دولینگو گزارش کرده‌اند؛ ستون آخر همان چیزی است که هر کسب‌وکاری باید از این ماجرا یاد بگیرد: هر بهبود فنی، اگر تجربهٔ محسوس کاربر را بدتر کند، به قیمت اعتماد تمام می‌شود.
+  </p>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 text-right">ابعاد تجربه</th>
+          <th class="p-3 text-right">قبلاً</th>
+          <th class="p-3 text-right">اکنون</th>
+          <th class="p-3 text-right">واکنش کاربران</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">پیشرفت رایگان</td>
+          <td class="p-3">سیستم «قلب‌ها» فقط با اشتباه‌های زیاد محدود می‌شد</td>
+          <td class="p-3">«انرژی» با خودِ درس کم می‌شود؛ شارژ با انتظار، تبلیغ یا خرید جواهر</td>
+          <td class="p-3">«محدودکننده» (کاربر ۶۰۰ روزه)</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">محتوا</td>
+          <td class="p-3">درس‌های ساخته‌شده با نویسندگان و فروم‌های کاربران</td>
+          <td class="p-3">حجم بیشتر دوره‌ها با خطاهای مشهود محتوای هوش مصنوعی</td>
+          <td class="p-3">«جمله‌های بی‌معنی» و راهنماهای نادرست</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">صداها</td>
+          <td class="p-3">گویندگان واقعی</td>
+          <td class="p-3">صداهای هوش مصنوعی</td>
+          <td class="p-3">درخواست بازگشت گویندگان واقعی</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">تعامل‌ها</td>
+          <td class="p-3">تمرکز بر خودِ درس</td>
+          <td class="p-3">پازل‌های اجباری برای لباس آواتار، بدون امکان رد شدن</td>
+          <td class="p-3">«حواس‌پرتی» و بی‌انگیزه‌کننده</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">اعتماد</td>
+          <td class="p-3">رشد پیوستهٔ کاربر روزانه</td>
+          <td class="p-3">قهر کاربران چندساله و دادخواست جمعی سهامداران</td>
+          <td class="p-3">حذف حساب پس از استریک‌های چندساله</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CTA 2 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا راهبرد هوش مصنوعی کسب‌وکارتان اعتماد مشتری را تقویت می‌کند یا آرام فرسایش می‌دهد؟ ارزیابی تخصصی بگیرید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی
+    </a>
+  </div>
+
+  <!-- Section 6 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پنج اشتباه رایج در AI-first شدن</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۱. اشتباه گرفتن خودکارسازی با بهبود کیفیت</p>
+      <p>تولید سریع‌تر محتوا به معنای محتوای بهتر نیست؛ جمله‌های بی‌معنی و راهنماهای نادرست همان چیزی است که اعتماد کاربران چندساله را فرسوده کرده است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۲. حذف انسان‌ها پیش از اثبات کیفیت جایگزین</p>
+      <p>جای گویندگان واقعی و پیمانکارها قبل از اینکه جایگزین هوش مصنوعی هم‌سطح شود گرفته شد؛ نتیجه صداهای آزاردهنده و محتوای خطادار بود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۳. خراب کردن تجربهٔ رایگان برای فشار به خرید</p>
+      <p>انرژی، تبلیغ و مأموریت اجباری یعنی اصطکاک مصنوعی؛ کاربر این محاسبه را می‌فهمد و به‌جای خرید، حذف حساب را انتخاب می‌کند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۴. تبلیغ صرفه‌جویی نیروی انسانی جلوی مشتری</p>
+      <p>کاربر وقتی بشنود «هزینه‌های ما را کم کردیم» ولی صرفه‌اش به خودش نرسد، احساس می‌کند فریب خورده؛ پیام‌رسانی به اندازهٔ فناوری مهم است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
+      <p class="font-bold text-slate-900 mb-2">۵. نادیده گرفتن کاربران قدرتمند</p>
+      <p>همان‌ها که استریک چندساله دارند، حامی برند و بلندگوی شما هستند؛ ناراحتی‌شان در شبکه‌های اجتماعی بلندتر از هر تبلیغ است. در <a href="/fa/services/enterprise-ai" class="text-indigo-700 underline font-semibold">خدمات هوش مصنوعی سازمانی دیجی نورون</a> این جمع‌بندی به چارچوب پذیرش مسئولانهٔ هوش مصنوعی تبدیل می‌شود.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Questions -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار (جست‌وجوی صوتی)</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چرا کاربران دولینگو را ترک می‌کنند؟</p>
+      <p>به گفتهٔ کاربران: کیفیت پایین محتوای هوش مصنوعی، سیستم انرژی محدودکننده، تبلیغ‌های زیاد و مأموریت‌های اجباری بازی‌وار؛ هرچند کاربر روزانه هنوز رشد می‌کند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">سهم دولینگو چقدر افت کرد؟</p>
+      <p>مدتی بعد از اعلام AI-first در ۲۰۲۵ به بالای ۵۰۰ دلار رسید و اکنون در میانهٔ ۱۶۰ دلار معامله می‌شود؛ سهامداران هم در اکتبر دادخواست جمعی پیشنهاد داده‌اند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">AI-first یعنی چه؟</p>
+      <p>یعنی اولویت با خودکارسازی کار توسط هوش مصنوعی است؛ هر جا ممکن باشد، به‌جای استخدام یا پیمانکار انسانی. دولینگو این شعار را در ۲۰۲۵ اعلام کرد.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا هوش مصنوعی کیفیت دولینگو را پایین آورده است؟</p>
+      <p>بخشی از کاربران قدیمی می‌گویند بله: جمله‌های بی‌معنی، راهنماهای نادرست و صداهای مصنوعی؛ برخی دیگر تمرین مکالمهٔ تصویری با شخصیت‌های هوش مصنوعی را مفید می‌دانند.</p>
+    </div>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید هوش مصنوعی برای تیم‌تان کمک‌کننده باشد نه جایگزین بی‌کیفیت؟ با دیجی نورون شروع کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی
+    </a>
+  </div>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">دولینگو چه زمانی AI-first شد؟</p>
+      <p>در ۲۰۲۵ مدیرعامل و هم‌بنیان‌گذارش لویس فون آن اعلام کرد هر جا ممکن باشد کار با هوش مصنوعی خودکار می‌شود؛ البته شرکت از حداقل ۲۰۲۳ از مدل‌های زبانی بزرگ برای ساخت سریع‌تر درس‌ها استفاده می‌کرد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چرا کاربران قدیمی ناراضی‌اند؟</p>
+      <p>به گفتهٔ آن‌ها: سیستم انرژی محدودکننده به‌جای قلب‌ها، تبلیغ‌ها و صفحه‌های اجباری، مأموریت‌های پازلی که قابل رد شدن نیستند، حذف فروم‌های کاربران و خطاهای محتوای هوش مصنوعی؛ با وجود این‌ها کاربر روزانه در سه‌ماههٔ سوم ۲۰۲۶ از ۶۰ میلیون گذشت.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">دادخواست سهامداران چه می‌گوید؟</p>
+      <p>دادخواست جمعی پیشنهادی اکتبر می‌گوید تمرکز بر خودکارسازی و فشار برای درآمد، کیفیت تجربه را حتی در اشتراک‌های پولی پایین آورده است؛ شرکت دربارهٔ پرونده‌های حقوقی اظهارنظر نمی‌کند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">وضعیت سهم دولینگو چطور است؟</p>
+      <p>سهم مدتی پس از اعلام AI-first به بالای ۵۰۰ دلار رسید و بعد تا میانهٔ ۱۶۰ دلار پایین آمد؛ شرکت می‌گوید دربارهٔ جابه‌جایی قیمت سهم اظهارنظر نمی‌کند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">درس ماجرا برای کسب‌وکارها چیست؟</p>
+      <p>هوش مصنوعی را نامحسوس و کیفیت‌محور به کار ببرید، انسان‌ها را قبل از اثبات کیفیت جایگزین حذف نکنید، تجربهٔ رایگان را برای فشار به خرید خراب نکنید و کاربران قدرتمند را جدی بگیرید؛ در غیر این صورت قهر مشتری، گزینهٔ ارزان‌تر از ماندن است.</p>
+    </div>
+  </div>
+
+  <!-- Author Box -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm mt-8">
+    <h3 class="text-base font-bold text-slate-900">تیم متخصص دیجی نورون</h3>
+    <p class="text-sm text-slate-700 leading-relaxed mt-3">
+      تیم متخصص دیجی نورون با تجربهٔ بیش از ۵ سال در پروژه‌های واقعی هوش مصنوعی — از نفت و گاز و تأسیسات آب تا مدیریت شهری و خرده‌فروشی بزرگ — مقاله‌ها و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌های آگاهانه در عصر هوش مصنوعی آماده می‌کند.
+    </p>
+    <div class="mt-5 p-4 bg-white/70 border border-indigo-200 rounded-xl">
+      <img src="/images/blog/diginoron-logo.png" alt="لوگوی تیم متخصص دیجی نورون" class="w-full max-w-xs mx-auto rounded-lg" />
+    </div>
+  </div>
+</div>`,
+    category: "trends",
+    categoryName: "روندها و اخبار هوش مصنوعی",
+    author: {
+      name: "تیم متخصص دیجی نورون",
+      role: "تیم پژوهش و توسعه دیجی نورون",
+      avatar: "/images/blog/diginoron-logo.png",
+    },
+    date: "۲۷ آذر ۱۴۰۵",
+    readTime: "۱۱ دقیقه",
+    image: "/images/blog/duolingo-ai-first.jpg",
+    featured: true,
+    tags: ["هوش مصنوعی", "دولینگو", "AI-first", "تجربهٔ مشتری", "اعتماد برند", "محتوای هوش مصنوعی", "راهبرد محصول"],
+    faq: [
+        {
+          question: "دولینگو چه زمانی AI-first شد؟",
+          answer: "در ۲۰۲۵ مدیرعامل و هم‌بنیان‌گذارش لویس فون آن اعلام کرد هر جا ممکن باشد کار با هوش مصنوعی خودکار می‌شود؛ البته شرکت از حداقل ۲۰۲۳ از مدل‌های زبانی بزرگ برای ساخت سریع‌تر درس‌ها استفاده می‌کرد."
+        },
+        {
+          question: "چرا کاربران قدیمی ناراضی‌اند؟",
+          answer: "به گفتهٔ آن‌ها: سیستم انرژی محدودکننده به‌جای قلب‌ها، تبلیغ‌ها و صفحه‌های اجباری، مأموریت‌های پازلی که قابل رد شدن نیستند، حذف فروم‌های کاربران و خطاهای محتوای هوش مصنوعی؛ با وجود این‌ها کاربر روزانه در سه‌ماههٔ سوم ۲۰۲۶ از ۶۰ میلیون گذشت."
+        },
+        {
+          question: "دادخواست سهامداران چه می‌گوید؟",
+          answer: "دادخواست جمعی پیشنهادی اکتبر می‌گوید تمرکز بر خودکارسازی و فشار برای درآمد، کیفیت تجربه را حتی در اشتراک‌های پولی پایین آورده است؛ شرکت دربارهٔ پرونده‌های حقوقی اظهارنظر نمی‌کند."
+        },
+        {
+          question: "وضعیت سهم دولینگو چطور است؟",
+          answer: "سهم مدتی پس از اعلام AI-first به بالای ۵۰۰ دلار رسید و بعد تا میانهٔ ۱۶۰ دلار پایین آمد؛ شرکت می‌گوید دربارهٔ جابه‌جایی قیمت سهم اظهارنظر نمی‌کند."
+        },
+        {
+          question: "درس ماجرا برای کسب‌وکارها چیست؟",
+          answer: "هوش مصنوعی را نامحسوس و کیفیت‌محور به کار ببرید، انسان‌ها را قبل از اثبات کیفیت جایگزین حذف نکنید، تجربهٔ رایگان را برای فشار به خرید خراب نکنید و کاربران قدرتمند را جدی بگیرید؛ در غیر این صورت قهر مشتری، گزینهٔ ارزان‌تر از ماندن است."
+        }
+      ],
+  },
+  {
     id: "73",
     slug: "superheat-i2c-ai-data-center-water-heater",
     title: "آبگرمکن هوش مصنوعی سوپرهیت I2C؛ دیتاسنتری در خانه که با دو RTX 4090 آب گرم می‌کند",
