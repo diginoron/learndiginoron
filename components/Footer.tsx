@@ -20,7 +20,8 @@ import {
   FileText,
   HeartPulse,
   Landmark,
-  Sparkles
+  Sparkles,
+  Umbrella
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -170,6 +171,15 @@ export default function Footer({ locale = "en" }: FooterProps) {
                 >
                   <Building2 className="w-3.5 h-3.5 text-cyan-400" />
                   <span>{locale === "en" ? "Hotels & Hospitality AI" : locale === "fa" ? "هوشمندسازی صنعت هتلداری" : "التحول الذكي لقطاع الضيافة والفنادق"}</span>
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href={getLocalizedPath("/services/insurance-ai", locale)} 
+                  className="hover:text-violet-300 transition-colors flex items-center gap-2 text-violet-400 font-semibold"
+                >
+                  <Umbrella className="w-3.5 h-3.5 text-violet-400" />
+                  <span>{locale === "en" ? "Insurance Industry AI" : locale === "fa" ? "هوشمندسازی صنعت بیمه" : "التحول الذكي لصناعة التأمين"}</span>
                 </Link>
               </li>
               <li>

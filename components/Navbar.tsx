@@ -24,7 +24,8 @@ import {
   Scale,
   HeartPulse,
   Landmark,
-  Sparkles
+  Sparkles,
+  Umbrella
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -313,6 +314,17 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                         >
                           <Building2 className="w-4 h-4 text-cyan-600 shrink-0" />
                           <span className="font-medium text-slate-900 group-hover:text-cyan-700 text-[12px]">{t.nav.hotelAI}</span>
+                        </Link>
+                      </div>
+
+                      {/* Insurance Industry AI */}
+                      <div className="border-l-2 border-violet-500 pl-3 -ml-1 p-2 hover:bg-violet-50/50 rounded-r-lg transition-colors">
+                        <Link
+                          href={getLocalizedPath("/services/insurance-ai", locale)}
+                          className="flex items-center gap-2 p-2 hover:bg-violet-50/30 rounded-lg transition-colors group"
+                        >
+                          <Umbrella className="w-4 h-4 text-violet-600 shrink-0" />
+                          <span className="font-medium text-slate-900 group-hover:text-violet-700 text-[12px]">{t.nav.insuranceAI}</span>
                         </Link>
                       </div>
 
@@ -611,6 +623,18 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                   >
                     <Building2 className="w-3.5 h-3.5 text-cyan-600" />
                     <span>{t.nav.hotelAI}</span>
+                  </Link>
+                </div>
+
+                {/* Insurance Industry AI */}
+                <div className="border-l-2 border-violet-500 pl-3 -ml-1 mt-2 pt-2 border-t border-slate-100">
+                  <Link
+                    href={getLocalizedPath("/services/insurance-ai", locale)}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex items-center gap-2 px-2 py-1.5 text-xs font-bold text-violet-800 hover:bg-violet-50 rounded-lg"
+                  >
+                    <Umbrella className="w-3.5 h-3.5 text-violet-600" />
+                    <span>{t.nav.insuranceAI}</span>
                   </Link>
                 </div>
 

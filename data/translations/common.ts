@@ -27,6 +27,8 @@ export interface CommonTranslations {
     beautyAIDesc: string;
     hotelAI: string;
     hotelAIDesc: string;
+    insuranceAI: string;
+    insuranceAIDesc: string;
     corporateTraining: string;
     corporateTrainingDesc: string;
     executiveCourses: string;
@@ -106,6 +108,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       beautyAIDesc: "AI agents, salon automation & training for beauty salons, clinics & artists",
       hotelAI: "Hospitality & Hotels AI",
       hotelAIDesc: "Direct booking & digital reception, multilingual concierge agents and staff training for hotels & guesthouses",
+      insuranceAI: "Insurance Industry AI",
+      insuranceAIDesc: "Automated issuance & renewal, smart claims and fraud detection, and digital training for insurers, brokers & agent networks",
       corporateTraining: "Corporate AI Academy",
       corporateTrainingDesc: "Specialized in-house workshops for executives and specialists",
       executiveCourses: "Private Courses for Executives",
@@ -183,6 +187,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       beautyAIDesc: "ایجنت‌های مشاور، نوبت‌دهی و پذیرش خودکار و آموزش دیجیتال برای سالن‌های زیبایی و کلینیک‌های زیبایی",
       hotelAI: "هوشمندسازی صنعت هتلداری",
       hotelAIDesc: "رزرو مستقیم و پذیرش دیجیتال، کنسیرژ چندزبانه و آموزش کادر برای هتل‌ها، بوتیک‌هتل‌ها و اقامتگاه‌ها",
+      insuranceAI: "هوشمندسازی صنعت بیمه",
+      insuranceAIDesc: "صدور و تمدید خودکار، رسیدگی هوشمند خسارت و کشف تقلب و آموزش دیجیتال برای شرکت‌های بیمه، کارگزاری‌ها و شبکه فروش",
       corporateTraining: "آموزش هوش مصنوعی سازمانی",
       corporateTrainingDesc: "دوره‌ها و کارگاه‌های تخصصی برای مدیران و کارشناسان صنایع",
       executiveCourses: "دوره‌های خصوصی مدیران",
@@ -260,6 +266,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       beautyAIDesc: "وكلاء استشاريون، حجز واستقبال آلي وتدريب رقمي للصالونات التجميلية ومراكز التجميل",
       hotelAI: "التحول الذكي لقطاع الضيافة والفنادق",
       hotelAIDesc: "حجز مباشر واستقبال رقمي، وكلاء كونسيرج متعددو اللغات وتدريب رقمي للفنادق ودور الضيافة",
+      insuranceAI: "التحول الذكي لصناعة التأمين",
+      insuranceAIDesc: "إصدار وتجديد آلي، معالجة مطالبات ذكية وكشف احتيال وتدريب رقمي لشركات التأمين والوسطاء وشبكات الوكلاء",
       corporateTraining: "التدريب المؤسسي المتخصص",
       corporateTrainingDesc: "ورش عمل مخصصة للمديرين التنفيذيين والخبراء والمهندسين",
       executiveCourses: "الدورات الخاصة للمديرين",

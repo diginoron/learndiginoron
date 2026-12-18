@@ -75,6 +75,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "25. Multilingual Concierge & Guest Loyalty AI Agents";
         case "hotel-training":
           return "26. AI Training for Hotel Managers & Front-Desk Staff";
+        case "insurance-automation":
+          return "27. Policy Issuance, Renewal & Underwriting Automation (Insurance BPA)";
+        case "insurance-agents":
+          return "28. Claims, Support & Fraud Detection AI Agents";
+        case "insurance-training":
+          return "29. AI Training for Insurers, Brokers & Agent Networks";
         default:
           return type;
       }
@@ -132,6 +138,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "٢٥. وكلاء الكونسيرج متعددي اللغات وولاء الضيوف";
         case "hotel-training":
           return "٢٦. تدريب الذكاء الاصطناعي لمديري الفنادق وموظفي الاستقبال";
+        case "insurance-automation":
+          return "٢٧. أتمتة إصدار وتجديد وثائق التأمين والاكتتاب (Insurance BPA)";
+        case "insurance-agents":
+          return "٢٨. وكلاء المطالبات والدعم وكشف الاحتيال";
+        case "insurance-training":
+          return "٢٩. تدريب الذكاء الاصطناعي لشركات التأمين والوسطاء وشبكات الوكلاء";
         default:
           return type;
       }
@@ -189,6 +201,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "۲۵. ایجنت‌های کنسیرژ چندزبانه و بازگردانی مهمان";
         case "hotel-training":
           return "۲۶. آموزش هوش مصنوعی برای مدیران و کادر پذیرش هتل";
+        case "insurance-automation":
+          return "۲۷. صدور، تمدید و پذیره‌نویسی خودکار بیمه‌نامه (Insurance BPA)";
+        case "insurance-agents":
+          return "۲۸. ایجنت‌های خسارت، پشتیبانی و کشف تقلب بیمه";
+        case "insurance-training":
+          return "۲۹. آموزش هوش مصنوعی برای شرکت‌های بیمه، کارگزاری‌ها و شبکه فروش بیمه";
         default:
           return type;
       }
@@ -416,6 +434,15 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
                 </option>
                 <option value="hotel-training">
                   {locale === "en" ? "26. AI Training for Hotel Managers & Front-Desk Staff" : locale === "fa" ? "۲۶. آموزش هوش مصنوعی برای مدیران و کادر پذیرش هتل" : "٢٦. تدريب الذكاء الاصطناعي لمديري الفنادق وموظفي الاستقبال"}
+                </option>
+                <option value="insurance-automation">
+                  {locale === "en" ? "27. Policy Issuance, Renewal & Underwriting Automation (Insurance BPA)" : locale === "fa" ? "۲۷. صدور، تمدید و پذیره‌نویسی خودکار بیمه‌نامه (Insurance BPA)" : "٢٧. أتمتة إصدار وتجديد وثائق التأمين والاكتتاب (Insurance BPA)"}
+                </option>
+                <option value="insurance-agents">
+                  {locale === "en" ? "28. Claims, Support & Fraud Detection AI Agents" : locale === "fa" ? "۲۸. ایجنت‌های خسارت، پشتیبانی و کشف تقلب بیمه" : "٢٨. وكلاء المطالبات والدعم وكشف الاحتيال"}
+                </option>
+                <option value="insurance-training">
+                  {locale === "en" ? "29. AI Training for Insurers, Brokers & Agent Networks" : locale === "fa" ? "۲۹. آموزش هوش مصنوعی برای شرکت‌های بیمه، کارگزاری‌ها و شبکه فروش بیمه" : "٢٩. تدريب الذكاء الاصطناعي لشركات التأمين والوسطاء وشبكات الوكلاء"}
                 </option>
               </select>
             </div>

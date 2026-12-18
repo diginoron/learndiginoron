@@ -22,6 +22,7 @@ import {
   Landmark,
   Sparkles,
   Building2,
+  Umbrella,
 } from "lucide-react";
 import ContactTeaser from "@/components/ContactTeaser";
 import EnterpriseContactForm from "@/components/EnterpriseContactForm";
@@ -850,6 +851,52 @@ export default async function EnterpriseAIPage({ params }: PageProps) {
                 : locale === "fa"
                 ? "ورود به بخش هوشمندسازی صنعت هتلداری"
                 : "عرض حلول التحول الذكي للضيافة والفنادق"}
+            </span>
+            {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
+          </Link>
+        </div>
+      </section>
+
+      {/* Featured Sub-Division: Insurance AI */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-slate-950 via-slate-900 to-violet-950/60 p-6 sm:p-10 rounded-3xl border border-violet-500/30 shadow-xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-950 border border-violet-500/40 text-violet-300 text-xs font-bold">
+              <Umbrella className="w-3.5 h-3.5 text-violet-400" />
+              <span>
+                {locale === "en"
+                  ? "Specialized Insurance Industry AI Division"
+                  : locale === "fa"
+                  ? "دپارتمان تخصصی هوشمندسازی صنعت بیمه"
+                  : "القطاع التخصصي للتحول الذكي لصناعة التأمين"}
+              </span>
+            </div>
+            <h3 className="text-xl sm:text-3xl font-black text-white">
+              {locale === "en"
+                ? "AI for Insurers, Brokerages & Agent Networks"
+                : locale === "fa"
+                ? "هوش مصنوعی برای شرکت‌های بیمه، کارگزاری‌ها و شبکه فروش بیمه"
+                : "الذكاء الاصطناعي لشركات التأمين والوسطاء وشبكات الوكلاء"}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              {locale === "en"
+                ? "Automated issuance and renewal with expiry reminders, remote incident intake and smart claims handling, fraud detection before payment, an agent knowledge assistant and a digital academy for adjusters and sales networks. Policyholder data stays on your own servers, fully owned by your company."
+                : locale === "fa"
+                ? "صدور و تمدید خودکار بیمه‌نامه با یادآوری سررسید، ثبت غیرحضوری حادثه و رسیدگی هوشمند خسارت، کشف تقلب پیش از پرداخت، دستیار دانش نماینده و آکادمی دیجیتال کارشناسان و شبکه فروش. دادهٔ بیمه‌گذاران روی سرور خودتان می‌ماند و کاملاً متعلق به شرکت شماست."
+                : "إصدار وتجديد آلي للوثائق مع تذكير بالانتهاء، تسجيل حوادث عن بُعد ومعالجة مطالبات ذكية، كشف احتيال قبل الدفع، مساعد معرفة للوكلاء وأكاديمية رقمية لخبراء المطالبات وشبكات البيع. تبقى بيانات المؤمَّنين على خوادمكم وتعود ملكيتها بالكامل لشركتكم."}
+            </p>
+          </div>
+
+          <Link
+            href={getLocalizedPath("/services/insurance-ai", locale)}
+            className="px-6 py-3.5 bg-violet-600 hover:bg-violet-500 text-white rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 self-start lg:self-center shrink-0 shadow-lg shadow-violet-600/20"
+          >
+            <span>
+              {locale === "en"
+                ? "Explore Insurance AI Solutions"
+                : locale === "fa"
+                ? "ورود به بخش هوشمندسازی صنعت بیمه"
+                : "عرض حلول التحول الذكي للتأمين"}
             </span>
             {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
           </Link>
