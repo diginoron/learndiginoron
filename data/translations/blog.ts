@@ -71,6 +71,7 @@ import { metaProjectVellumBooksAiTrainingTranslation } from "./blog/MetaProjectV
 import { metaMuseWindowsAiAgentExpansionTranslation } from "./blog/MetaMuseWindowsAiAgentExpansion";
 import { tracebitRetroGamesHoneypotAiHackersTranslation } from "./blog/TracebitRetroGamesHoneypotAiHackers";
 import { aiDigitalHellsDecentTreatmentSafetyTranslation } from "./blog/AiDigitalHellsDecentTreatmentSafety";
+import { superheatI2cAiDataCenterWaterHeaterTranslation } from "./blog/SuperheatI2cAiDataCenterWaterHeater";
 
 export interface BlogTranslation {
   title: string;
@@ -83,6 +84,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "superheat-i2c-ai-data-center-water-heater": superheatI2cAiDataCenterWaterHeaterTranslation,
   "ai-digital-hells-decent-treatment-safety": aiDigitalHellsDecentTreatmentSafetyTranslation,
   "tracebit-retro-games-honeypot-ai-hackers": tracebitRetroGamesHoneypotAiHackersTranslation,
   "meta-muse-windows-ai-agent-expansion": metaMuseWindowsAiAgentExpansionTranslation,
