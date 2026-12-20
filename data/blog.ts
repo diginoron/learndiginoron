@@ -21,6 +21,153 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "78",
+    slug: "ai-jobs-were-they-worthy-of-humans",
+    title: "آیا شغل‌هایی که هوش مصنوعی می‌گیرد، درخور انسان بودند؟",
+    excerpt: "می‌گویند هوش مصنوعی شغل‌ها را می‌برد؛ اما سؤال مهم‌تر این است: آیا کارهای تکراری و فرسایشی که ماشین انجام می‌دهد اصلاً درخور مغز انسان بود؟ چرا سیستم‌ها باید برای انسان کار کنند، نه برعکس؟",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>آیا شغل‌هایی که هوش مصنوعی از بین می‌برد، واقعاً درخور انسان بودند؟</strong> بیشتر کارهایی که هوش مصنوعی انجام می‌دهد، تکراری‌اند و فقط بخش کوچکی از توان مغز را به کار می‌گیرند؛ انسان سال‌ها برای لقمه‌ای نان و حقوقی محدود، همان کار تکراری را کرده است. طبق گزارش مجمع جهانی اقتصاد، تا ۲۰۳۰ حدود ۱۷۰ میلیون شغل جدید ساخته و ۹۲ میلیون شغل جابه‌جا می‌شود و سازمان بین‌المللی کار می‌گوید بیشتر شغل‌ها متحول می‌شوند تا حذف. پس فرصت اصلی این است: سیستم‌ها برای انسان کار کنند تا انسان فکر کند. منابع: <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">World Economic Forum (2025)</a> و <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">ILO (2025)</a>.
+    </p>
+  </div>
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید تیم‌تان از کار تکراری آزاد شود و روی فکر کردن تمرکز کند؟ نقشه راه هوش مصنوعی سازمان‌تان را با ما مشخص کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">کدام شغل‌ها واقعاً در معرض جایگزینی‌اند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    آن‌هایی که بیشتر از جنس تکرارند تا فکر کردن. سازمان بین‌المللی کار در به‌روزرسانی ۲۰۲۵ می‌گوید از هر چهار شاغل جهان، یک نفر در شغلی است که مقداری در معرض هوش مصنوعی مولد قرار دارد، اما چون حضور انسان هنوز لازم است، بیشتر شغل‌ها متحول می‌شوند تا حذف. پرریسک‌ترین‌ها کارهای دفتری و تکراری‌اند؛ دقیقاً همان‌هایی که کمترین سهم را از خلاقیت انسان می‌بردند.
+  </p>
+  <p>
+    مجمع جهانی اقتصاد در گزارش آینده شغل‌ها ۲۰۲۵ پیش‌بینی می‌کند تا ۲۰۳۰ حدود ۱۷۰ میلیون شغل جدید ساخته و ۹۲ میلیون شغل جابه‌جا شود؛ خالص ۷۸ میلیون شغل بیشتر. همچنین حدود ۳۹ درصد مهارت‌های شغل‌های امروزی در پنج سال آینده دگرگون می‌شوند. یعنی مسئله اصلی حذف کار نیست؛ تغییر شکل کار است. جزئیات را در <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">گزارش مجمع جهانی اقتصاد</a> و <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">به‌روزرسانی سازمان بین‌المللی کار</a> ببینید.
+  </p>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">آیا این کارهای تکراری درخور انسان بودند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    سؤال را برعکس بپرسید: انسانی با مغزی حیرت‌انگیز چرا باید سال‌ها یک کار ثابت و تکراری انجام دهد که فقط حجم محدودی از توان فکرش را به کار می‌گیرد؟ کسب‌وکارها به انجام سریع و ارزان کار تکراری نیاز داشتند و انسان‌ها هم برای گذران زندگی آن کار را پذیرفتند؛ اما نیاز کسب‌وکار با شایستگی انسان یکی نیست. فرصت فکر کردن، همان چیزی بود که این شغل‌ها از انسان می‌گرفتند.
+  </p>
+  <p>
+    انسان امروز همان کار تکراری را می‌کند که برده‌ها صدها و هزاران سال پیش انجام می‌دادند، با این تفاوت که دیگر اسم برده رویش نیست. آن زمان برای پناهگاه و قطعه‌ای نان کار می‌کرد، امروز برای بخش کوچکی از ثروت واقعی جامعه که در قالب حقوق تعریف می‌شود. وقتی ماشین کار تکراری را به دست می‌گیرد، این پرسش جدی می‌شود: اگر انسان قرار نیست تکرار کند، پس قرار است چه کار ارزشمندی انجام دهد؟
+  </p>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">سیستم‌ها باید برای انسان کار کنند یعنی چه؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    یعنی کار تکراری، ثبت اطلاعات، پاسخ‌های روتین و جابه‌جایی اسناد به سیستم سپرده شود و انسان روی تصمیم، خلاقیت، نظارت و رابطه انسانی بماند. در این الگو هوش مصنوعی جای انسان فکر نمی‌کند؛ بار تکرار را از دوش او برمی‌دارد تا انسان جایگاه واقعی خودش را پیدا کند. این همان جنبه مثبتی است که باید به آن فکر کرد: ماشین کار کند، انسان بیندیشد.
+  </p>
+  <p>
+    در عمل، یعنی اول کارهای تکراری هر تیم را فهرست کنید، بعد برای هر کدام مشخص کنید چه بخشی خودکار می‌شود و چه بخشی با قضاوت انسانی می‌ماند. این دقیقاً نقطه شروع <a href="/fa/services/corporate" class="text-indigo-700 underline font-semibold">آموزش هوش مصنوعی سازمانی دیجی نورون</a> است: آزاد کردن انسان از تکرار، نه حذف انسان از سازمان.
+  </p>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">از کار تکراری تا کار ارزشمند: مسیر درست چیست؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    مسیر درست سه گام دارد: اول کار تکراری را به سیستم بسپارید، دوم مهارت فکر کردن و کار با هوش مصنوعی را به انسان آموزش دهید، سوم درآمد و امنیت او را در دوره گذار حفظ کنید. بدون گام سوم، حتی بهترین فناوری هم به ترس و مقاومت تبدیل می‌شود؛ با هر سه گام، جابه‌جایی شغل به ارتقای شغل تبدیل می‌شود.
+  </p>
+  <ol class="list-decimal pr-6 space-y-2">
+    <li><strong>تکرار را جدا کنید:</strong> کارهای ثابت، قابل پیش‌بینی و پرحجم را فهرست کنید.</li>
+    <li><strong>سیستم را برای انسان بسازید:</strong> خودکارسازی با نقطه تأیید انسانی، نه حذف کامل انسان.</li>
+    <li><strong>مهارت تازه آموزش دهید:</strong> قضاوت، تصمیم‌گیری، خلاقیت و مدیریت سیستم‌های هوشمند.</li>
+    <li><strong>گذر امن بسازید:</strong> بازآموزی، جابه‌جایی داخلی و حفظ امنیت درآمد در دوره انتقال.</li>
+    <li><strong>نتیجه را بسنجید:</strong> آیا انسان از تکرار آزاد شده یا فقط کارش سخت‌تر شده است؟</li>
+  </ol>
+  <p>
+    تجربه سازمان‌ها هم همین را نشان می‌دهد؛ همان هشدار در مقاله <a href="/fa/blog/ai-jobs-microsoft-cautionary-tale" class="text-indigo-700 underline font-semibold">هشدار مایکروسافت درباره مشاغل</a> تکرار شده است: هیچ شرکتی نمی‌تواند تعداد شغل‌های آینده را قول بدهد، اما می‌تواند از امروز روی بازآموزی سرمایه‌گذاری کند.
+  </p>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">کار تکراری و کار ارزشمند در یک نگاه</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    جدول زیر فرق دو نوع کار را نشان می‌دهد؛ ستون آخر همان چیزی است که هر مدیر باید تصمیم بگیرد: چه کاری را به سیستم بسپارد و چه کاری را برای انسان نگه دارد تا مغز انسان واقعاً به کار بیفتد.
+  </p>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
+      <thead><tr class="bg-indigo-600 text-white"><th class="p-3 text-right">بعد مقایسه</th><th class="p-3 text-right">کار تکراری</th><th class="p-3 text-right">کار ارزشمند انسانی</th><th class="p-3 text-right">نقش هوش مصنوعی</th></tr></thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200"><td class="p-3 font-bold">ماهیت کار</td><td class="p-3">ثابت، قابل پیش‌بینی و پرحجم</td><td class="p-3">تصمیم، خلاقیت و قضاوت</td><td class="p-3">انجام خودکار تکرار</td></tr>
+        <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-bold">سهم مغز انسان</td><td class="p-3">حجم محدودی از توان فکر</td><td class="p-3">بخش بزرگ توانمندی انسان</td><td class="p-3">آزاد کردن زمان برای فکر</td></tr>
+        <tr class="border-t border-slate-200"><td class="p-3 font-bold">احساس انسان</td><td class="p-3">فرسودگی و تکرار بی‌پایان</td><td class="p-3">معنا، رشد و اثرگذاری</td><td class="p-3">حذف خستگی، نه حذف انسان</td></tr>
+        <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-bold">عدد بازار کار</td><td class="p-3">شغل‌های دفتری پرریسک‌تر</td><td class="p-3">مهارت‌های تازه تا ۲۰۳۰</td><td class="p-3">۱۷۰ میلیون شغل جدید در برابر ۹۲ میلیون جابه‌جاشده</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">نمی‌دانید کدام کارهای تیم‌تان تکراری است و کدام ارزشمند؟ فهرست کارها را با هم به نقشه راه تبدیل می‌کنیم.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پنج اشتباه رایج وقتی هوش مصنوعی وارد شغل‌ها می‌شود</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">۱. جشن گرفتن حذف شغل به‌جای ارتقای کار</p><p>هدف، آزاد کردن انسان از تکرار است، نه کم کردن تعداد انسان‌ها برای خوشایند گزارش مالی.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">۲. خودکارسازی بدون آموزش تازه</p><p>اگر مهارت تازه آموزش داده نشود، کارمند آزادشده جایی برای رفتن ندارد و مقاومت شروع می‌شود.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">۳. رها کردن انسان در دوره گذار</p><p>امنیت درآمد و جابه‌جایی داخلی در دوره انتقال، شرط اعتماد است، نه هزینه اضافی.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">۴. سپردن تصمیم انسانی به ماشین</p><p>هوش مصنوعی باید تکرار را انجام دهد؛ قضاوت نهایی و مسئولیت باید نزد انسان بماند.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2"><p class="font-bold text-slate-900 mb-2">۵. ندیدن فرصت‌های شغلی تازه</p><p>تا ۲۰۳۰ حدود ۱۷۰ میلیون شغل جدید پیش‌بینی شده است؛ سازمانی که امروز مهارت تازه بسازد، فردا آن شغل‌ها را تصاحب می‌کند. این همان مسیر <a href="/fa/blog/ai-skills-gap-workers" class="text-indigo-700 underline font-semibold">شکاف مهارت نیروی کار</a> است.</p></div>
+  </div>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار درباره آینده شغل‌ها</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">آیا هوش مصنوعی همه شغل‌ها را از بین می‌برد؟</p><p>نه. بیشتر شغل‌ها متحول می‌شوند تا حذف؛ کارهای تکراری بیشترین تغییر را دارند و شغل‌های تازه هم ساخته می‌شوند.</p></div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">کدام شغل‌ها بیشتر در معرض تغییرند؟</p><p>کارهای دفتری و تکراری مانند ورود اطلاعات و پردازش روتین اسناد، پرریسک‌ترین گروه‌اند.</p></div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">انسان پس از خودکارسازی چه کاری می‌کند؟</p><p>کاری که مغز برایش ساخته شده: فکر کردن، تصمیم گرفتن، ساختن و ارتباط انسانی؛ با سیستمی که تکرار را انجام می‌دهد.</p></div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">شرکت‌ها برای گذار چه کار کنند؟</p><p>بازآموزی کارکنان، جابه‌جایی داخلی و حفظ امنیت درآمد در دوره انتقال؛ وگرنه مقاومت جای بهره‌وری را می‌گیرد.</p></div>
+  </div>
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید سازمان‌تان انسان را از تکرار آزاد کند، نه اینکه او را کنار بگذارد؟ شروع کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">آیا هوش مصنوعی شغل انسان را می‌گیرد یا کار او را تغییر می‌دهد؟</p><p>بیشتر تغییر می‌دهد تا حذف. گزارش مجمع جهانی اقتصاد تا ۲۰۳۰ حدود ۱۷۰ میلیون شغل جدید و ۹۲ میلیون شغل جابه‌جاشده پیش‌بینی می‌کند؛ خالص بازار کار بزرگ‌تر می‌شود، اما شکل کار عوض می‌شود.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">چرا می‌گویند بعضی شغل‌ها درخور انسان نبودند؟</p><p>چون کار تکراری فقط بخش محدودی از توان مغز را به کار می‌گرفت و فرصت فکر کردن را از انسان می‌گرفت؛ کسب‌وکار به تکرار ارزان نیاز داشت، نه الزاماً انسان به آن کار.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">منظور از «سیستم‌ها برای انسان کار کنند» چیست؟</p><p>یعنی سیستم کار تکراری را انجام دهد و انسان روی تصمیم، خلاقیت و نظارت بماند؛ ماشین بار تکرار را بردارد تا انسان جایگاه واقعی و فکری خودش را پیدا کند.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">دوره گذار برای کارکنان چطور باید مدیریت شود؟</p><p>با بازآموزی، جابه‌جایی داخلی و حفظ امنیت درآمد؛ سازمان جهانی کار هم تأکید می‌کند بیشتر شغل‌ها با حضور انسان متحول می‌شوند و حذف نمی‌شوند.</p></div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl"><p class="font-bold text-slate-900 mb-2">مدیران امروز چه اقدامی بکنند؟</p><p>کارهای تکراری تیم را فهرست کنند، خودکارسازی را با تأیید انسانی طراحی کنند و مهارت‌های تازه را از امروز آموزش دهند؛ این یعنی ارتقای شغل، نه حذف انسان.</p></div>
+  </div>
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm mt-8">
+    <img src="/images/instructors/shirzad.jpg" alt="دکتر مهران شیرزاد" class="w-20 h-20 rounded-full object-cover border-2 border-indigo-200 mb-4" loading="lazy" />
+    <h3 class="text-base font-bold text-slate-900">دکتر مهران شیرزاد</h3>
+    <p class="text-sm font-semibold text-indigo-700">استراتژیست هوش مصنوعی و مشاور ارشد تحول سازمانی</p>
+    <p class="text-sm text-slate-700 leading-relaxed mt-3">
+      دکتر مهران شیرزاد استراتژیست هوش مصنوعی و مشاور ارشد تحول سازمانی در دیجی نورون است. او روی این ایده کار می‌کند که هوش مصنوعی باید انسان را از کار تکراری آزاد کند تا انسان به جایگاه واقعی خودش برسد: فکر کردن، تصمیم گرفتن و ساختن. به باور او، سیستم‌ها هستند که باید برای انسان کار کنند، نه اینکه انسان عمرش را صرف تکرار کند.
+    </p>
+  </div>
+</div>`,
+    category: "trends",
+    categoryName: "روندها و اخبار هوش مصنوعی",
+    author: {
+      name: "دکتر مهران شیرزاد",
+      role: "استراتژیست هوش مصنوعی و مشاور ارشد تحول سازمانی",
+      avatar: "/images/instructors/shirzad.jpg",
+    },
+    date: "۳۰ آذر ۱۴۰۵",
+    readTime: "۱۲ دقیقه",
+    image: "/images/blog/ai-jobs-microsoft-cautionary-tale.jpg",
+    featured: true,
+    tags: ["آینده شغل‌ها", "هوش مصنوعی و اشتغال", "کار تکراری", "بازآموزی", "تحول سازمانی", "مهارت‌های آینده", "هوش مصنوعی"],
+    faq: [
+        {
+          question: "آیا هوش مصنوعی شغل انسان را می‌گیرد یا کار او را تغییر می‌دهد؟",
+          answer: "بیشتر تغییر می‌دهد تا حذف. گزارش مجمع جهانی اقتصاد تا ۲۰۳۰ حدود ۱۷۰ میلیون شغل جدید و ۹۲ میلیون شغل جابه‌جاشده پیش‌بینی می‌کند؛ خالص بازار کار بزرگ‌تر می‌شود، اما شکل کار عوض می‌شود."
+        },
+        {
+          question: "چرا می‌گویند بعضی شغل‌ها درخور انسان نبودند؟",
+          answer: "چون کار تکراری فقط بخش محدودی از توان مغز را به کار می‌گرفت و فرصت فکر کردن را از انسان می‌گرفت؛ کسب‌وکار به تکرار ارزان نیاز داشت، نه الزاماً انسان به آن کار."
+        },
+        {
+          question: "منظور از «سیستم‌ها برای انسان کار کنند» چیست؟",
+          answer: "یعنی سیستم کار تکراری را انجام دهد و انسان روی تصمیم، خلاقیت و نظارت بماند؛ ماشین بار تکرار را بردارد تا انسان جایگاه واقعی و فکری خودش را پیدا کند."
+        },
+        {
+          question: "دوره گذار برای کارکنان چطور باید مدیریت شود؟",
+          answer: "با بازآموزی، جابه‌جایی داخلی و حفظ امنیت درآمد؛ سازمان جهانی کار هم تأکید می‌کند بیشتر شغل‌ها با حضور انسان متحول می‌شوند و حذف نمی‌شوند."
+        },
+        {
+          question: "مدیران امروز چه اقدامی بکنند؟",
+          answer: "کارهای تکراری تیم را فهرست کنند، خودکارسازی را با تأیید انسانی طراحی کنند و مهارت‌های تازه را از امروز آموزش دهند؛ این یعنی ارتقای شغل، نه حذف انسان."
+        },
+    ],
+  },
+  {
     id: "77",
     slug: "openai-skydive-computer-use-agent",
     title: "اسکای‌دایو OpenAI؛ وقتی هوش مصنوعی با حرف زدن کامپیوتر شما را کنترل می‌کند",

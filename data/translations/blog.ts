@@ -76,6 +76,7 @@ import { duolingoAiFirstUserBacklashTranslation } from "./blog/DuolingoAiFirstUs
 import { aiTokenEconomicsCostPerOutcomeTranslation } from "./blog/AiTokenEconomicsCostPerOutcome";
 import { aiChipKillSwitchSecurityNightmareTranslation } from "./blog/AiChipKillSwitchSecurityNightmare";
 import { openaiSkydiveComputerUseAgentTranslation } from "./blog/OpenaiSkydiveComputerUseAgent";
+import { aiJobsWorthyOfHumansTranslation } from "./blog/AiJobsWorthyOfHumans";
 
 export interface BlogTranslation {
   title: string;
@@ -88,6 +89,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "ai-jobs-were-they-worthy-of-humans": aiJobsWorthyOfHumansTranslation,
   "openai-skydive-computer-use-agent": openaiSkydiveComputerUseAgentTranslation,
   "ai-chip-kill-switch-security-nightmare": aiChipKillSwitchSecurityNightmareTranslation,
   "ai-token-economics-cost-per-outcome": aiTokenEconomicsCostPerOutcomeTranslation,
