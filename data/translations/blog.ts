@@ -74,6 +74,7 @@ import { aiDigitalHellsDecentTreatmentSafetyTranslation } from "./blog/AiDigital
 import { superheatI2cAiDataCenterWaterHeaterTranslation } from "./blog/SuperheatI2cAiDataCenterWaterHeater";
 import { duolingoAiFirstUserBacklashTranslation } from "./blog/DuolingoAiFirstUserBacklash";
 import { aiTokenEconomicsCostPerOutcomeTranslation } from "./blog/AiTokenEconomicsCostPerOutcome";
+import { aiChipKillSwitchSecurityNightmareTranslation } from "./blog/AiChipKillSwitchSecurityNightmare";
 
 export interface BlogTranslation {
   title: string;
@@ -86,6 +87,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "ai-chip-kill-switch-security-nightmare": aiChipKillSwitchSecurityNightmareTranslation,
   "ai-token-economics-cost-per-outcome": aiTokenEconomicsCostPerOutcomeTranslation,
   "duolingo-ai-first-user-backlash": duolingoAiFirstUserBacklashTranslation,
   "superheat-i2c-ai-data-center-water-heater": superheatI2cAiDataCenterWaterHeaterTranslation,
