@@ -176,7 +176,7 @@ export const COURSES: Course[] = [
     instructor: {
       name: "دکتر شهریار کریمی",
       role: "متخصص معماری داده، اتوماسیون فرآیندها و هوش مصنوعی سازمانی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     features: [
       "سفارشی‌سازی بر اساس چالش‌های واقعی شرکت",

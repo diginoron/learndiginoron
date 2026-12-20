@@ -135,7 +135,7 @@ export const executiveAiTrainingForManagersTranslation: Record<Locale, Partial<B
 
   <div class="p-6 bg-gradient-to-br from-cyan-50 to-blue-50 border border-cyan-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="DigiNoron Expert Team" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="DigiNoron Expert Team" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">DigiNoron Expert Team</h3>
         <p class="text-sm text-slate-600">Over 5 years of experience in AI projects</p>
@@ -304,7 +304,7 @@ export const executiveAiTrainingForManagersTranslation: Record<Locale, Partial<B
 
   <div class="p-6 bg-gradient-to-br from-cyan-50 to-blue-50 border border-cyan-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="فريق ديجي نورون المتخصص" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="فريق ديجي نورون المتخصص" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">فريق ديجي نورون المتخصص</h3>
         <p class="text-sm text-slate-600">أكثر من ٥ سنوات من الخبرة في مشاريع الذكاء الاصطناعي</p>

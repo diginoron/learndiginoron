@@ -7145,7 +7145,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۴ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -7425,7 +7425,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۳ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -7715,7 +7715,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۳ آذر ۱۴۰۵",
     readTime: "۱۱ دقیقه",
@@ -7978,7 +7978,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۳ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -8243,7 +8243,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۲ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -8505,7 +8505,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۲ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -8770,7 +8770,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۱ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -9039,7 +9039,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۱ آذر ۱۴۰۵",
     readTime: "۱۱ دقیقه",
@@ -9287,7 +9287,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه در پروژه‌های هوش مصنوعی</p>
@@ -9307,7 +9307,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۰ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -9533,7 +9533,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه در پروژه‌های هوش مصنوعی</p>
@@ -9575,7 +9575,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg",
+      avatar: "/images/instructors/shahriar-karimi.jpg",
     },
     date: "۹ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -9773,7 +9773,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه در پروژه‌های هوش مصنوعی</p>
@@ -9815,7 +9815,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg",
+      avatar: "/images/instructors/shahriar-karimi.jpg",
     },
     date: "۹ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -10031,7 +10031,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه در پروژه‌های هوش مصنوعی</p>
@@ -10073,7 +10073,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg",
+      avatar: "/images/instructors/shahriar-karimi.jpg",
     },
     date: "۸ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -10287,7 +10287,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه در پروژه‌های هوش مصنوعی</p>
@@ -10329,7 +10329,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg",
+      avatar: "/images/instructors/shahriar-karimi.jpg",
     },
     date: "۷ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -10543,7 +10543,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه در پروژه‌های هوش مصنوعی</p>
@@ -10586,7 +10586,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg",
+      avatar: "/images/instructors/shahriar-karimi.jpg",
     },
     date: "۷ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -10762,7 +10762,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه در پروژه‌های هوش مصنوعی</p>
@@ -10781,7 +10781,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه در پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg",
+      avatar: "/images/instructors/shahriar-karimi.jpg",
     },
     date: "۶ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -10975,7 +10975,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی</p>
@@ -10995,7 +10995,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۵ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -11192,7 +11192,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی</p>
@@ -11212,7 +11212,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۵ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -11386,7 +11386,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی</p>
@@ -11406,7 +11406,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۴ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -11579,7 +11579,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی</p>
@@ -11604,7 +11604,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۴ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -11782,7 +11782,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی</p>
@@ -11803,7 +11803,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۳ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -11979,7 +11979,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-cyan-50 to-blue-50 border border-cyan-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="گروه تخصصی دیجی نورون" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">گروه تخصصی دیجی نورون</h3>
         <p class="text-sm text-slate-600">بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی</p>
@@ -11996,7 +11996,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲ آذر ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -12285,7 +12285,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -12569,7 +12569,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲ آذر ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -12911,7 +12911,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱ آذر ۱۴۰۵",
     readTime: "۱۴ دقیقه",
@@ -13240,7 +13240,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۳۰ آبان ۱۴۰۵",
     readTime: "۱۳ دقیقه",
@@ -13551,7 +13551,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲۹ آبان ۱۴۰۵",
     readTime: "۱۴ دقیقه",
@@ -13859,7 +13859,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲۸ آبان ۱۴۰۵",
     readTime: "۱۵ دقیقه",
@@ -14202,7 +14202,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲۷ آبان ۱۴۰۵",
     readTime: "۱۴ دقیقه",
@@ -14498,7 +14498,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲۶ آبان ۱۴۰۵",
     readTime: "۱۶ دقیقه",
@@ -14812,7 +14812,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲۱ آبان ۱۴۰۵",
     readTime: "۱۲ دقیقه",
@@ -15136,7 +15136,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "مدیر بخش آموزش کودکان دیجی نورون",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲۳ آبان ۱۴۰۵",
     readTime: "۱۵ دقیقه",
@@ -15760,7 +15760,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "مدیر بخش آموزش کودکان دیجی نورون",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۶ آبان ۱۴۰۵",
     readTime: "۱۵ دقیقه",
@@ -16089,7 +16089,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۲ آبان ۱۴۰۵",
     readTime: "۱۴ دقیقه",
@@ -16420,7 +16420,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۱ آبان ۱۴۰۵",
     readTime: "۱۸ دقیقه",
@@ -16796,7 +16796,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۶ آبان ۱۴۰۵",
     readTime: "۱۷ دقیقه",
@@ -17166,7 +17166,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "مدیر بخش آموزش کودکان دیجی نورون",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۶ آبان ۱۴۰۵",
     readTime: "۱۶ دقیقه",
@@ -17511,7 +17511,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۴ آبان ۱۴۰۵",
     readTime: "۱۶ دقیقه",
@@ -17860,7 +17860,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "مدیر بخش آموزش کودکان دیجی نورون",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۳ آبان ۱۴۰۵",
     readTime: "۱۶ دقیقه",
@@ -18192,7 +18192,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲ آبان ۱۴۰۵",
     readTime: "۱۵ دقیقه",
@@ -18541,7 +18541,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "مدیر بخش آموزش کودکان دیجی نورون",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۳۰ مهر ۱۴۰۵",
     readTime: "۱۶ دقیقه",
@@ -18885,7 +18885,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "مدیر بخش آموزش کودکان دیجی نورون",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲۸ مهر ۱۴۰۵",
     readTime: "۱۵ دقیقه",
@@ -19251,7 +19251,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۹ مهر ۱۴۰۵",
     readTime: "۱۵ دقیقه",
@@ -19591,7 +19591,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       "name": "گروه تخصصی دیجی نورون",
       "role": "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      "avatar": "/images/instructors/karimi.jpg"
+      "avatar": "/images/instructors/shahriar-karimi.jpg"
 },
     date: "۲۷ اسفند ۱۴۰۴",
     readTime: "۱۵ دقیقه",
@@ -19915,7 +19915,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "گروه تخصصی دیجی نورون",
       role: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۲۶ اسفند ۱۴۰۴",
     readTime: "۱۴ دقیقه",
@@ -20001,7 +20001,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "دکتر محمد کریمی",
       role: "مشاور ارشد تحول دیجیتال",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱۹ مرداد ۱۴۰۵",
     readTime: "۸ دقیقه",
@@ -20112,7 +20112,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: "دکتر محمد کریمی",
       role: "مدیر آکادمی دیجی نورون",
-      avatar: "/images/instructors/karimi.jpg"
+      avatar: "/images/instructors/shahriar-karimi.jpg"
     },
     date: "۱ مرداد ۱۴۰۵",
     readTime: "۶ دقیقه",

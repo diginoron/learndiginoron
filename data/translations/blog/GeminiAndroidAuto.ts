@@ -193,7 +193,7 @@ export const geminiAndroidAutoTranslation: Record<Locale, Partial<BlogTranslatio
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="DigiNoron Specialist Team" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="DigiNoron Specialist Team" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">DigiNoron Specialist Team</h3>
         <p class="text-sm text-slate-600">5+ years of enterprise AI project experience</p>
@@ -399,7 +399,7 @@ export const geminiAndroidAutoTranslation: Record<Locale, Partial<BlogTranslatio
   <!-- Author Box -->
   <div class="p-6 bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl shadow-sm mt-8">
     <div class="flex items-center gap-4">
-      <img src="/images/instructors/karimi.jpg" alt="فريق ديجي نورون المتخصص" class="w-14 h-14 rounded-full object-cover" />
+      <img src="/images/instructors/shahriar-karimi.jpg" alt="فريق ديجي نورون المتخصص" class="w-14 h-14 rounded-full object-cover" />
       <div>
         <h3 class="text-base font-bold text-slate-900">فريق ديجي نورون المتخصص</h3>
         <p class="text-sm text-slate-600">أكثر من 5 سنوات خبرة في مشاريع الذكاء الاصطناعي</p>
