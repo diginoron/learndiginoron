@@ -123,7 +123,7 @@ export const COURSES: Course[] = [
     level: "پیشرفته",
     duration: "۸ ساعت (کارگاه تخصصی متمرکز)",
     sessionsCount: "۴ جلسه ۲ ساعته یا ۲ جلسه ۴ ساعته",
-    price: "۲۵,۰۰۰,۰۰۰ تومان",
+    price: "۳۵,۰۰۰,۰۰۰ تومان",
     badge: "ویژه مدیران ارشد",
     image: "/images/courses/executive-ai.jpg",
     topics: [
