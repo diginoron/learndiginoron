@@ -75,6 +75,7 @@ import { superheatI2cAiDataCenterWaterHeaterTranslation } from "./blog/Superheat
 import { duolingoAiFirstUserBacklashTranslation } from "./blog/DuolingoAiFirstUserBacklash";
 import { aiTokenEconomicsCostPerOutcomeTranslation } from "./blog/AiTokenEconomicsCostPerOutcome";
 import { aiChipKillSwitchSecurityNightmareTranslation } from "./blog/AiChipKillSwitchSecurityNightmare";
+import { openaiSkydiveComputerUseAgentTranslation } from "./blog/OpenaiSkydiveComputerUseAgent";
 
 export interface BlogTranslation {
   title: string;
@@ -87,6 +88,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "openai-skydive-computer-use-agent": openaiSkydiveComputerUseAgentTranslation,
   "ai-chip-kill-switch-security-nightmare": aiChipKillSwitchSecurityNightmareTranslation,
   "ai-token-economics-cost-per-outcome": aiTokenEconomicsCostPerOutcomeTranslation,
   "duolingo-ai-first-user-backlash": duolingoAiFirstUserBacklashTranslation,
@@ -165,6 +167,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۳۰ آذر ۱۴۰۵": { en: "December 21, 2026", fa: "۳۰ آذر ۱۴۰۵", ar: "٢١ ديسمبر ٢٠٢٦" },
   "۲۸ آذر ۱۴۰۵": { en: "December 19, 2026", fa: "۲۸ آذر ۱۴۰۵", ar: "١٩ ديسمبر ٢٠٢٦" },
   "۲۷ آذر ۱۴۰۵": { en: "December 18, 2026", fa: "۲۷ آذر ۱۴۰۵", ar: "١٨ ديسمبر ٢٠٢٦" },
   "۲۶ آذر ۱۴۰۵": { en: "December 17, 2026", fa: "۲۶ آذر ۱۴۰۵", ar: "١٧ ديسمبر ٢٠٢٦" },

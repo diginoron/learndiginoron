@@ -40,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog paths
   const blogPaths = BLOG_POSTS.map((post) => {
     const isPillar =
+      post.slug === "openai-skydive-computer-use-agent" ||
       post.slug === "ai-chip-kill-switch-security-nightmare" ||
       post.slug === "superheat-i2c-ai-data-center-water-heater" ||
       post.slug === "ai-digital-hells-decent-treatment-safety" ||
