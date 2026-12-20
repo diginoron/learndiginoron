@@ -163,7 +163,7 @@ export const COURSES: Course[] = [
     level: "متوسط",
     duration: "۸ ساعت (کارگاه تخصصی متمرکز)",
     sessionsCount: 4,
-    price: "۲۵,۰۰۰,۰۰۰ تومان",
+    price: "۳۵,۰۰۰,۰۰۰ تومان",
     badge: "ارتقای بهره‌وری",
     image: "/images/courses/enterprise-automation.jpg",
     topics: [
