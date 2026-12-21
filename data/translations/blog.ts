@@ -77,6 +77,7 @@ import { aiTokenEconomicsCostPerOutcomeTranslation } from "./blog/AiTokenEconomi
 import { aiChipKillSwitchSecurityNightmareTranslation } from "./blog/AiChipKillSwitchSecurityNightmare";
 import { openaiSkydiveComputerUseAgentTranslation } from "./blog/OpenaiSkydiveComputerUseAgent";
 import { aiJobsWorthyOfHumansTranslation } from "./blog/AiJobsWorthyOfHumans";
+import { huaweiAtlas950SuperclusterNvidiaAiChipsTranslation } from "./blog/HuaweiAtlas950SuperclusterNvidiaAiChips";
 
 export interface BlogTranslation {
   title: string;
@@ -89,6 +90,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "huawei-atlas-950-supercluster-nvidia-ai-chips": huaweiAtlas950SuperclusterNvidiaAiChipsTranslation,
   "ai-jobs-were-they-worthy-of-humans": aiJobsWorthyOfHumansTranslation,
   "openai-skydive-computer-use-agent": openaiSkydiveComputerUseAgentTranslation,
   "ai-chip-kill-switch-security-nightmare": aiChipKillSwitchSecurityNightmareTranslation,
