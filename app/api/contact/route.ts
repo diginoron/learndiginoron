@@ -32,7 +32,7 @@ export async function POST(request: Request) {
 
     // 1. Send via FormSubmit service directly to diginoron@gmail.com
     try {
-      await fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
+      const fsRes = await fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -51,6 +51,11 @@ export async function POST(request: Request) {
           "متن توضیحات / پیام": formattedData.message,
         })
       });
+      const fsData = await fsRes.json().catch(() => null);
+      if (!fsRes.ok || fsData?.success === "false" || fsData?.success === false) {
+        // e.g. "This form needs Activation" — surfaced in server logs (Vercel > Deployments > Functions)
+        console.error("FormSubmit rejected the submission:", JSON.stringify(fsData));
+      }
     } catch (formSubmitErr) {
       console.error("FormSubmit delivery warning:", formSubmitErr);
     }
