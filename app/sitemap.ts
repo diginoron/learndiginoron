@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services/beauty-ai", changeFrequency: "weekly", priority: 0.95 },
     { path: "/services/hotel-ai", changeFrequency: "weekly", priority: 0.95 },
     { path: "/services/insurance-ai", changeFrequency: "weekly", priority: 0.95 },
+    { path: "/services/petrochemical-ai", changeFrequency: "weekly", priority: 0.95 },
     { path: "/services/corporate", changeFrequency: "weekly", priority: 0.9 },
     { path: "/services/executive-ai-courses", changeFrequency: "weekly", priority: 0.9 },
     { path: "/services/kids-and-teens", changeFrequency: "weekly", priority: 0.85 },

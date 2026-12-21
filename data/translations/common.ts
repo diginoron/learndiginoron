@@ -29,6 +29,8 @@ export interface CommonTranslations {
     hotelAIDesc: string;
     insuranceAI: string;
     insuranceAIDesc: string;
+    petrochemicalAI: string;
+    petrochemicalAIDesc: string;
     corporateTraining: string;
     corporateTrainingDesc: string;
     executiveCourses: string;
@@ -110,6 +112,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       hotelAIDesc: "Direct booking & digital reception, multilingual concierge agents and staff training for hotels & guesthouses",
       insuranceAI: "Insurance Industry AI",
       insuranceAIDesc: "Automated issuance & renewal, smart claims and fraud detection, and digital training for insurers, brokers & agent networks",
+      petrochemicalAI: "Petrochemical Industry AI",
+      petrochemicalAIDesc: "Process & energy optimization, predictive maintenance and process safety, and digital operator training for petrochemical & refining complexes",
       corporateTraining: "Corporate AI Academy",
       corporateTrainingDesc: "Specialized in-house workshops for executives and specialists",
       executiveCourses: "Private Courses for Executives",
@@ -189,6 +193,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       hotelAIDesc: "رزرو مستقیم و پذیرش دیجیتال، کنسیرژ چندزبانه و آموزش کادر برای هتل‌ها، بوتیک‌هتل‌ها و اقامتگاه‌ها",
       insuranceAI: "هوشمندسازی صنعت بیمه",
       insuranceAIDesc: "صدور و تمدید خودکار، رسیدگی هوشمند خسارت و کشف تقلب و آموزش دیجیتال برای شرکت‌های بیمه، کارگزاری‌ها و شبکه فروش",
+      petrochemicalAI: "هوشمندسازی صنعت پتروشیمی",
+      petrochemicalAIDesc: "بهینه‌سازی عملیات و انرژی، نگهداری پیش‌بینانه و ایمنی فرایند و آموزش دیجیتال اپراتور برای مجتمع‌های پتروشیمی و پالایشی",
       corporateTraining: "آموزش هوش مصنوعی سازمانی",
       corporateTrainingDesc: "دوره‌ها و کارگاه‌های تخصصی برای مدیران و کارشناسان صنایع",
       executiveCourses: "دوره‌های خصوصی مدیران",
@@ -268,6 +274,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       hotelAIDesc: "حجز مباشر واستقبال رقمي، وكلاء كونسيرج متعددو اللغات وتدريب رقمي للفنادق ودور الضيافة",
       insuranceAI: "التحول الذكي لصناعة التأمين",
       insuranceAIDesc: "إصدار وتجديد آلي، معالجة مطالبات ذكية وكشف احتيال وتدريب رقمي لشركات التأمين والوسطاء وشبكات الوكلاء",
+      petrochemicalAI: "التحول الذكي لصناعة البتروكيماويات",
+      petrochemicalAIDesc: "تحسين العمليات والطاقة والصيانة التنبؤية وسلامة العمليات والتدريب الرقمي للمشغلين في مجمعات البتروكيماويات والتكرير",
       corporateTraining: "التدريب المؤسسي المتخصص",
       corporateTrainingDesc: "ورش عمل مخصصة للمديرين التنفيذيين والخبراء والمهندسين",
       executiveCourses: "الدورات الخاصة للمديرين",

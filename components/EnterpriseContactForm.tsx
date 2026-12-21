@@ -81,6 +81,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "28. Claims, Support & Fraud Detection AI Agents";
         case "insurance-training":
           return "29. AI Training for Insurers, Brokers & Agent Networks";
+        case "petrochemical-automation":
+          return "30. Process Unit Operations, Feed & Energy Optimization (Petrochemical BPA)";
+        case "petrochemical-agents":
+          return "31. Predictive Maintenance, Repair & Process Safety AI Agents";
+        case "petrochemical-training":
+          return "32. AI Training for Operators, Technicians & Process Engineers";
         default:
           return type;
       }
@@ -144,6 +150,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "٢٨. وكلاء المطالبات والدعم وكشف الاحتيال";
         case "insurance-training":
           return "٢٩. تدريب الذكاء الاصطناعي لشركات التأمين والوسطاء وشبكات الوكلاء";
+        case "petrochemical-automation":
+          return "٣٠. تحسين عمليات الوحدات واللقيم والطاقة في البتروكيماويات (Petrochemical BPA)";
+        case "petrochemical-agents":
+          return "٣١. وكلاء الصيانة التنبؤية والإصلاح وسلامة العمليات";
+        case "petrochemical-training":
+          return "٣٢. تدريب الذكاء الاصطناعي للمشغلين والفنيين ومهندسي العمليات";
         default:
           return type;
       }
@@ -207,6 +219,12 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
           return "۲۸. ایجنت‌های خسارت، پشتیبانی و کشف تقلب بیمه";
         case "insurance-training":
           return "۲۹. آموزش هوش مصنوعی برای شرکت‌های بیمه، کارگزاری‌ها و شبکه فروش بیمه";
+        case "petrochemical-automation":
+          return "۳۰. بهینه‌سازی عملیات واحدها، خوراک و انرژی پتروشیمی (Petrochemical BPA)";
+        case "petrochemical-agents":
+          return "۳۱. ایجنت‌های نگهداری پیش‌بینانه، تعمیرات و ایمنی فرایند";
+        case "petrochemical-training":
+          return "۳۲. آموزش هوش مصنوعی برای اپراتورها، تکنسین‌ها و مهندسان فرایند";
         default:
           return type;
       }
@@ -443,6 +461,15 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
                 </option>
                 <option value="insurance-training">
                   {locale === "en" ? "29. AI Training for Insurers, Brokers & Agent Networks" : locale === "fa" ? "۲۹. آموزش هوش مصنوعی برای شرکت‌های بیمه، کارگزاری‌ها و شبکه فروش بیمه" : "٢٩. تدريب الذكاء الاصطناعي لشركات التأمين والوسطاء وشبكات الوكلاء"}
+                </option>
+                <option value="petrochemical-automation">
+                  {locale === "en" ? "30. Process Unit Operations, Feed & Energy Optimization (Petrochemical BPA)" : locale === "fa" ? "۳۰. بهینه‌سازی عملیات واحدها، خوراک و انرژی پتروشیمی (Petrochemical BPA)" : "٣٠. تحسين عمليات الوحدات واللقيم والطاقة في البتروكيماويات (Petrochemical BPA)"}
+                </option>
+                <option value="petrochemical-agents">
+                  {locale === "en" ? "31. Predictive Maintenance, Repair & Process Safety AI Agents" : locale === "fa" ? "۳۱. ایجنت‌های نگهداری پیش‌بینانه، تعمیرات و ایمنی فرایند" : "٣١. وكلاء الصيانة التنبؤية والإصلاح وسلامة العمليات"}
+                </option>
+                <option value="petrochemical-training">
+                  {locale === "en" ? "32. AI Training for Operators, Technicians & Process Engineers" : locale === "fa" ? "۳۲. آموزش هوش مصنوعی برای اپراتورها، تکنسین‌ها و مهندسان فرایند" : "٣٢. تدريب الذكاء الاصطناعي للمشغلين والفنيين ومهندسي العمليات"}
                 </option>
               </select>
             </div>

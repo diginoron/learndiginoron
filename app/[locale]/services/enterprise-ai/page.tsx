@@ -23,6 +23,7 @@ import {
   Sparkles,
   Building2,
   Umbrella,
+  Factory,
 } from "lucide-react";
 import ContactTeaser from "@/components/ContactTeaser";
 import EnterpriseContactForm from "@/components/EnterpriseContactForm";
@@ -897,6 +898,52 @@ export default async function EnterpriseAIPage({ params }: PageProps) {
                 : locale === "fa"
                 ? "ورود به بخش هوشمندسازی صنعت بیمه"
                 : "عرض حلول التحول الذكي للتأمين"}
+            </span>
+            {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
+          </Link>
+        </div>
+      </section>
+
+      {/* Featured Sub-Division: Petrochemical AI */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-slate-950 via-slate-900 to-orange-950/60 p-6 sm:p-10 rounded-3xl border border-orange-500/30 shadow-xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-950 border border-orange-500/40 text-orange-300 text-xs font-bold">
+              <Factory className="w-3.5 h-3.5 text-orange-400" />
+              <span>
+                {locale === "en"
+                  ? "Specialized Petrochemical Industry AI Division"
+                  : locale === "fa"
+                  ? "دپارتمان تخصصی هوشمندسازی صنعت پتروشیمی"
+                  : "القطاع التخصصي للتحول الذكي لصناعة البتروكيماويات"}
+              </span>
+            </div>
+            <h3 className="text-xl sm:text-3xl font-black text-white">
+              {locale === "en"
+                ? "AI for Petrochemical & Refining Complexes"
+                : locale === "fa"
+                ? "هوش مصنوعی برای مجتمع‌های پتروشیمی و پالایشی"
+                : "الذكاء الاصطناعي لمجمعات البتروكيماويات والتكرير"}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              {locale === "en"
+                ? "Process-unit and energy optimization, predictive maintenance from equipment signals, digital permit-to-work and process safety, live lab-to-control-room connection and a digital academy for operators. All operational data stays inside your plant network, fully owned by your complex."
+                : locale === "fa"
+                ? "بهینه‌سازی عملیات واحدها و انرژی، نگهداری پیش‌بینانه از روی سیگنال تجهیزات، مجوز کار دیجیتال و ایمنی فرایند، اتصال زندهٔ آزمایشگاه به اتاق فرمان و آکادمی دیجیتال اپراتورها. همهٔ داده‌های عملیاتی داخل شبکهٔ مجتمع شما می‌ماند و کاملاً متعلق به مجتمع شماست."
+                : "تحسين عمليات الوحدات والطاقة، والصيانة التنبؤية من إشارات المعدات، وتصريح عمل رقمي وسلامة عمليات، وربط حي بين المختبر وغرفة التحكم وأكاديمية رقمية للمشغلين. تبقى جميع البيانات التشغيلية داخل شبكة مجمعكم وتعود ملكيتها بالكامل لمجمعكم."}
+            </p>
+          </div>
+
+          <Link
+            href={getLocalizedPath("/services/petrochemical-ai", locale)}
+            className="px-6 py-3.5 bg-orange-600 hover:bg-orange-500 text-white rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 self-start lg:self-center shrink-0 shadow-lg shadow-orange-600/20"
+          >
+            <span>
+              {locale === "en"
+                ? "Explore Petrochemical AI Solutions"
+                : locale === "fa"
+                ? "ورود به بخش هوشمندسازی صنعت پتروشیمی"
+                : "عرض حلول التحول الذكي للبتروكيماويات"}
             </span>
             {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
           </Link>

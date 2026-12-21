@@ -21,7 +21,8 @@ import {
   HeartPulse,
   Landmark,
   Sparkles,
-  Umbrella
+  Umbrella,
+  Factory
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -180,6 +181,15 @@ export default function Footer({ locale = "en" }: FooterProps) {
                 >
                   <Umbrella className="w-3.5 h-3.5 text-violet-400" />
                   <span>{locale === "en" ? "Insurance Industry AI" : locale === "fa" ? "هوشمندسازی صنعت بیمه" : "التحول الذكي لصناعة التأمين"}</span>
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href={getLocalizedPath("/services/petrochemical-ai", locale)} 
+                  className="hover:text-orange-300 transition-colors flex items-center gap-2 text-orange-400 font-semibold"
+                >
+                  <Factory className="w-3.5 h-3.5 text-orange-400" />
+                  <span>{locale === "en" ? "Petrochemical Industry AI" : locale === "fa" ? "هوشمندسازی صنعت پتروشیمی" : "التحول الذكي لصناعة البتروكيماويات"}</span>
                 </Link>
               </li>
               <li>
