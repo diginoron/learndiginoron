@@ -54,55 +54,53 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
     }
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.phone) return;
     setLoading(true);
 
     const now = new Date().toISOString();
 
-    try {
-      // 1. Direct AJAX to FormSubmit
-      await fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-        },
-        body: JSON.stringify({
-          _subject: `[DigiNoron - Enterprise (${locale.toUpperCase()})] Inbound: ${formData.name} (${formData.company || "Org"})`,
-          _template: "table",
-          _captcha: "false",
-          "Submitted At": now,
-          "Form Type": `Enterprise AI Inbound Form (${locale})`,
-          "Representative": formData.name,
-          "Organization / Company": formData.company || "N/A",
-          "Direct Phone": formData.phone,
-          "Selected Service": getServiceLabel(formData.serviceType),
-          "Project Requirements": formData.message || "N/A",
-        }),
-      });
+    // Fire-and-forget: register the request in the background and show the
+    // success message immediately instead of blocking the UI (~30s) on the
+    // FormSubmit response.
+    // 1. Direct AJAX to FormSubmit
+    fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+      },
+      body: JSON.stringify({
+        _subject: `[DigiNoron - Enterprise (${locale.toUpperCase()})] Inbound: ${formData.name} (${formData.company || "Org"})`,
+        _template: "table",
+        _captcha: "false",
+        "Submitted At": now,
+        "Form Type": `Enterprise AI Inbound Form (${locale})`,
+        "Representative": formData.name,
+        "Organization / Company": formData.company || "N/A",
+        "Direct Phone": formData.phone,
+        "Selected Service": getServiceLabel(formData.serviceType),
+        "Project Requirements": formData.message || "N/A",
+      }),
+    }).catch((err) => console.error("Enterprise Form submit error:", err));
 
-      // 2. Backup to Next.js API
-      fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: `${formData.name} (${formData.company || "No Company"})`,
-          company: formData.company,
-          phone: formData.phone,
-          serviceType: getServiceLabel(formData.serviceType),
-          message: formData.message,
-          formType: `Enterprise AI Form (${locale})`,
-        }),
-      }).catch((err) => console.log("Backup API notice:", err));
+    // 2. Backup to Next.js API
+    fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: `${formData.name} (${formData.company || "No Company"})`,
+        company: formData.company,
+        phone: formData.phone,
+        serviceType: getServiceLabel(formData.serviceType),
+        message: formData.message,
+        formType: `Enterprise AI Form (${locale})`,
+      }),
+    }).catch((err) => console.log("Backup API notice:", err));
 
-    } catch (err) {
-      console.error("Enterprise Form submit error:", err);
-    } finally {
-      setLoading(false);
-      setSubmitted(true);
-    }
+    setLoading(false);
+    setSubmitted(true);
   };
 
   return (

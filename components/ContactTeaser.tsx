@@ -58,51 +58,49 @@ export default function ContactTeaser({ locale = "en" }: ContactTeaserProps) {
     }
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.phone) return;
     setLoading(true);
 
     const now = new Date().toISOString();
 
-    try {
-      // 1. Direct Client-side AJAX submission to FormSubmit
-      await fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-        },
-        body: JSON.stringify({
-          _subject: `[DigiNoron - ${locale.toUpperCase()}] Consultation Request: ${formData.name || "User"} - ${formData.phone}`,
-          _template: "table",
-          _captcha: "false",
-          "Submitted At": now,
-          "Form Source": `Quick Consultation Form (${locale})`,
-          "Name": formData.name || "N/A",
-          "Phone": formData.phone,
-          "Service Track": getServiceLabel(formData.audienceType),
-          "Message": formData.message || "N/A",
-        }),
-      });
+    // Fire-and-forget: register the request in the background and show the
+    // success message immediately instead of blocking the UI on the
+    // FormSubmit response.
+    // 1. Direct Client-side AJAX submission to FormSubmit
+    fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+      },
+      body: JSON.stringify({
+        _subject: `[DigiNoron - ${locale.toUpperCase()}] Consultation Request: ${formData.name || "User"} - ${formData.phone}`,
+        _template: "table",
+        _captcha: "false",
+        "Submitted At": now,
+        "Form Source": `Quick Consultation Form (${locale})`,
+        "Name": formData.name || "N/A",
+        "Phone": formData.phone,
+        "Service Track": getServiceLabel(formData.audienceType),
+        "Message": formData.message || "N/A",
+      }),
+    }).catch((err) => console.error("Form submit error:", err));
 
-      // 2. Internal server-side API call as backup
-      fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...formData,
-          serviceType: getServiceLabel(formData.audienceType),
-          formType: `Quick Consultation (${locale})`,
-        }),
-      }).catch((err) => console.log("Backup API notice:", err));
+    // 2. Internal server-side API call as backup
+    fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        ...formData,
+        serviceType: getServiceLabel(formData.audienceType),
+        formType: `Quick Consultation (${locale})`,
+      }),
+    }).catch((err) => console.log("Backup API notice:", err));
 
-    } catch (err) {
-      console.error("Form submit error:", err);
-    } finally {
-      setLoading(false);
-      setSubmitted(true);
-    }
+    setLoading(false);
+    setSubmitted(true);
   };
 
   return (

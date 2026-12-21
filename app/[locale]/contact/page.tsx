@@ -28,52 +28,50 @@ export default function ContactPage({ params }: PageProps) {
     return t.form.subjectOptions[key as keyof typeof t.form.subjectOptions] || key;
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.phone) return;
     setLoading(true);
 
     const now = new Date().toISOString();
 
-    try {
-      // 1. Direct AJAX to FormSubmit
-      await fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-        },
-        body: JSON.stringify({
-          _subject: `[DigiNoron - Contact (${locale.toUpperCase()})] Message from ${formData.name || "Visitor"} - ${formData.phone}`,
-          _template: "table",
-          _captcha: "false",
-          "Time": now,
-          "Form": `Contact Page (${locale})`,
-          "Full Name": formData.name,
-          "Phone": formData.phone,
-          "Email": formData.email || "N/A",
-          "Subject": getSubjectLabel(formData.subject),
-          "Message": formData.message || "N/A",
-        }),
-      });
+    // Fire-and-forget: register the request in the background and show the
+    // success message immediately instead of blocking the UI on the
+    // FormSubmit response.
+    // 1. Direct AJAX to FormSubmit
+    fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+      },
+      body: JSON.stringify({
+        _subject: `[DigiNoron - Contact (${locale.toUpperCase()})] Message from ${formData.name || "Visitor"} - ${formData.phone}`,
+        _template: "table",
+        _captcha: "false",
+        "Time": now,
+        "Form": `Contact Page (${locale})`,
+        "Full Name": formData.name,
+        "Phone": formData.phone,
+        "Email": formData.email || "N/A",
+        "Subject": getSubjectLabel(formData.subject),
+        "Message": formData.message || "N/A",
+      }),
+    }).catch((err) => console.error("Form submit error:", err));
 
-      // 2. Backup to Next.js API
-      fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...formData,
-          serviceType: getSubjectLabel(formData.subject),
-          formType: `Contact Page (${locale})`,
-        }),
-      }).catch((err) => console.log("Backup API notice:", err));
+    // 2. Backup to Next.js API
+    fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        ...formData,
+        serviceType: getSubjectLabel(formData.subject),
+        formType: `Contact Page (${locale})`,
+      }),
+    }).catch((err) => console.log("Backup API notice:", err));
 
-    } catch (err) {
-      console.error("Form submit error:", err);
-    } finally {
-      setLoading(false);
-      setSubmitted(true);
-    }
+    setLoading(false);
+    setSubmitted(true);
   };
 
   return (
