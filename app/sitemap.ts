@@ -41,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog paths
   const blogPaths = BLOG_POSTS.map((post) => {
     const isPillar =
+      post.slug === "meta-muse-network-ai-agents-plan-together" ||
       post.slug === "huawei-atlas-950-supercluster-nvidia-ai-chips" ||
       post.slug === "ai-jobs-were-they-worthy-of-humans" ||
       post.slug === "openai-skydive-computer-use-agent" ||
