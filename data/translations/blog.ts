@@ -80,6 +80,7 @@ import { aiJobsWorthyOfHumansTranslation } from "./blog/AiJobsWorthyOfHumans";
 import { huaweiAtlas950SuperclusterNvidiaAiChipsTranslation } from "./blog/HuaweiAtlas950SuperclusterNvidiaAiChips";
 import { metaMuseNetworkAiAgentsPlanTogetherTranslation } from "./blog/MetaMuseNetworkAiAgentsPlanTogether";
 import { aiAgentsAccidentalMeltdownTranslation } from "./blog/AiAgentsAccidentalMeltdown";
+import { zuoraQwenAgentSwitchTranslation } from "./blog/ZuoraQwenAgentSwitch";
 
 export interface BlogTranslation {
   title: string;
@@ -92,6 +93,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "zuora-qwen-agent-switch": zuoraQwenAgentSwitchTranslation,
   "ai-agents-accidental-meltdown": aiAgentsAccidentalMeltdownTranslation,
   "meta-muse-network-ai-agents-plan-together": metaMuseNetworkAiAgentsPlanTogetherTranslation,
   "huawei-atlas-950-supercluster-nvidia-ai-chips": huaweiAtlas950SuperclusterNvidiaAiChipsTranslation,

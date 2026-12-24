@@ -21,6 +21,294 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "82",
+    slug: "zuora-qwen-agent-switch",
+    title: "وقتی یک شرکت مدل گران هوش مصنوعی را با مدل باز جایگزین کرد؛ داستان عامل رخداد Zuora",
+    excerpt: "Zuora عامل رخداد خود را از Claude Sonnet به مدل باز Qwen منتقل کرد و با آموزش روی داده خودش، شناسایی رخدادهای مهم را از ۴۵٫۳٪ به ۹۳٫۳٪ رساند.",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <!-- Hero Answer -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>Zuora چه کار کرد؟</strong> این شرکت عامل تشخیص رخداد خود را که روی مدل Claude Sonnet 4.5 کار می‌کرد، به مدل باز Qwen3.6-27B منتقل کرد. مدل خام فقط ۴۵٫۳٪ از رخدادهای مهم تولید را پیدا می‌کرد؛ اما Zuora با بهینه‌سازی دستورها و آموزش تقویتی چندنوبتی روی داده‌های خودش، این رقم را در محیط واقعی به ۹۳٫۳٪ رساند. منبع: <a href="https://www.artificialintelligence-news.com/news/why-zuora-switched-incident-agent-from-sonnet-to-qwen/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">AI News (۲۳ دسامبر ۲۰۲۶)</a>.
+    </p>
+  </div>
+
+  <!-- CTA 1 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید بدانید برای تیم شما مدل قوی‌تر بهتر است یا مدل ارزان‌ترِ آموزش‌دیده روی داده خودتان؟ مسیر انتخاب مدل دیجی نورون را با مشاوران ما بررسی کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Section 1 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">Zuora دقیقاً چه کاری انجام داد؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    Zuora عامل «قابلیت اطمینان مشتری» خود را از مدل آمادهٔ Claude Sonnet 4.5 به مدل باز Qwen3.6-27B منتقل کرد تا بتواند آن را روی کار واقعی خودش سفارشی کند. انگیزه اصلی، داشتن مدلی بود که شرکت بتواند رفتارش را با داده و معیار خودش تنظیم کند، نه مدلی که فقط از بیرون صدا زده می‌شود.
+  </p>
+  <p>
+    نکته مهم این است که Zuora مدل را خام رها نکرد. تیم این شرکت ابتدا عامل جدید را در حالت «سایه» کنار مدل قدیمی آزمود، بعد دستورهایش را بهینه کرد و در پایان با آموزش تقویتی روی هزاران نمونهٔ واقعی، آن را برای کار خودش آماده کرد. یعنی تعویض مدل فقط یک تغییر فنی نبود؛ یک برنامهٔ کاملِ سنجش و آموزش بود.
+  </p>
+  <p>
+    برای مدیران، پیام این داستان روشن است: ارزان‌تر شدن مدل به‌تنهایی سود ندارد. سود وقتی می‌رسد که مدل ارزان‌تر، روی کار واقعی شما به اندازهٔ کافی خوب کار کند و شما بتوانید کیفیتش را بسنجید.
+  </p>
+
+  <!-- Section 2 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">این عامل رخداد چطور کار می‌کند؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    عامل Zuora داخل یک سکوی چندعاملی داخلی به نام Ananta کار می‌کند و مهندسان از راه Slack به آن می‌رسند. وقتی سامانهٔ پایش برای هزاران مشتری در حجم درخواست، خطا یا تأخیر نابهنجاری می‌بیند، عامل داشبورد و پرس‌وجوهای لازم را پیدا می‌کند و نتیجه را با یکی از چهار برچسب P2، P3، P4 یا «بدون رخداد» اعلام می‌کند.
+  </p>
+  <p>
+    هر بررسی معمولی ۶ تا ۹ نوبت گفت‌وگو و ۲۰ تا ۳۰ فراخوانی ابزار دارد و عامل روزانه ۸۰ تا ۱۰۰ هشدار را بررسی می‌کند. عامل خودش تصمیم نهایی را اجرا نمی‌کند؛ مهندسان رخدادهایی را که اعلام می‌کند بازبینی می‌کنند و بعد دربارهٔ اقدام تصمیم می‌گیرند.
+  </p>
+  <p>
+    چون Zuora برچسب انسانی در مقیاس بزرگ نداشت، نتیجه‌های عامل قدیمی یعنی Sonnet معیار سنجش شد. مهم‌ترین معیار هم «یادآوری P2» بود؛ یعنی چه سهمی از رخدادهای مهمی که Sonnet پیدا کرده بود، مدل جدید هم پیدا می‌کند. از دست دادن یک رخداد مهم از اشتباه در برچسب‌های کم‌اهمیت پرهزینه‌تر است.
+  </p>
+
+  <!-- Section 3 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چرا مدل خام Qwen کافی نبود؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    در نخستین سنجش واقعی، Qwen3.6-27B خام فقط ۴۵٫۳٪ از رخدادهای مهم P2 را پیدا کرد؛ یعنی بیش از نیمی از رخدادهای مهم از چشمش پنهان ماند. مدل باز به‌خودی‌خود بد نیست، اما با دستورها، داده‌ها و عادت‌های کاری Zuora آشنا نبود و همین آشنایی در کار تشخیص رخداد حیاتی است.
+  </p>
+  <p>
+    این عدد یک درس عمومی دارد: مقایسهٔ مدل‌ها روی کاغذ و بنچمارک‌های عمومی، جای سنجش روی کار واقعی شما را نمی‌گیرد. مدلی که در آزمون عمومی درخشان است، ممکن است در محیط شما، با اصطلاح‌ها و داده‌های شما، ضعیف عمل کند.
+  </p>
+  <p>
+    به همین دلیل Zuora تعویض را مرحله‌ای انجام داد: اول محیطی امن برای تمرین ساخت، بعد دستورها را اصلاح کرد و سپس مدل را با آموزش تقویتی روی ردِّ واقعی کار خود آموزش داد. هر مرحله روی مرحلهٔ قبل سوار شد.
+  </p>
+
+  <!-- Section 4 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">محیط بازپخش امن چطور ساخته شد؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    Zuora نخست محیط کار عامل را از روی ردِّ اجرای واقعی بازسازی کرد: از پایگاه‌دادهٔ هر جلسه عکس فوری گرفت و ابزارهایی مثل اطلاعات مشتری و داشبورد را طوری تنظیم کرد که همان نتیجه‌های ثبت‌شده را برگردانند، با یک موتور واقعی SQL روی همان عکس‌ها تا پرس‌وجوهای تازه هم پاسخ درست بگیرند.
+  </p>
+  <p>
+    این محیط روی حدود ۶٬۰۰۰ جلسهٔ واقعی Sonnet 4.5 بازپخش شد و حدود ۸۵٪ الگوهای رخداد مهم تولید را حفظ کرد. یعنی تیم می‌توانست مدل جدید را بارها و بدون خطر برای مشتریان بیازماید و دقیقاً ببیند کجا اشتباه می‌کند.
+  </p>
+  <p>
+    این کار را می‌توان «تمرین در زمین بازی» نامید: عامل جدید همهٔ صحنه‌های واقعی را می‌بیند، اما هیچ رخدادی به مشتری واقعی نمی‌رسد. بدون چنین محیطی، آموزش و آزمون روی دادهٔ زنده هم خطرناک است و هم نتیجه‌اش قابل تکرار نیست. جزئیات این فرایند در <a href="https://www.artificialintelligence-news.com/news/why-zuora-switched-incident-agent-from-sonnet-to-qwen/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">گزارش AI News</a> آمده است.
+  </p>
+
+  <!-- Section 5 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">بهینه‌سازی دستورها به‌تنهایی چقدر اثر داشت؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    Zuora با سرویس <a href="https://aws.amazon.com/bedrock/agentcore/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Bedrock AgentCore</a> دستورهای عامل را خودکار اصلاح کرد: سامانه ردِّ اجرا و دستور فعلی را می‌خواند، نسخهٔ تازه‌ای پیشنهاد می‌دهد و دلیل هر تغییر را توضیح می‌دهد. ارزیاب، نتیجهٔ هر اجرا را با حکم Sonnet می‌سنجید و روی پیدا کردن رخدادهای P2 وزن بیشتری می‌گذاشت.
+  </p>
+  <p>
+    این مرحله بدون هیچ آموزشی، یادآوری رخدادهای مهم را در آزمون آفلاین از ۵۵٫۶٪ به ۷۴٫۲٪ رساند. اصلاح دستور یعنی نوشتن روشن‌ترِ قانون‌ها، مثال‌ها و گام‌های بررسی؛ کاری که پیش‌تر مهندسان باید دستی و با خواندن ردِّ صدها اجرا انجام می‌دادند.
+  </p>
+  <p>
+    نکتهٔ مهم این است که مهندسان نسخه‌های پیشنهادی را پیش از انتشار بازبینی می‌کردند. پس خودکارسازی جای قضاوت انسان را نگرفت؛ فقط زمان پیدا کردن دستورِ مقصر را از خواندن دستیِ ردها به چند دقیقه رساند.
+  </p>
+
+  <!-- Section 6 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">آموزش تقویتی روی دادهٔ خود شرکت چه کرد؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    در گام سوم، Zuora مدل Qwen را با آموزش تقویتی چندنوبتی در <a href="https://aws.amazon.com/sagemaker/ai/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Amazon SageMaker AI</a> آموزش داد: ۳٬۰۹۸ وظیفه از ردِّ واقعی ساخته شد، هر وظیفه با عکسِ دادهٔ خودش اجرا شد و پاداش هر نتیجه با مقایسه با حکم Sonnet محاسبه می‌شد. آموزش تقویتیِ تنها، یادآوری آفلاین را به ۹۲٫۵٪ رساند.
+  </p>
+  <p>
+    وقتی اصلاح دستور و آموزش تقویتی با هم انجام شدند، نتیجه در آزمون آفلاین ۹۵٫۷٪ و در سنجش واقعی روی هشدارهای تازه ۹۳٫۳٪ شد. یعنی تقریباً همهٔ رخدادهای مهمی که مدل گران پیدا می‌کرد، مدل بازِ آموزش‌دیده هم پیدا کرد.
+  </p>
+  <p>
+    Zuora صریحاً هشدار داده که این عددها مال تنظیمات خودش است و برای عامل‌ها، داده‌ها و ارزیاب‌های دیگر ممکن است فرق کند. داده‌ها هم داخل مرز AWS این شرکت ماند و با ارائه‌دهندهٔ مدل به اشتراک گذاشته نشد.
+  </p>
+
+  <!-- Section 7 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">رفتار عامل چه تغییری کرد و درس سازمانی آن چیست؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    پس از آموزش، عامل به‌جای حدس سریع، گذشتهٔ ۳۰ روزه را بررسی می‌کرد: سهم جلسه‌هایی که تاریخچه را می‌خواندند از ۳۰٪ به ۹۹٪ رسید، پرس‌وجوهای بیشتر و موازی باعث شد میانگین نوبت‌ها از ۷٫۶ به ۶٫۸ برسد و گزارش‌ها کوتاه‌تر و عدددارتر شدند؛ استدلال نوشته‌شده ۳۶٪ کوتاه‌تر و ارجاع به عددها ۷۰٪ بیشتر شد.
+  </p>
+  <p>
+    مدل خام اغلب جهش‌های تکراری سنجه‌ها را می‌دید اما آن‌ها را رخداد اعلام نمی‌کرد. پس از آموزش، همین الگوها را به‌درستی به‌عنوان رخداد بالا می‌آورد و برای هر جلسه حدود ۴۴٪ پرس‌وجوی بیشتر روی سنجه‌ها می‌زد.
+  </p>
+  <p>
+    درس سازمانی روشن است: به‌جای پرسیدن «کدام مدل قوی‌تر است؟»، بپرسید «روی کار واقعی ما، با معیار واقعی ما، کدام مدل نتیجهٔ بهتر می‌دهد و با چه هزینه‌ای؟» Zuora با آزمون سایه‌ای، محیط بازپخش، اصلاح دستور و آموزش، پاسخ همین پرسش را با عدد داد.
+  </p>
+
+  <!-- Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: چهار راه استفاده از مدل در عامل سازمانی</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    برای یک عامل سازمانی چهار راه اصلی وجود دارد: مدل گران آماده، مدل باز خام، مدل باز با دستور بهینه، و مدل باز با دستور بهینه به‌علاوهٔ آموزش تقویتی و آزمون سایه‌ای. جدول زیر این چهار راه را با تجربهٔ واقعی Zuora از نظر کیفیت، کنترل و ریسک مقایسه می‌کند.
+  </p>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 text-right">راهکار</th>
+          <th class="p-3 text-right">چطور کار می‌کند؟</th>
+          <th class="p-3 text-right">نقطهٔ قوت</th>
+          <th class="p-3 text-right">محدودیت اصلی</th>
+          <th class="p-3 text-right">مناسب برای چه کسی؟</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">مدل گران آماده (Sonnet)</td>
+          <td class="p-3">فراخوانی مدل بیرونی بدون آموزش روی دادهٔ شما</td>
+          <td class="p-3">شروع سریع و کیفیت پایهٔ بالا</td>
+          <td class="p-3">کنترل کم روی رفتار و هزینهٔ هر اجرا بالاتر</td>
+          <td class="p-3">شروع کار و نمونه‌سازی سریع</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">مدل باز خام (Qwen پایه)</td>
+          <td class="p-3">جایگزینی مستقیم مدل بدون هیچ تنظیم</td>
+          <td class="p-3">انعطاف و امکان استقرار در مرز خودتان</td>
+          <td class="p-3">در Zuora فقط ۴۵٫۳٪ رخدادهای مهم را پیدا کرد</td>
+          <td class="p-3">فقط پس از سنجش روی کار واقعی</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">مدل باز + دستور بهینه</td>
+          <td class="p-3">اصلاح خودکار دستورها با ارزیاب و بازبینی انسان</td>
+          <td class="p-3">بدون آموزش مدل، یادآوری از ۵۵٫۶٪ به ۷۴٫۲٪ رسید</td>
+          <td class="p-3">سقف کیفیت آن از آموزش تقویتی پایین‌تر است</td>
+          <td class="p-3">گام نخست کم‌هزینهٔ بهبود</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">مدل باز + دستور + آموزش تقویتی</td>
+          <td class="p-3">آموزش چندنوبتی روی ردِّ واقعی و آزمون سایه‌ای</td>
+          <td class="p-3">۹۳٫۳٪ در سنجش واقعی؛ کنترل کامل روی رفتار</td>
+          <td class="p-3">نیازمند دادهٔ مرجع، محیط بازپخش و تیم فنی</td>
+          <td class="p-3">عامل‌های پرحجم و حساس سازمانی</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CTA 2 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید برای عامل تیم‌تان یک سنجش واقعی روی دادهٔ خودتان طراحی کنیم؟</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی
+    </a>
+  </div>
+
+  <!-- Pitfalls -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پنج اشتباه رایج در تعویض مدل عامل سازمانی</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۱. تعویض خام مدل بدون آزمون سایه‌ای</p>
+      <p>مدل جدید را مستقیم روی مشتریان رها نکنید. Zuora اول هر درخواست را همزمان برای مدل قدیمی و جدید فرستاد و نتیجهٔ مدل جدید را فقط در گزارش‌ها دید. آزمون سایه‌ای، خطا را پیش از آسیب نشان می‌دهد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۲. نداشتن معیار مرجع روشن</p>
+      <p>Zuora برچسب انسانی نداشت و حکم Sonnet را مرجع گرفت؛ با وزن بیشتر برای رخدادهای مهم. اگر از اول معلوم نباشد «موفقیت» یعنی چه، هر مدلی را می‌توان خوب یا بد دانست و تصمیم‌گیری کور می‌شود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۳. آموزش و آزمون روی دادهٔ زنده بدون محیط بازپخش</p>
+      <p>اجرای هزاران تمرین روی سامانهٔ واقعی هم خطرناک است و هم نتیجه‌اش تکرارپذیر نیست. محیط بازپخش از عکسِ پایگاه‌داده این امکان را می‌دهد که عامل بارها تمرین کند و هر بار همان صحنه را ببیند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۴. دیدن فقط نتیجهٔ نهایی، نه ردِّ عامل</p>
+      <p>Zuora با خواندن ردِّ اجراها فهمید عامل تاریخچه را نمی‌خواند و جهش‌های تکراری را رخداد نمی‌داند. بدون مشاهدهٔ ابزارها و گام‌های میانی، فقط برچسب نهایی دیده می‌شود و علت خطا پنهان می‌ماند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
+      <p class="font-bold text-slate-900 mb-2">۵. تعمیم عدد یک شرکت به همهٔ سازمان‌ها</p>
+      <p>عدد ۹۳٫۳٪ مال عامل، داده و ارزیاب Zuora است و خود شرکت هم هشدار داده که در جاهای دیگر فرق می‌کند. مسیر درست، تکرار همین سنجش روی کار خودتان است، نه کپی‌کردن نتیجهٔ دیگران.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Questions -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار (جست‌وجوی صوتی)</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">Zuora چرا مدل هوش مصنوعی خود را عوض کرد؟</p>
+      <p>برای این‌که به‌جای مدل آماده‌ای که فقط از بیرون صدا زده می‌شود، مدلی باز داشته باشد که روی داده و معیارهای خودش سفارشی و آموزش‌پذیر باشد و رفتار عامل را خودش کنترل کند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا مدل باز ارزان‌تر واقعاً به پای مدل گران می‌رسد؟</p>
+      <p>مدل خام Qwen فقط ۴۵٫۳٪ رخدادهای مهم را پیدا می‌کرد. اما پس از اصلاح دستورها، آموزش تقویتی و آزمون سایه‌ای، در محیط واقعی به ۹۳٫۳٪ رسید؛ یعنی تقریباً به پای مدل قبلی.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آزمون سایه‌ای عامل هوش مصنوعی یعنی چه؟</p>
+      <p>یعنی مدل جدید کنار مدل فعال، همان درخواست‌های واقعی را دریافت و پاسخ تولید می‌کند، اما پاسخش به کاربر یا مهندس نمی‌رسد و فقط برای سنجش در گزارش‌ها ثبت می‌شود.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">سازمان‌ها از کجا شروع کنند؟</p>
+      <p>با یک کار محدود و پرتکرار شروع کنید، معیار موفقیت و مرجع مقایسه را از پیش مشخص کنید، مدل جدید را در حالت سایه بیازمایید و بعد دستورها و در صورت نیاز آموزش را مرحله‌ای بهبود دهید.</p>
+    </div>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">انتخاب مدل برای عامل سازمانی، تصمیمی با عدد است نه حدس. تیم‌تان را با یک سنجش واقعی شروع کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی
+    </a>
+  </div>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">Zuora دقیقاً چه چیزی را تغییر داد؟</p>
+      <p>Zuora مدل عامل تشخیص رخداد خود را از Claude Sonnet 4.5 به مدل باز Qwen3.6-27B منتقل کرد. تغییر فقط تعویض مدل نبود؛ آزمون سایه‌ای روی Bedrock AgentCore، بهینه‌سازی دستورها و آموزش تقویتی چندنوبتی در SageMaker AI هم اضافه شد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">مدل جدید در آغاز چقدر خوب بود؟</p>
+      <p>Qwen3.6-27B خام در سنجش واقعی فقط ۴۵٫۳٪ از رخدادهای مهم P2 را که Sonnet پیدا کرده بود پیدا می‌کرد. اصلاح دستور این رقم آفلاین را به ۷۴٫۲٪ و آموزش تقویتی آن را به ۹۲٫۵٪ رساند؛ ترکیب هر دو ۹۳٫۳٪ در محیط واقعی شد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چرا سنجش روی کار واقعی مهم‌تر از بنچمارک عمومی است؟</p>
+      <p>چون عامل شما با اصطلاح‌ها، داده‌ها و معیارهای خاص شما کار می‌کند. Zuora برچسب انسانی در مقیاس بزرگ نداشت و از حکم Sonnet به‌عنوان مرجع استفاده کرد؛ برای سازمان شما مرجع می‌تواند حکم انسانی یا سامانهٔ فعلی‌تان باشد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا این نتیجه برای همهٔ سازمان‌ها تکرار می‌شود؟</p>
+      <p>نه لزوماً. Zuora خودش گفته عددها مال تنظیمات، داده‌ها و ارزیاب خودش است و در جای دیگر ممکن است فرق کند. ارزش این تجربه در روش آن است: محیط بازپخش امن، آزمون سایه‌ای، اصلاح دستور و آموزش مرحله‌ای.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">داده‌های آموزشی Zuora کجا ماند؟</p>
+      <p>داده‌ها داخل مرز AWS خود Zuora ماند، با ارائه‌دهندهٔ مدل به اشتراک گذاشته نشد و برای آموزش مدل‌های پایه استفاده نشد. این نکته برای سازمان‌هایی که حریم داده برایشان حیاتی است، بخش مهمی از ماجراست.</p>
+    </div>
+  </div>
+
+  <!-- Author Box -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm mt-8">
+    <h3 class="text-base font-bold text-slate-900">تیم متخصص دیجی نورون</h3>
+    <p class="text-sm text-slate-700 leading-relaxed mt-3">
+      تیم متخصص دیجی نورون با تجربهٔ بیش از ۵ سال در پروژه‌های واقعی هوش مصنوعی، از نفت و گاز و تأسیسات آب تا مدیریت شهری و خرده‌فروشی بزرگ، مقاله‌ها و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌های آگاهانه در عصر هوش مصنوعی آماده می‌کند.
+    </p>
+    <div class="mt-5 p-4 bg-white/70 border border-indigo-200 rounded-xl">
+      <img src="/images/blog/diginoron-logo.png" alt="لوگوی تیم متخصص دیجی نورون" class="w-full max-w-xs mx-auto rounded-lg" />
+    </div>
+  </div>
+</div>`,
+    category: "trends",
+    categoryName: "روندها و اخبار هوش مصنوعی",
+    author: {
+      name: "تیم متخصص دیجی نورون",
+      role: "تیم پژوهش و توسعه دیجی نورون",
+      avatar: "/images/blog/diginoron-logo.png",
+    },
+    date: "۳ دی ۱۴۰۵",
+    readTime: "۱۲ دقیقه",
+    image: "/images/blog/zuora-qwen-agent-switch.jpg",
+    featured: true,
+    tags: ["هوش مصنوعی", "عامل هوش مصنوعی", "Zuora", "Qwen", "مدل باز", "هوش مصنوعی سازمانی"],
+    faq: [
+        {
+          question: "Zuora دقیقاً چه چیزی را تغییر داد؟",
+          answer: "Zuora مدل عامل تشخیص رخداد خود را از Claude Sonnet 4.5 به مدل باز Qwen3.6-27B منتقل کرد. تغییر فقط تعویض مدل نبود؛ آزمون سایه‌ای روی Bedrock AgentCore، بهینه‌سازی دستورها و آموزش تقویتی چندنوبتی در SageMaker AI هم اضافه شد."
+        },
+        {
+          question: "مدل جدید در آغاز چقدر خوب بود؟",
+          answer: "Qwen3.6-27B خام در سنجش واقعی فقط ۴۵٫۳٪ از رخدادهای مهم P2 را که Sonnet پیدا کرده بود پیدا می‌کرد. اصلاح دستور این رقم آفلاین را به ۷۴٫۲٪ و آموزش تقویتی آن را به ۹۲٫۵٪ رساند؛ ترکیب هر دو ۹۳٫۳٪ در محیط واقعی شد."
+        },
+        {
+          question: "چرا سنجش روی کار واقعی مهم‌تر از بنچمارک عمومی است؟",
+          answer: "چون عامل شما با اصطلاح‌ها، داده‌ها و معیارهای خاص شما کار می‌کند. Zuora برچسب انسانی نداشت و از حکم Sonnet به‌عنوان مرجع استفاده کرد؛ برای سازمان شما مرجع می‌تواند حکم انسانی یا سامانهٔ فعلی‌تان باشد."
+        },
+        {
+          question: "آیا این نتیجه برای همهٔ سازمان‌ها تکرار می‌شود؟",
+          answer: "نه لزوماً. Zuora خودش گفته عددها مال تنظیمات، داده‌ها و ارزیاب خودش است و در جای دیگر ممکن است فرق کند. ارزش این تجربه در روش آن است: محیط بازپخش امن، آزمون سایه‌ای، اصلاح دستور و آموزش مرحله‌ای."
+        },
+        {
+          question: "داده‌های آموزشی Zuora کجا ماند؟",
+          answer: "داده‌ها داخل مرز AWS خود Zuora ماند، با ارائه‌دهندهٔ مدل به اشتراک گذاشته نشد و برای آموزش مدل‌های پایه استفاده نشد. این نکته برای سازمان‌هایی که حریم داده برایشان حیاتی است، بخش مهمی از ماجراست."
+        },
+    ],
+  },
+  {
     id: "81",
     slug: "ai-agents-accidental-meltdown",
     title: "وقتی یک لینک خراب، عامل هوش مصنوعی را به کارهای خطرناک می‌کشاند؛ یافته‌های مطالعهٔ کورنل",
