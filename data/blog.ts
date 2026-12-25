@@ -21,6 +21,294 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "83",
+    slug: "nyc-ai-slop-apartment-listing-labels",
+    title: "وقتی عکس خانه با هوش مصنوعی ساخته می‌شود؛ نیویورک برای آگهی‌های جعلی جریمه گذاشت",
+    excerpt: "نیویورک برای آگهی‌های اجاره می‌خواهد عکس‌های دست‌کاری‌شده با هوش مصنوعی برچسب بخورند و نسخهٔ اصلی نشان داده شود؛ جریمه تا ۳۵۰۰ دلار.",
+    content: `<div class="space-y-8 text-slate-800 leading-relaxed">
+  <!-- Hero Answer -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm">
+    <h3 class="text-lg font-bold text-indigo-900 mb-2">پاسخ سریع:</h3>
+    <p class="text-sm text-slate-700 leading-relaxed font-medium">
+      <strong>ماجرا چیست؟</strong> نیویورک می‌خواهد صاحب‌خانه‌ها و مشاوران املاک، عکس و ویدیوی دست‌کاری‌شده با هوش مصنوعی را در آگهی اجاره برچسب بزنند و نسخهٔ دست‌نخورده را هم نشان دهند. جریمهٔ پیشنهادی برای تخلف از ۵۲۵ دلار شروع می‌شود و تا ۳۵۰۰ دلار می‌رسد. تحقیق بی‌بی‌سی نشان داده ۲۹٪ از ۴٬۹۰۲ آگهی اجارهٔ منهتن دست‌کم یک عکس واترمارک‌دار داشته‌اند. منبع: <a href="https://www.digitaltrends.com/cool-tech/new-york-city-wants-to-save-you-from-ai-slop-apartment-listings/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">Digital Trends (۲۴ دسامبر ۲۰۲۶)</a>.
+    </p>
+  </div>
+
+  <!-- CTA 1 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">آیا کسب‌وکار شما از عکس و محتوای ساخته‌شده با هوش مصنوعی استفاده می‌کند و برای برچسب‌گذاری و نگه‌داری نسخهٔ اصلی برنامه‌ای ندارد؟ مسیر اعتماد به محتوای دیجی نورون را با ما بررسی کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی و سفارش
+    </a>
+  </div>
+
+  <!-- Section 1 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">چه اتفاقی افتاده است؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    شهردار نیویورک، زهران ممدانی، در ویدیویی در شبکهٔ ایکس به یک مقایسهٔ وایرال واکنش نشان داد: مستأجری خانهٔ واقعی‌اش را کنار آگهی همان خانه در StreetEasy گذاشته بود و وسایل و چیدمان دو تصویر با هم فرق داشت. او گفت نیویورکی‌ها حق دارند بدانند خانهٔ واقعی می‌بینند یا محتوای ساختگی هوش مصنوعی.
+  </p>
+  <p>
+    این واکنش به یک سال بدترشدن ماجرا برمی‌گردد. ابزارهای مولد حالا با چند کلیک، لکه‌ها را پاک می‌کنند، دیوارها را تازه رنگ می‌زنند و مبلمان ناموجود اضافه می‌کنند. نتیجه این است که مستأجر وقت و هزینهٔ رفت‌وآمد را صرف دیدن خانه‌ای می‌کند که از اساس وجود ندارد.
+  </p>
+  <p>
+    دولت شهر این کار را «ماهیگیری از خانه» یا housefishing نامیده است؛ یعنی گرفتن مشتری با نمایش چیزی که واقعی نیست. نکتهٔ مهم این است که شهر ممنوعیت کامل ویرایش را دنبال نمی‌کند.
+  </p>
+
+  <!-- Section 2 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">قانون پیشنهادی نیویورک دقیقاً چه می‌خواهد؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    ادارهٔ حمایت از مصرف‌کننده و نیروی کار نیویورک در ۹ دسامبر پیش‌نویس قانونی را پیشنهاد کرد که از صاحب‌خانه، مشاور املاک و مدیر ساختمان می‌خواهد عکس یا ویدیوی دست‌کاری‌شده را همان‌جا یا کنارش برچسب بزنند و پیوند یا کد کیوآر نسخهٔ ویرایش‌نشده را هم بدهند.
+  </p>
+  <p>
+    متن کامل پیش‌نویس در <a href="https://rules.cityofnewyork.us/rule/disclosures-of-digitally-altered-listings-for-rental-property/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">سایت قوانین شهر نیویورک</a> منتشر شده و <a href="https://www.nyc.gov/site/dca/news/081-26/no-more-housefishing-mamdani-administration-cracks-down-fake-apartment-photos" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">بیانیهٔ رسمی ادارهٔ حمایت از مصرف‌کننده</a> هم همین تعهد را اعلام می‌کند: خبررسانی دربارهٔ دست‌کاری و اشتراک نسخهٔ اصلی.
+  </p>
+  <p>
+    پس الگو «برچسب + نسخهٔ اصلی» است، نه حذف عکس. خریدار و مستأجر باید بتوانند در چند ثانیه ببینند دقیقاً کدام بخش تصویر ساخته شده است.
+  </p>
+
+  <!-- Section 3 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">مشکل چقدر بزرگ است؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    <a href="https://www.bbc.com/news/articles/cw62p0vv2g62o" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline font-semibold">تحقیق بی‌بی‌سی ورفای</a> در ۶ دسامبر، ۴٬۹۰۲ آگهی اجارهٔ منهتن در StreetEasy را برای واترمارک نامرئی SynthID گوگل و اوپن‌ای‌آی بررسی کرد: ۲۹٪ آگهی‌ها دست‌کم یک عکس واترمارک‌دار داشتند و ۴۲٪ از ۵۴۰ مشاور املاک نمونه هم چنین عکسی منتشر کرده بودند.
+  </p>
+  <p>
+    این عددها کف ماجراست، نه سقف آن؛ چون فقط عکس‌هایی را می‌گیرد که واترمارک قابل خواندن دارند. ویرایش‌هایی که با ابزارهای بدون واترمارک انجام می‌شوند در این شمارش دیده نمی‌شوند.
+  </p>
+  <p>
+    به زبان ساده، تقریباً از هر سه آگهی اجاره در منهتن، یکی دست‌کم یک عکس ساخته‌شده یا دست‌کاری‌شده با هوش مصنوعی دارد. این دیگر یک مورد نادر نیست.
+  </p>
+
+  <!-- Section 4 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">کدام ویرایش‌ها مجاز است و کدام نه؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    طبق پیش‌نویس، تغییر وسایل ثابت، لوازم خانه، رنگ دیوار، نور، کف‌پوش، چیدمان، منظرهٔ پنجره یا ساختمان‌های همسایه با نرم‌افزار یا هوش مصنوعی نیازمند برچسب است. در مقابل، بریدن کادر، صاف‌کردن عکس، تیزکردن جزئیات و تنظیم نور آزاد می‌ماند و نقشهٔ ساختمان فعلاً کنار گذاشته شده است.
+  </p>
+  <p>
+    مرز کار روشن است: هر تغییری که «خود خانه» را عوض کند باید گفته شود؛ هر تغییری که فقط «عکس خانه» را خواناتر کند آزاد است. این مرز برای هر کسب‌وکاری که عکس محصول می‌فروشد هم قابل استفاده است.
+  </p>
+  <p>
+    یک نکتهٔ حقوقی هم هست: متن پیش‌نویس فقط اجاره و اجاره‌نامه را پوشش می‌دهد، هرچند ویدیو و بیانیهٔ شهر از خریداران هم نام می‌برند.
+  </p>
+
+  <!-- Section 5 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جریمه و زمان‌بندی اجرا چطور است؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    برچسب‌نزدن، نقض قانون حمایت از مصرف‌کنندهٔ شهر حساب می‌شود و جریمه‌های پیشنهادی ۵۲۵ دلار برای تخلف نخست، ۱۰۵۰ دلار برای تخلف دوم و ۳۵۰۰ دلار برای تخلف‌های بعدی است. نظرخواهی عمومی تا جلسهٔ استماع ۸ ژانویهٔ ۲۰۲۷ ادامه دارد و هنوز تاریخ اجرایی برای قانون تعیین نشده است.
+  </p>
+  <p>
+    عدد جریمه برای یک شرکت املاک بزرگ شاید کوچک به نظر برسد، اما هزینهٔ واقعی، از دست رفتن اعتماد مستأجر است. معاون شهردار، جولی سو، گفته کارگر ساعتی برای دیدن یک خانه ممکن است مرخصی بدون حقوق بگیرد و دو قطار سوار شود تا ببیند «خانهٔ یک‌خوابهٔ آفتابی» آگهی، اتاقی تاریک با رادیاتور است.
+  </p>
+  <p>
+    پس از نهایی‌شدن، این قانون نخستین نسخهٔ شهری در آمریکا خواهد بود؛ ولی تا آن زمان هنوز پیش‌نویس است و نباید آن را قانون لازم‌الاجرا دانست.
+  </p>
+
+  <!-- Section 6 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">آیا نیویورک نخستین جایی است که جلوی این کار را گرفت؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    نه. کالیفرنیا در اکتبر ۲۰۲۵ قانون AB 723 را تصویب کرد که برای آگهی‌های فروشِ دست‌کاری‌شده برچسب و پیوند نسخهٔ اصلی می‌خواهد. پیشنهاد مشابهی هم در مجلس ایالت نیویورک از ژوئیه در کمیته مانده است. بازارها هم جلوتر رفته‌اند: Etsy آگهی‌های ساخته‌شده با ربات را ممنوع کرده و از بیشتر فروشندگان عکس ویرایش‌نشده می‌خواهد.
+  </p>
+  <p>
+    الگوی مشترک همهٔ این حرکت‌ها یکی است: به‌جای جنگیدن با ابزار، «منشأ تصویر» را شفاف می‌کنند. عکس ساخته‌شده ممنوع نیست؛ عکس ساخته‌شدهٔ بدون برچسب ممنوع است.
+  </p>
+  <p>
+    همین الگو را پیش‌تر در برچسب‌های محتوای هوش مصنوعی در شبکه‌های اجتماعی و برای موسیقی هم دیده‌ایم. قانون دارد از «ممنوعیت تولید» به «شفافیت منشأ» حرکت می‌کند.
+  </p>
+
+  <!-- Section 7 -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">درس این ماجرا برای هر کسب‌وکاری چیست؟</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    هر فروشگاه، رستوران یا شرکت خدماتی که عکس محصول و محل کارش را منتشر می‌کند، امروز باید سه کار را از پیش انجام دهد: نسخهٔ اصلی هر عکس را نگه دارد، ویرایش‌های معنادار را در همان صفحه برچسب بزند و فرایندی داشته باشد که عکس واقعی و ساخته‌شده را از هم جدا کند.
+  </p>
+  <p>
+    اتکا به واترمارک پنهان کافی نیست؛ تحقیق بی‌بی‌سی فقط نیمی از مشاوران نمونه را با همان روش پیدا کرد. ساختن یک گردش کار سادهٔ «اصل، ویرایش، انتشار» جلوی بیشتر دردسرها را می‌گیرد.
+  </p>
+  <p>
+    در دیجی نورون ما به کسب‌وکارها کمک می‌کنیم همین فرایند اعتماد به محتوا را برای عکس، کاتالوگ و محتوای تبلیغاتی‌شان بچینند؛ قبل از این‌که قانون مجبورشان کند.
+  </p>
+
+  <!-- Comparison Table -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">جدول مقایسه: چهار راه برخورد با عکس ساختگی</h2>
+  <p class="font-semibold text-slate-900 bg-slate-100 p-4 rounded-xl border-r-4 border-indigo-600">
+    برای عکس‌های دست‌کاری‌شده چهار راه اصلی وجود دارد: ممنوعیت کامل ویرایش، برچسب به‌علاوهٔ نسخهٔ اصلی، اتکا به واترمارک پنهان، و آزادی کامل بدون قانون. جدول زیر این چهار راه را از نظر اعتماد، هزینه و کاربرد مقایسه می‌کند.
+  </p>
+  <div class="overflow-x-auto my-8">
+    <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 text-right">راهکار</th>
+          <th class="p-3 text-right">چطور کار می‌کند؟</th>
+          <th class="p-3 text-right">نقطهٔ قوت</th>
+          <th class="p-3 text-right">محدودیت اصلی</th>
+          <th class="p-3 text-right">مناسب برای چه کسی؟</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white">
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">ممنوعیت کامل ویرایش</td>
+          <td class="p-3">هیچ عکس ویرایش‌شده‌ای منتشر نشود</td>
+          <td class="p-3">ساده‌ترین پیام اعتماد</td>
+          <td class="p-3">حذف بهبودهای مشروع مثل اصلاح نور و کادر</td>
+          <td class="p-3">بازارهای حساس مثل مزایده و سند رسمی</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">برچسب + نسخهٔ اصلی (الگوی نیویورک)</td>
+          <td class="p-3">برچسب کنار عکس و پیوند یا کد کیوآر نسخهٔ دست‌نخورده</td>
+          <td class="p-3">اعتماد با حفظ آزادی ویرایش مشروع</td>
+          <td class="p-3">نیازمند نگه‌داری و انتشار نسخهٔ اصلی</td>
+          <td class="p-3">آگهی اجاره، فروشگاه و کاتالوگ محصول</td>
+        </tr>
+        <tr class="border-t border-slate-200">
+          <td class="p-3 font-bold">واترمارک پنهان (SynthID)</td>
+          <td class="p-3">نشانهٔ نامرئی در دادهٔ تصویر برای کشف بعدی</td>
+          <td class="p-3">بدون مزاحمت برای بیننده کار می‌کند</td>
+          <td class="p-3">فقط ابزارهای دارای واترمارک را می‌گیرد؛ ۲۹٪ نمونهٔ منهتن</td>
+          <td class="p-3">کشف و پایش پس از انتشار، نه جایگزین برچسب</td>
+        </tr>
+        <tr class="border-t border-slate-200 bg-slate-50">
+          <td class="p-3 font-bold">بدون قانون (وضعیت فعلی)</td>
+          <td class="p-3">هرکس هر عکسی منتشر کند، بدون برچسب</td>
+          <td class="p-3">سریع و بی‌هزینه در آغاز</td>
+          <td class="p-3">مستأجر وقت و هزینه از دست می‌دهد؛ اعتماد بازار کم می‌شود</td>
+          <td class="p-3">هیچ‌کس؛ فقط تا وقتی قانون برسد</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CTA 2 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">می‌خواهید برای عکس‌های محصول و آگهی‌هایتان فرایند «اصل، ویرایش، برچسب» را از همین امروز بچینیم؟</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی
+    </a>
+  </div>
+
+  <!-- Pitfalls -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پنج اشتباه رایج در برخورد با عکس ساختگی</h2>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۱. گمانِ ممنوع‌شدن همهٔ ویرایش‌ها</p>
+      <p>قانون نیویورک ویرایش را ممنوع نمی‌کند؛ برچسب‌نزدن را جریمه می‌کند. بریدن کادر و تنظیم نور آزاد است. اشتباه این است که کسب‌وکارها یا همه‌چیز را رها کنند یا هیچ عکسی را دست نزنند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۲. اتکا فقط به واترمارک پنهان</p>
+      <p>تحقیق بی‌بی‌سی با خواندن SynthID فقط ۲۹٪ آگهی‌های منهتن و ۴۲٪ مشاوران نمونه را گرفت. ابزارهای بدون واترمارک از این شبکه رد می‌شوند؛ واترمارک مکمل برچسب است، نه جایگزین آن.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۳. نداشتن نسخهٔ اصلی عکس</p>
+      <p>اگر نسخهٔ ویرایش‌نشده نگه داشته نشده باشد، برچسب و پیوند نسخهٔ اصلی ممکن نیست. از امروز هر عکس محصول باید کنار نسخهٔ ویرایش‌شده، اصلِ دست‌نخورده هم داشته باشد.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">۴. پنهان‌کردن تغییرِ خودِ کالا پشت ویرایش</p>
+      <p>تغییر رنگ دیوار، حذف لکه یا افزودن مبلمان ناموجود، «خودِ کالا» را عوض می‌کند و باید برچسب بخورد. اصلاح نور و کادر فقط «عکسِ کالا» را بهتر می‌کند و آزاد است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl sm:col-span-2">
+      <p class="font-bold text-slate-900 mb-2">۵. تصور این‌که قانون فقط مال نیویورک است</p>
+      <p>کالیفرنیا برای آگهی فروش قانون دارد، Etsy عکس ویرایش‌نشده می‌خواهد و پیشنهاد ایالت نیویورک در کمیته است. اروپا و بازارهای دیگر هم به همین سو می‌روند؛ آماده‌شدن امروز ارزان‌تر از جریمه و رسوایی فرداست.</p>
+    </div>
+  </div>
+
+  <!-- Voice Search Questions -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های پرتکرار (جست‌وجوی صوتی)</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">نیویورک عکس‌های هوش مصنوعی در آگهی خانه را ممنوع کرده است؟</p>
+      <p>نه. پیش‌نویس شهر عکس ساخته‌شده را ممنوع نمی‌کند؛ از صاحب‌خانه و مشاور می‌خواهد آن را برچسب بزنند و نسخهٔ اصلی را هم نشان دهند. جریمهٔ برچسب‌نزدن از ۵۲۵ تا ۳۵۰۰ دلار است.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">چند آگهی اجاره در نیویورک عکس ساختگی دارند؟</p>
+      <p>تحقیق بی‌بی‌سی ورفای در دسامبر ۲۰۲۶ روی ۴٬۹۰۲ آگهی منهتن نشان داد ۲۹٪ دست‌کم یک عکس دارای واترمارک SynthID دارند و ۴۲٪ از ۵۴۰ مشاور نمونه هم چنین عکسی منتشر کرده بودند.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">کسب‌وکار من باید از کجا شروع کند؟</p>
+      <p>برای هر عکس سه نسخه نگه دارید: اصل، ویرایش‌شده و منتشرشده. اگر ویرایش، خودِ کالا را عوض می‌کند کنار عکس برچسب بزنید و پیوند نسخهٔ اصلی را بگذارید.</p>
+    </div>
+    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">آیا این قانون همین حالا اجرا می‌شود؟</p>
+      <p>هنوز نه. پیش‌نویس در ۹ دسامبر ۲۰۲۶ پیشنهاد شده، نظرخواهی تا جلسهٔ استماع ۸ ژانویهٔ ۲۰۲۷ ادامه دارد و تاریخ اجرایی هنوز تعیین نشده است.</p>
+    </div>
+  </div>
+
+  <!-- CTA 3 -->
+  <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">اعتماد مشتری با یک برچسب ساده شروع می‌شود. فرایند محتوای‌تان را همین امروز شفاف کنید.</p>
+    <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">
+      دریافت مشاوره تخصصی
+    </a>
+  </div>
+
+  <!-- FAQ -->
+  <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4">پرسش‌های متداول</h2>
+  <div class="space-y-4">
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">قانون پیشنهادی نیویورک چه می‌خواهد؟</p>
+      <p>از صاحب‌خانه، مشاور املاک و مدیر ساختمان می‌خواهد عکس یا ویدیوی دست‌کاری‌شده با نرم‌افزار یا هوش مصنوعی را در آگهی اجاره برچسب بزنند و پیوند یا کد کیوآر نسخهٔ ویرایش‌نشده را کنار آن بگذارند.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">جریمهٔ تخلف چقدر است؟</p>
+      <p>جریمه‌های پیشنهادی ۵۲۵ دلار برای تخلف نخست، ۱۰۵۰ دلار برای تخلف دوم و ۳۵۰۰ دلار برای تخلف‌های بعدی است و تخلف، نقض قانون حمایت از مصرف‌کنندهٔ شهر حساب می‌شود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">کدام ویرایش‌ها نیازی به برچسب ندارند؟</p>
+      <p>بریدن کادر، صاف‌کردن، تیزکردن جزئیات و تنظیم نور آزاد است. تغییر وسایل، رنگ، نورپردازی صحنه، کف‌پوش، چیدمان یا منظرهٔ پنجره نیازمند برچسب و نسخهٔ اصلی است.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">این قانون از کی اجرا می‌شود؟</p>
+      <p>هنوز تاریخ اجرایی ندارد. پیش‌نویس در ۹ دسامبر ۲۰۲۶ منتشر شده، جلسهٔ استماع عمومی آن ۸ ژانویهٔ ۲۰۲۷ است و پس از نهایی‌شدن نخستین قانون شهری از این نوع در آمریکا خواهد بود.</p>
+    </div>
+    <div class="p-4 bg-white border border-slate-200 rounded-xl">
+      <p class="font-bold text-slate-900 mb-2">جاهای دیگر هم چنین قانونی دارند؟</p>
+      <p>بله. کالیفرنیا در اکتبر ۲۰۲۵ برای آگهی‌های فروش قانون AB 723 را گذراند، پیشنهاد نیویورک ایالتی از ژوئیه در کمیته است و Etsy از فروشندگان عکس ویرایش‌نشده می‌خواهد.</p>
+    </div>
+  </div>
+
+  <!-- Author Box -->
+  <div class="p-6 bg-gradient-to-br from-indigo-50 to-sky-50 border border-indigo-200 rounded-2xl shadow-sm mt-8">
+    <h3 class="text-base font-bold text-slate-900">تیم متخصص دیجی نورون</h3>
+    <p class="text-sm text-slate-700 leading-relaxed mt-3">
+      تیم متخصص دیجی نورون با تجربهٔ بیش از ۵ سال در پروژه‌های واقعی هوش مصنوعی، از نفت و گاز و تأسیسات آب تا مدیریت شهری و خرده‌فروشی بزرگ، مقاله‌ها و دوره‌هایی تولید می‌کند که مدیران، کارکنان و علاقه‌مندان را برای تصمیم‌های آگاهانه در عصر هوش مصنوعی آماده می‌کند.
+    </p>
+    <div class="mt-5 p-4 bg-white/70 border border-indigo-200 rounded-xl">
+      <img src="/images/blog/diginoron-logo.png" alt="لوگوی تیم متخصص دیجی نورون" class="w-full max-w-xs mx-auto rounded-lg" />
+    </div>
+  </div>
+</div>`,
+    category: "trends",
+    categoryName: "روندها و اخبار هوش مصنوعی",
+    author: {
+      name: "تیم متخصص دیجی نورون",
+      role: "تیم پژوهش و توسعه دیجی نورون",
+      avatar: "/images/blog/diginoron-logo.png",
+    },
+    date: "۴ دی ۱۴۰۵",
+    readTime: "۱۲ دقیقه",
+    image: "/images/blog/nyc-ai-slop-apartment-listings.jpg",
+    featured: true,
+    tags: ["هوش مصنوعی", "عکس ساختگی", "اعتماد به محتوا", "قانون هوش مصنوعی", "املاک", "برچسب‌گذاری محتوا"],
+    faq: [
+        {
+          question: "قانون پیشنهادی نیویورک چه می‌خواهد؟",
+          answer: "از صاحب‌خانه، مشاور املاک و مدیر ساختمان می‌خواهد عکس یا ویدیوی دست‌کاری‌شده با نرم‌افزار یا هوش مصنوعی را در آگهی اجاره برچسب بزنند و پیوند یا کد کیوآر نسخهٔ ویرایش‌نشده را کنار آن بگذارند."
+        },
+        {
+          question: "جریمهٔ تخلف چقدر است؟",
+          answer: "جریمه‌های پیشنهادی ۵۲۵ دلار برای تخلف نخست، ۱۰۵۰ دلار برای تخلف دوم و ۳۵۰۰ دلار برای تخلف‌های بعدی است و تخلف، نقض قانون حمایت از مصرف‌کنندهٔ شهر حساب می‌شود."
+        },
+        {
+          question: "کدام ویرایش‌ها نیازی به برچسب ندارند؟",
+          answer: "بریدن کادر، صاف‌کردن، تیزکردن جزئیات و تنظیم نور آزاد است. تغییر وسایل، رنگ، نورپردازی صحنه، کف‌پوش، چیدمان یا منظرهٔ پنجره نیازمند برچسب و نسخهٔ اصلی است."
+        },
+        {
+          question: "این قانون از کی اجرا می‌شود؟",
+          answer: "هنوز تاریخ اجرایی ندارد. پیش‌نویس در ۹ دسامبر ۲۰۲۶ منتشر شده، جلسهٔ استماع عمومی آن ۸ ژانویهٔ ۲۰۲۷ است و پس از نهایی‌شدن نخستین قانون شهری از این نوع در آمریکا خواهد بود."
+        },
+        {
+          question: "جاهای دیگر هم چنین قانونی دارند؟",
+          answer: "بله. کالیفرنیا در اکتبر ۲۰۲۵ برای آگهی‌های فروش قانون AB 723 را گذراند، پیشنهاد نیویورک ایالتی از ژوئیه در کمیته است و Etsy از فروشندگان عکس ویرایش‌نشده می‌خواهد."
+        },
+    ],
+  },
+  {
     id: "82",
     slug: "zuora-qwen-agent-switch",
     title: "وقتی یک شرکت مدل گران هوش مصنوعی را با مدل باز جایگزین کرد؛ داستان عامل رخداد Zuora",

@@ -81,6 +81,7 @@ import { huaweiAtlas950SuperclusterNvidiaAiChipsTranslation } from "./blog/Huawe
 import { metaMuseNetworkAiAgentsPlanTogetherTranslation } from "./blog/MetaMuseNetworkAiAgentsPlanTogether";
 import { aiAgentsAccidentalMeltdownTranslation } from "./blog/AiAgentsAccidentalMeltdown";
 import { zuoraQwenAgentSwitchTranslation } from "./blog/ZuoraQwenAgentSwitch";
+import { nycAiSlopApartmentListingLabelsTranslation } from "./blog/NycAiSlopApartmentListingLabels";
 
 export interface BlogTranslation {
   title: string;
@@ -93,6 +94,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "nyc-ai-slop-apartment-listing-labels": nycAiSlopApartmentListingLabelsTranslation,
   "zuora-qwen-agent-switch": zuoraQwenAgentSwitchTranslation,
   "ai-agents-accidental-meltdown": aiAgentsAccidentalMeltdownTranslation,
   "meta-muse-network-ai-agents-plan-together": metaMuseNetworkAiAgentsPlanTogetherTranslation,
@@ -177,6 +179,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۴ دی ۱۴۰۵": { en: "December 25, 2026", fa: "۴ دی ۱۴۰۵", ar: "٢٥ ديسمبر ٢٠٢٦" },
   "۳ دی ۱۴۰۵": { en: "December 24, 2026", fa: "۳ دی ۱۴۰۵", ar: "٢٤ ديسمبر ٢٠٢٦" },
   "۲ دی ۱۴۰۵": { en: "December 23, 2026", fa: "۲ دی ۱۴۰۵", ar: "٢٣ ديسمبر ٢٠٢٦" },
   "۳۰ آذر ۱۴۰۵": { en: "December 21, 2026", fa: "۳۰ آذر ۱۴۰۵", ar: "٢١ ديسمبر ٢٠٢٦" },
