@@ -82,6 +82,7 @@ import { metaMuseNetworkAiAgentsPlanTogetherTranslation } from "./blog/MetaMuseN
 import { aiAgentsAccidentalMeltdownTranslation } from "./blog/AiAgentsAccidentalMeltdown";
 import { zuoraQwenAgentSwitchTranslation } from "./blog/ZuoraQwenAgentSwitch";
 import { nycAiSlopApartmentListingLabelsTranslation } from "./blog/NycAiSlopApartmentListingLabels";
+import { aiRoboticSurgeryCostUniversalAccessTranslation } from "./blog/AiRoboticSurgeryCostUniversalAccess";
 
 export interface BlogTranslation {
   title: string;
@@ -94,6 +95,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "ai-robotic-surgery-cost-universal-access": aiRoboticSurgeryCostUniversalAccessTranslation,
   "nyc-ai-slop-apartment-listing-labels": nycAiSlopApartmentListingLabelsTranslation,
   "zuora-qwen-agent-switch": zuoraQwenAgentSwitchTranslation,
   "ai-agents-accidental-meltdown": aiAgentsAccidentalMeltdownTranslation,
