@@ -83,6 +83,7 @@ import { aiAgentsAccidentalMeltdownTranslation } from "./blog/AiAgentsAccidental
 import { zuoraQwenAgentSwitchTranslation } from "./blog/ZuoraQwenAgentSwitch";
 import { nycAiSlopApartmentListingLabelsTranslation } from "./blog/NycAiSlopApartmentListingLabels";
 import { aiRoboticSurgeryCostUniversalAccessTranslation } from "./blog/AiRoboticSurgeryCostUniversalAccess";
+import { geminiGemsToSkillsFreeEveryoneTranslation } from "./blog/GeminiGemsToSkillsFreeEveryone";
 
 export interface BlogTranslation {
   title: string;
@@ -95,6 +96,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "gemini-gems-to-skills-free-everyone": geminiGemsToSkillsFreeEveryoneTranslation,
   "ai-robotic-surgery-cost-universal-access": aiRoboticSurgeryCostUniversalAccessTranslation,
   "nyc-ai-slop-apartment-listing-labels": nycAiSlopApartmentListingLabelsTranslation,
   "zuora-qwen-agent-switch": zuoraQwenAgentSwitchTranslation,
@@ -181,6 +183,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۵ دی ۱۴۰۵": { en: "December 26, 2026", fa: "۵ دی ۱۴۰۵", ar: "٢٦ ديسمبر ٢٠٢٦" },
   "۴ دی ۱۴۰۵": { en: "December 25, 2026", fa: "۴ دی ۱۴۰۵", ar: "٢٥ ديسمبر ٢٠٢٦" },
   "۳ دی ۱۴۰۵": { en: "December 24, 2026", fa: "۳ دی ۱۴۰۵", ar: "٢٤ ديسمبر ٢٠٢٦" },
   "۲ دی ۱۴۰۵": { en: "December 23, 2026", fa: "۲ دی ۱۴۰۵", ar: "٢٣ ديسمبر ٢٠٢٦" },
