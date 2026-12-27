@@ -85,6 +85,7 @@ import { nycAiSlopApartmentListingLabelsTranslation } from "./blog/NycAiSlopApar
 import { aiRoboticSurgeryCostUniversalAccessTranslation } from "./blog/AiRoboticSurgeryCostUniversalAccess";
 import { geminiGemsToSkillsFreeEveryoneTranslation } from "./blog/GeminiGemsToSkillsFreeEveryone";
 import { aiImplementationStartsWithTrainingTranslation } from "./blog/AiImplementationStartsWithTraining";
+import { vibePrintingAiHomeManufacturingTranslation } from "./blog/VibePrintingAiHomeManufacturing";
 
 export interface BlogTranslation {
   title: string;
@@ -97,6 +98,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "vibe-printing-ai-home-manufacturing": vibePrintingAiHomeManufacturingTranslation,
   "ai-implementation-starts-with-training": aiImplementationStartsWithTrainingTranslation,
   "gemini-gems-to-skills-free-everyone": geminiGemsToSkillsFreeEveryoneTranslation,
   "ai-robotic-surgery-cost-universal-access": aiRoboticSurgeryCostUniversalAccessTranslation,

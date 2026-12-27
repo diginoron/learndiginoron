@@ -41,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog paths
   const blogPaths = BLOG_POSTS.map((post) => {
     const isPillar =
+      post.slug === "vibe-printing-ai-home-manufacturing" ||
       post.slug === "ai-implementation-starts-with-training" ||
       post.slug === "gemini-gems-to-skills-free-everyone" ||
       post.slug === "ai-robotic-surgery-cost-universal-access" ||
