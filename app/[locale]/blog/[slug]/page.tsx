@@ -154,10 +154,13 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
         "image": imageUrl,
         "datePublished": post.date,
         "dateModified": post.date,
-        "author": {
-          "@type": "Person",
-          "name": post.author.name,
-        },
+        "author":
+          post.authors && post.authors.length > 0
+            ? post.authors.map((a) => ({ "@type": "Person", "name": a.name }))
+            : {
+                "@type": "Person",
+                "name": post.author.name,
+              },
         "publisher": {
           "@type": "Organization",
           "name": "DigiNoron",

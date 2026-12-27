@@ -84,6 +84,7 @@ import { zuoraQwenAgentSwitchTranslation } from "./blog/ZuoraQwenAgentSwitch";
 import { nycAiSlopApartmentListingLabelsTranslation } from "./blog/NycAiSlopApartmentListingLabels";
 import { aiRoboticSurgeryCostUniversalAccessTranslation } from "./blog/AiRoboticSurgeryCostUniversalAccess";
 import { geminiGemsToSkillsFreeEveryoneTranslation } from "./blog/GeminiGemsToSkillsFreeEveryone";
+import { aiImplementationStartsWithTrainingTranslation } from "./blog/AiImplementationStartsWithTraining";
 
 export interface BlogTranslation {
   title: string;
@@ -96,6 +97,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "ai-implementation-starts-with-training": aiImplementationStartsWithTrainingTranslation,
   "gemini-gems-to-skills-free-everyone": geminiGemsToSkillsFreeEveryoneTranslation,
   "ai-robotic-surgery-cost-universal-access": aiRoboticSurgeryCostUniversalAccessTranslation,
   "nyc-ai-slop-apartment-listing-labels": nycAiSlopApartmentListingLabelsTranslation,
@@ -183,6 +185,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۶ دی ۱۴۰۵": { en: "December 27, 2026", fa: "۶ دی ۱۴۰۵", ar: "٢٧ ديسمبر ٢٠٢٦" },
   "۵ دی ۱۴۰۵": { en: "December 26, 2026", fa: "۵ دی ۱۴۰۵", ar: "٢٦ ديسمبر ٢٠٢٦" },
   "۴ دی ۱۴۰۵": { en: "December 25, 2026", fa: "۴ دی ۱۴۰۵", ar: "٢٥ ديسمبر ٢٠٢٦" },
   "۳ دی ۱۴۰۵": { en: "December 24, 2026", fa: "۳ دی ۱۴۰۵", ar: "٢٤ ديسمبر ٢٠٢٦" },
@@ -243,6 +246,11 @@ export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
 };
 
 export const BLOG_AUTHOR_NAME_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "دکتر مهران شیرزاد و دکتر شهریار کریمی": {
+    en: "Dr. Mehran Shirzad & Dr. Shahriar Karimi",
+    fa: "دکتر مهران شیرزاد و دکتر شهریار کریمی",
+    ar: "د. مهران شيرزاد ود. شهريار كريمي",
+  },
   "گروه تخصصی دیجی نورون": {
     en: "DigiNoron Specialist Team",
     fa: "گروه تخصصی دیجی نورون",
@@ -281,6 +289,11 @@ export const BLOG_AUTHOR_NAME_TRANSLATIONS: Record<string, Record<Locale, string
 };
 
 export const BLOG_AUTHOR_ROLE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "استراتژیست هوش مصنوعی و مشاور ارشد تحول سازمانی؛ متخصص معماری داده، اتوماسیون فرآیندها و هوش مصنوعی سازمانی": {
+    en: "AI Strategist & Senior Organizational Transformation Consultant; Data Architecture, Process Automation & Enterprise AI Specialist",
+    fa: "استراتژیست هوش مصنوعی و مشاور ارشد تحول سازمانی؛ متخصص معماری داده، اتوماسیون فرآیندها و هوش مصنوعی سازمانی",
+    ar: "استراتيجي الذكاء الاصطناعي وكبير مستشاري التحول المؤسسي؛ متخصص معمارية البيانات وأتمتة العمليات والذكاء الاصطناعي المؤسسي",
+  },
   "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی": {
     en: "5+ Years of AI Project Experience",
     fa: "بیش از ۵ سال سابقه پروژه‌های هوش مصنوعی",
@@ -338,6 +351,15 @@ export const BLOG_AUTHOR_ROLE_TRANSLATIONS: Record<string, Record<Locale, string
   },
 };
 
+function localizeAuthors(authors: BlogPost["authors"], locale: Locale): BlogPost["authors"] {
+  if (!authors) return authors;
+  return authors.map((author) => ({
+    ...author,
+    name: BLOG_AUTHOR_NAME_TRANSLATIONS[author.name]?.[locale] || author.name,
+    role: BLOG_AUTHOR_ROLE_TRANSLATIONS[author.role]?.[locale] || author.role,
+  }));
+}
+
 export function getLocalizedPost(post: BlogPost, locale: Locale): BlogPost {
   if (locale === "fa") {
     return post;
@@ -368,6 +390,7 @@ export function getLocalizedPost(post: BlogPost, locale: Locale): BlogPost {
         name: localizedAuthorName,
         role: localizedAuthorRole,
       },
+      authors: localizeAuthors(post.authors, locale),
     };
   }
 
@@ -386,5 +409,6 @@ export function getLocalizedPost(post: BlogPost, locale: Locale): BlogPost {
       name: localizedAuthorName,
       role: localizedAuthorRole,
     },
+    authors: localizeAuthors(post.authors, locale),
   };
 }
