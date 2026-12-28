@@ -22,7 +22,8 @@ import {
   Landmark,
   Sparkles,
   Umbrella,
-  Factory
+  Factory,
+  Sprout
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -190,6 +191,15 @@ export default function Footer({ locale = "en" }: FooterProps) {
                 >
                   <Factory className="w-3.5 h-3.5 text-orange-400" />
                   <span>{locale === "en" ? "Petrochemical Industry AI" : locale === "fa" ? "هوشمندسازی صنعت پتروشیمی" : "التحول الذكي لصناعة البتروكيماويات"}</span>
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href={getLocalizedPath("/services/agriculture-ai", locale)} 
+                  className="hover:text-emerald-300 transition-colors flex items-center gap-2 text-emerald-400 font-semibold"
+                >
+                  <Sprout className="w-3.5 h-3.5 text-emerald-400" />
+                  <span>{locale === "en" ? "Agriculture Industry AI" : locale === "fa" ? "هوشمندسازی صنعت کشاورزی" : "التحول الذكي لصناعة الزراعة"}</span>
                 </Link>
               </li>
               <li>

@@ -24,6 +24,7 @@ import {
   Building2,
   Umbrella,
   Factory,
+  Sprout,
 } from "lucide-react";
 import ContactTeaser from "@/components/ContactTeaser";
 import EnterpriseContactForm from "@/components/EnterpriseContactForm";
@@ -944,6 +945,52 @@ export default async function EnterpriseAIPage({ params }: PageProps) {
                 : locale === "fa"
                 ? "ورود به بخش هوشمندسازی صنعت پتروشیمی"
                 : "عرض حلول التحول الذكي للبتروكيماويات"}
+            </span>
+            {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
+          </Link>
+        </div>
+      </section>
+
+      {/* Featured Sub-Division: Agriculture AI */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-slate-950 via-slate-900 to-emerald-950/60 p-6 sm:p-10 rounded-3xl border border-emerald-500/30 shadow-xl relative overflow-hidden flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950 border border-emerald-500/40 text-emerald-300 text-xs font-bold">
+              <Sprout className="w-3.5 h-3.5 text-emerald-400" />
+              <span>
+                {locale === "en"
+                  ? "Specialized Agriculture Industry AI Division"
+                  : locale === "fa"
+                  ? "دپارتمان تخصصی هوشمندسازی صنعت کشاورزی"
+                  : "القطاع التخصصي للتحول الذكي لصناعة الزراعة"}
+              </span>
+            </div>
+            <h3 className="text-xl sm:text-3xl font-black text-white">
+              {locale === "en"
+                ? "AI for Greenhouses, Farms & Cooperatives"
+                : locale === "fa"
+                ? "هوش مصنوعی برای گلخانه‌ها، مزارع و تعاونی‌ها"
+                : "الذكاء الاصطناعي للبيوت المحمية والمزارع والتعاونيات"}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              {locale === "en"
+                ? "Smart irrigation drop by drop, greenhouse climate control, crop and pest monitoring with early warnings, harvest forecasting matched with labor, cold storage and buyers, and a season-by-season farmer academy. Soil and crop data stay inside your own operation, fully owned by you."
+                : locale === "fa"
+                ? "آبیاری هوشمند قطره‌به‌قطره، کنترل اقلیم گلخانه، پایش محصول و آفت با هشدار زودهنگام، پیش‌بینی برداشت هماهنگ با کارگر و سردخانه و مشتری، و آکادمی فصل‌به‌فصل کشاورزان. داده‌های خاک و محصول داخل مجموعهٔ خودتان می‌ماند و کاملاً متعلق به شماست."
+                : "الريّ الذكي قطرة بقطرة، والتحكم في مناخ البيت المحمي، ومراقبة المحاصيل والآفات مع تنبيه مبكر، وتوقع الحصاد منسقًا مع العمالة والتخزين البارد والمشترين، وأكاديمية موسمية للمزارعين. تبقى بيانات التربة والمحصول داخل منشأتكم وتعود ملكيتها بالكامل لكم."}
+            </p>
+          </div>
+
+          <Link
+            href={getLocalizedPath("/services/agriculture-ai", locale)}
+            className="px-6 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 self-start lg:self-center shrink-0 shadow-lg shadow-emerald-600/20"
+          >
+            <span>
+              {locale === "en"
+                ? "Explore Agriculture AI Solutions"
+                : locale === "fa"
+                ? "ورود به بخش هوشمندسازی صنعت کشاورزی"
+                : "عرض حلول التحول الذكي للزراعة"}
             </span>
             {isLtr ? <ArrowRight className="w-4 h-4" /> : <ArrowLeft className="w-4 h-4" />}
           </Link>

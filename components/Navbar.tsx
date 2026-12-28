@@ -26,7 +26,8 @@ import {
   Landmark,
   Sparkles,
   Umbrella,
-  Factory
+  Factory,
+  Sprout
 } from "lucide-react";
 import { Locale, getDirection, getLocalizedPath } from "@/lib/i18n";
 import { COMMON_TRANSLATIONS } from "@/data/translations/common";
@@ -337,6 +338,17 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                         >
                           <Factory className="w-4 h-4 text-orange-600 shrink-0" />
                           <span className="font-medium text-slate-900 group-hover:text-orange-700 text-[12px]">{t.nav.petrochemicalAI}</span>
+                        </Link>
+                      </div>
+
+                      {/* Agriculture Industry AI */}
+                      <div className="border-l-2 border-emerald-500 pl-3 -ml-1 p-2 hover:bg-emerald-50/50 rounded-r-lg transition-colors">
+                        <Link
+                          href={getLocalizedPath("/services/agriculture-ai", locale)}
+                          className="flex items-center gap-2 p-2 hover:bg-emerald-50/30 rounded-lg transition-colors group"
+                        >
+                          <Sprout className="w-4 h-4 text-emerald-600 shrink-0" />
+                          <span className="font-medium text-slate-900 group-hover:text-emerald-700 text-[12px]">{t.nav.agricultureAI}</span>
                         </Link>
                       </div>
 
@@ -659,6 +671,18 @@ export default function Navbar({ locale = "en" }: NavbarProps) {
                   >
                     <Factory className="w-3.5 h-3.5 text-orange-600" />
                     <span>{t.nav.petrochemicalAI}</span>
+                  </Link>
+                </div>
+
+                {/* Agriculture Industry AI */}
+                <div className="border-l-2 border-emerald-500 pl-3 -ml-1 mt-2 pt-2 border-t border-slate-100">
+                  <Link
+                    href={getLocalizedPath("/services/agriculture-ai", locale)}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex items-center gap-2 px-2 py-1.5 text-xs font-bold text-emerald-800 hover:bg-emerald-50 rounded-lg"
+                  >
+                    <Sprout className="w-3.5 h-3.5 text-emerald-600" />
+                    <span>{t.nav.agricultureAI}</span>
                   </Link>
                 </div>
 

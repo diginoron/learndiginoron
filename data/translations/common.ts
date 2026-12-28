@@ -31,6 +31,8 @@ export interface CommonTranslations {
     insuranceAIDesc: string;
     petrochemicalAI: string;
     petrochemicalAIDesc: string;
+    agricultureAI: string;
+    agricultureAIDesc: string;
     corporateTraining: string;
     corporateTrainingDesc: string;
     executiveCourses: string;
@@ -114,6 +116,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       insuranceAIDesc: "Automated issuance & renewal, smart claims and fraud detection, and digital training for insurers, brokers & agent networks",
       petrochemicalAI: "Petrochemical Industry AI",
       petrochemicalAIDesc: "Process & energy optimization, predictive maintenance and process safety, and digital operator training for petrochemical & refining complexes",
+      agricultureAI: "Agriculture Industry AI",
+      agricultureAIDesc: "Smart irrigation and greenhouse climate, crop and pest monitoring with harvest forecasting, and season-by-season farmer and cooperative training",
       corporateTraining: "Corporate AI Academy",
       corporateTrainingDesc: "Specialized in-house workshops for executives and specialists",
       executiveCourses: "Private Courses for Executives",
@@ -195,6 +199,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       insuranceAIDesc: "صدور و تمدید خودکار، رسیدگی هوشمند خسارت و کشف تقلب و آموزش دیجیتال برای شرکت‌های بیمه، کارگزاری‌ها و شبکه فروش",
       petrochemicalAI: "هوشمندسازی صنعت پتروشیمی",
       petrochemicalAIDesc: "بهینه‌سازی عملیات و انرژی، نگهداری پیش‌بینانه و ایمنی فرایند و آموزش دیجیتال اپراتور برای مجتمع‌های پتروشیمی و پالایشی",
+      agricultureAI: "هوشمندسازی صنعت کشاورزی",
+      agricultureAIDesc: "آبیاری هوشمند و اقلیم گلخانه، پایش محصول و آفت با پیش‌بینی برداشت و آموزش فصل‌به‌فصل کشاورزان و تعاونی‌ها",
       corporateTraining: "آموزش هوش مصنوعی سازمانی",
       corporateTrainingDesc: "دوره‌ها و کارگاه‌های تخصصی برای مدیران و کارشناسان صنایع",
       executiveCourses: "دوره‌های خصوصی مدیران",
@@ -276,6 +282,8 @@ export const COMMON_TRANSLATIONS: Record<Locale, CommonTranslations> = {
       insuranceAIDesc: "إصدار وتجديد آلي، معالجة مطالبات ذكية وكشف احتيال وتدريب رقمي لشركات التأمين والوسطاء وشبكات الوكلاء",
       petrochemicalAI: "التحول الذكي لصناعة البتروكيماويات",
       petrochemicalAIDesc: "تحسين العمليات والطاقة والصيانة التنبؤية وسلامة العمليات والتدريب الرقمي للمشغلين في مجمعات البتروكيماويات والتكرير",
+      agricultureAI: "التحول الذكي لصناعة الزراعة",
+      agricultureAIDesc: "الريّ الذكي ومناخ البيت المحمي، ومراقبة المحاصيل والآفات مع توقع الحصاد، وتدريب موسمي للمزارعين والتعاونيات",
       corporateTraining: "التدريب المؤسسي المتخصص",
       corporateTrainingDesc: "ورش عمل مخصصة للمديرين التنفيذيين والخبراء والمهندسين",
       executiveCourses: "الدورات الخاصة للمديرين",
