@@ -86,6 +86,7 @@ import { aiRoboticSurgeryCostUniversalAccessTranslation } from "./blog/AiRobotic
 import { geminiGemsToSkillsFreeEveryoneTranslation } from "./blog/GeminiGemsToSkillsFreeEveryone";
 import { aiImplementationStartsWithTrainingTranslation } from "./blog/AiImplementationStartsWithTraining";
 import { vibePrintingAiHomeManufacturingTranslation } from "./blog/VibePrintingAiHomeManufacturing";
+import { chatgptCodexBuildIphoneAppsOnPhoneTranslation } from "./blog/ChatgptCodexBuildIphoneAppsOnPhone";
 
 export interface BlogTranslation {
   title: string;
@@ -98,6 +99,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "chatgpt-codex-build-iphone-apps-on-phone": chatgptCodexBuildIphoneAppsOnPhoneTranslation,
   "vibe-printing-ai-home-manufacturing": vibePrintingAiHomeManufacturingTranslation,
   "ai-implementation-starts-with-training": aiImplementationStartsWithTrainingTranslation,
   "gemini-gems-to-skills-free-everyone": geminiGemsToSkillsFreeEveryoneTranslation,
@@ -187,6 +189,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۸ دی ۱۴۰۵": { en: "December 29, 2026", fa: "۸ دی ۱۴۰۵", ar: "٢٩ ديسمبر ٢٠٢٦" },
   "۶ دی ۱۴۰۵": { en: "December 27, 2026", fa: "۶ دی ۱۴۰۵", ar: "٢٧ ديسمبر ٢٠٢٦" },
   "۵ دی ۱۴۰۵": { en: "December 26, 2026", fa: "۵ دی ۱۴۰۵", ar: "٢٦ ديسمبر ٢٠٢٦" },
   "۴ دی ۱۴۰۵": { en: "December 25, 2026", fa: "۴ دی ۱۴۰۵", ar: "٢٥ ديسمبر ٢٠٢٦" },
