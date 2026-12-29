@@ -76,14 +76,14 @@ export const BLOG_POSTS: BlogPost[] = [
     <table class="w-full text-sm border border-slate-300 rounded-xl overflow-hidden">
       <thead><tr class="bg-indigo-600 text-white"><th class="p-3 text-right">روش</th><th class="p-3 text-right">چطور بررسی می‌شود</th><th class="p-3 text-right">کپی‌کردنش آسان است؟</th><th class="p-3 text-right">بهترین برای</th></tr></thead>
       <tbody>
-        <tr><td class="p-3 font-bold">برچسب هولوگرام دیداری</td><td class="p-3">خمشدن و نگاه‌کردن</td><td class="p-3">نسبتاً آسان</td><td class="p-3">بسته‌بندی روزمره</td></tr>
+        <tr><td class="p-3 font-bold">برچسب هولوگرام دیداری</td><td class="p-3">خم‌شدن و نگاه‌کردن</td><td class="p-3">نسبتاً آسان</td><td class="p-3">بسته‌بندی روزمره</td></tr>
         <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-bold">برچسب کد پاسخ سریع یا بارکد</td><td class="p-3">دوربین گوشی</td><td class="p-3">آسان برای کپی و عکس‌گرفتن</td><td class="p-3">انبارگردانی سریع و ردیابی</td></tr>
         <tr class="border-t border-slate-200"><td class="p-3 font-bold">هولوگرام دانهٔ شنی بوستک</td><td class="p-3">توالی نور رنگی به‌علاوهٔ خواننده</td><td class="p-3">سخت: سرنخ تنها کافی نیست</td><td class="p-3">اسکناس، مدرک و کالای گران</td></tr>
         <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-bold">بینایی هوش مصنوعی به‌علاوهٔ پایگاه داده</td><td class="p-3">مقایسهٔ عکس با سوابق</td><td class="p-3">بستگی به طراحی سامانه</td><td class="p-3">بازرسی در مقیاس بزرگ</td></tr>
       </tbody>
     </table>
   </div>
-  <p>دیدگاه ما در دیجی نورون: اعتماد لایه‌ای برنده است. نشانهٔ فیزیکی سخت‌کپی، خوانندهٔ ساده و انسانی که بررسی را بداند، با هم از هر کدام به‌تنهایی قوی‌ترند. بینایی هوش مصنوعی هم می‌تواند در مقیاس بالا کمک کند، اقلام مشکوک را برای بررسی فیزیکی نزدیک‌تر علامت بزند، نه جایگزین قضاوت شود. در همین راستا، <a href="/fa/blog/vibe-printing-ai-home-manufacturing" class="text-indigo-700 underline font-semibold">مقالهٔ چاپ وایب و ساخت خانگی</a> نشان می‌دهد چاپ سه‌بعدی چطور از کارخانه به خانه آمده و این پژوهش، سمت دیگرش را نشان می‌دهد: چاپ در مقیاس نانو برای اعتماد.</p>
+  <p>دیدگاه ما در دیجی نورون: اعتماد لایه‌ای برنده است. نشانهٔ فیزیکی سخت‌کپی، خوانندهٔ ساده و انسانی که بررسی را بداند، با هم از هر کدام به‌تنهایی قوی‌ترند. بینایی هوش مصنوعی هم می‌تواند در مقیاس بالا کمک کند، اقلام مشکوک را برای بررسی فیزیکی نزدیک‌تر علامت بزند، نه جایگزین قضاوت شود. در همین راستا، <a href="/fa/blog/vibe-printing-ai-home-manufacturing" class="text-indigo-700 underline font-semibold">مقالهٔ وایب پرینتینگ و ساخت خانگی</a> نشان می‌دهد چاپ سه‌بعدی چطور از کارخانه به خانه آمده و این پژوهش، سمت دیگرش را نشان می‌دهد: چاپ در مقیاس نانو برای اعتماد.</p>
   <div style="text-align: center; margin: 2.5rem 0; padding: 1.8rem; background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 100%); border-radius: 12px; border: 1px solid #d0e3f7;">
     <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 1rem; color: #1a365d;">کالای باارزش می‌فروشید یا می‌خرید و جعل برایتان خطر واقعی است؟ دربارهٔ راستی‌آزمایی عملی و آموزش کارکنان با دیجی نورون حرف بزنید.</p>
     <a href="/fa/contact" style="padding: 0.9rem 2.5rem; font-size: 1.15rem; display: inline-block; text-decoration: none; background-color: #0066cc; color: #ffffff; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,102,204,0.25);">دریافت مشاوره تخصصی</a>
