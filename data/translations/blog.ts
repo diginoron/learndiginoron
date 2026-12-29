@@ -87,6 +87,7 @@ import { geminiGemsToSkillsFreeEveryoneTranslation } from "./blog/GeminiGemsToSk
 import { aiImplementationStartsWithTrainingTranslation } from "./blog/AiImplementationStartsWithTraining";
 import { vibePrintingAiHomeManufacturingTranslation } from "./blog/VibePrintingAiHomeManufacturing";
 import { chatgptCodexBuildIphoneAppsOnPhoneTranslation } from "./blog/ChatgptCodexBuildIphoneAppsOnPhone";
+import { sandGrainHologramAntiCounterfeitIdsTranslation } from "./blog/SandGrainHologramAntiCounterfeitIds";
 
 export interface BlogTranslation {
   title: string;
@@ -99,6 +100,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "sand-grain-hologram-anti-counterfeit-ids": sandGrainHologramAntiCounterfeitIdsTranslation,
   "chatgpt-codex-build-iphone-apps-on-phone": chatgptCodexBuildIphoneAppsOnPhoneTranslation,
   "vibe-printing-ai-home-manufacturing": vibePrintingAiHomeManufacturingTranslation,
   "ai-implementation-starts-with-training": aiImplementationStartsWithTrainingTranslation,
