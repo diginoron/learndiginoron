@@ -15,6 +15,7 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
   const initialType = initialServiceType?.includes("training") ? "training" : "enterprise";
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [formData, setFormData] = useState({
     name: "",
     company: "",
@@ -54,53 +55,87 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!formData.phone) return;
+    setError(null);
+
+    if (!formData.phone) {
+      setError(locale === "en" ? "Phone number is required." : locale === "ar" ? "الرجاء إدخال رقم الهاتف." : "لطفاً شماره تماس را وارد نمایید.");
+      return;
+    }
+
     setLoading(true);
 
     const now = new Date().toISOString();
+    let formSubmitOk = false;
+    let apiOk = false;
 
-    // Fire-and-forget: register the request in the background and show the
-    // success message immediately instead of blocking the UI (~30s) on the
-    // FormSubmit response.
     // 1. Direct AJAX to FormSubmit
-    fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Accept": "application/json",
-      },
-      body: JSON.stringify({
-        _subject: `[DigiNoron - Enterprise (${locale.toUpperCase()})] Inbound: ${formData.name} (${formData.company || "Org"})`,
-        _template: "table",
-        _captcha: "false",
-        "Submitted At": now,
-        "Form Type": `Enterprise AI Inbound Form (${locale})`,
-        "Representative": formData.name,
-        "Organization / Company": formData.company || "N/A",
-        "Direct Phone": formData.phone,
-        "Selected Service": getServiceLabel(formData.serviceType),
-        "Project Requirements": formData.message || "N/A",
-      }),
-    }).catch((err) => console.error("Enterprise Form submit error:", err));
+    try {
+      const fsRes = await fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json",
+        },
+        body: JSON.stringify({
+          _subject: `[DigiNoron - Enterprise (${locale.toUpperCase()})] Inbound: ${formData.name} (${formData.company || "Org"})`,
+          _template: "table",
+          _captcha: "false",
+          "Submitted At": now,
+          "Form Type": `Enterprise AI Inbound Form (${locale})`,
+          "Representative": formData.name,
+          "Organization / Company": formData.company || "N/A",
+          "Direct Phone": formData.phone,
+          "Selected Service": getServiceLabel(formData.serviceType),
+          "Project Requirements": formData.message || "N/A",
+        }),
+      });
+      const fsData = await fsRes.json().catch(() => null);
+      formSubmitOk = fsRes.ok && fsData?.success !== "false" && fsData?.success !== false;
+      if (!formSubmitOk) {
+        console.error("Enterprise FormSubmit rejected:", JSON.stringify(fsData));
+      }
+    } catch (err) {
+      console.error("Enterprise Form submit error:", err);
+    }
 
     // 2. Backup to Next.js API
-    fetch("/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        name: `${formData.name} (${formData.company || "No Company"})`,
-        company: formData.company,
-        phone: formData.phone,
-        serviceType: getServiceLabel(formData.serviceType),
-        message: formData.message,
-        formType: `Enterprise AI Form (${locale})`,
-      }),
-    }).catch((err) => console.log("Backup API notice:", err));
+    try {
+      const apiRes = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: `${formData.name} (${formData.company || "No Company"})`,
+          company: formData.company,
+          phone: formData.phone,
+          serviceType: getServiceLabel(formData.serviceType),
+          message: formData.message,
+          formType: `Enterprise AI Form (${locale})`,
+        }),
+      });
+      const apiData = await apiRes.json().catch(() => null);
+      apiOk = apiRes.ok && apiData?.success !== false;
+      if (!apiOk) {
+        console.error("Enterprise Backup API returned error:", JSON.stringify(apiData));
+      }
+    } catch (err) {
+      console.log("Enterprise Backup API notice:", err);
+    }
 
     setLoading(false);
-    setSubmitted(true);
+
+    if (formSubmitOk || apiOk) {
+      setSubmitted(true);
+    } else {
+      setError(
+        locale === "en"
+          ? "Failed to send your request. Please try again or contact us directly."
+          : locale === "ar"
+            ? "فشل إرسال طلبك. يرجى المحاولة مرة أخرى أو التواصل معنا مباشرة."
+            : "ارسال درخواست با مشکل مواجه شد. لطفاً دوباره تلاش کنید یا مستقیماً با ما تماس بگیرید."
+      );
+    }
   };
 
   return (
@@ -121,6 +156,11 @@ export default function EnterpriseContactForm({ locale = "en", initialServiceTyp
       </div>
 
       <div className="max-w-2xl mx-auto bg-slate-950/80 border border-slate-800 p-6 sm:p-8 rounded-2xl">
+        {error && (
+          <div className="rounded-xl bg-rose-50/20 p-4 border border-rose-500/30 text-sm text-rose-400 text-center">
+            {error}
+          </div>
+        )}
         {submitted ? (
           <div className="text-center py-10 space-y-4 animate-in fade-in">
             <CheckCircle2 className="w-14 h-14 text-cyan-400 mx-auto" />

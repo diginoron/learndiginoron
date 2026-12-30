@@ -25,6 +25,9 @@ export interface ContactTranslations {
     phonePlaceholder: string;
     emailLabel: string;
     emailPlaceholder: string;
+    phoneRequiredError: string;
+    emailInvalidError: string;
+    submitError: string;
     subjectLabel: string;
     subjectOptions: {
       enterprise: string;
@@ -68,6 +71,9 @@ export const CONTACT_TRANSLATIONS: Record<Locale, ContactTranslations> = {
       phonePlaceholder: "+1 234 567 8900",
       emailLabel: "Work Email (Optional)",
       emailPlaceholder: "alex@company.com",
+      phoneRequiredError: "Phone number is required.",
+      emailInvalidError: "Please enter a valid email address.",
+      submitError: "Failed to send your message. Please try again or contact us directly.",
       subjectLabel: "Subject of Interest",
       subjectOptions: {
         enterprise: "1. Enterprise AI Solutions (Roadmap, AI Agents, BPA)",
@@ -109,6 +115,9 @@ export const CONTACT_TRANSLATIONS: Record<Locale, ContactTranslations> = {
       phonePlaceholder: "۰۹۱۲۳۴۵۶۷۸۹",
       emailLabel: "پست الکترونیکی (اختیاری)",
       emailPlaceholder: "name@example.com",
+      phoneRequiredError: "لطفاً شماره تماس را وارد نمایید.",
+      emailInvalidError: "لطفاً یک آدرس ایمیل معتبر وارد نمایید.",
+      submitError: "ارسال پیام با مشکل مواجه شد. لطفاً دوباره تلاش کنید یا مستقیماً با ما تماس بگیرید.",
       subjectLabel: "موضوع مشاوره یا استعلام",
       subjectOptions: {
         enterprise: "۱. خدمات هوشمندسازی سازمانی (سند راهبردی، ایجنت‌ها، فرآیندها)",
@@ -150,6 +159,9 @@ export const CONTACT_TRANSLATIONS: Record<Locale, ContactTranslations> = {
       phonePlaceholder: "00989123456789",
       emailLabel: "البريد الإلكتروني (اختياري)",
       emailPlaceholder: "name@company.com",
+      phoneRequiredError: "الرجاء إدخال رقم الهاتف.",
+      emailInvalidError: "الرجاء إدخال عنوان بريد إلكتروني صحيح.",
+      submitError: "فشل إرسال الرسالة. يرجى المحاولة مرة أخرى أو التواصل معنا مباشرة.",
       subjectLabel: "موضوع الاستفسار",
       subjectOptions: {
         enterprise: "١. حلول الذكاء الاصطناعي للمؤسسات (خريطة الطريق، الوكلاء، BPA)",

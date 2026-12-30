@@ -1,5 +1,12 @@
 # Active Context
 
+## Current Focus (2026-12-30) - IN PROGRESS: Contact form reliability fix
+- **Problem**: Contact forms (`/fa/contact`, enterprise forms) showed "success" even when email delivery failed (fire-and-forget `fetch()`, API always returned `success: true`, no `.env` → `RESEND_API_KEY` unset).
+- **Fix**: All three form paths now `await` responses, show real errors, validate email format, and API returns accurate `success` status.
+- **Files changed**: `app/[locale]/contact/page.tsx`, `components/EnterpriseContactForm.tsx`, `app/api/contact/route.ts`, `data/translations/contact.ts`
+- **Validation**: `tsc --noEmit` 0 errors, `eslint` 0 errors, `next build` all 363 pages OK
+- **Remaining user actions**: None — FormSubmit.co activation confirmed; `RESEND_API_KEY` set in `.env.local` (gitignored). Resend path now active as secondary delivery.
+
 ## Current Focus (2026-12-29) - DONE: Post id 90 `thesis-advisor-or-ai-middleman` published (FA + EN + AR, DoD PASS, committed, pushed, live, GSC done)
 - **Topic**: opinion/analysis from the user's own Persian op-ed: thesis advisor or AI middleman — when an advisor takes thesis feedback from AI and forwards it without scholarly review. Sources verified: NYT May 14, 2025 (professors using ChatGPT; SNHU transcript case); Tensen et al. Feb 2026 (five GenAI models, doctoral confirmation, one model full 14/14 in all conditions, phrasing sensitivity); Sussex Appendix 6 2026/27 (sections 8.1/9.2 ban for supervisors+examiners); LSE AI-assisted marking guidance Nov 2025. Author credit per user: Dr. Mehran Shirzad + Dr. Shahriar Karimi (dual-author box, post-86 pattern).
 - **Post**: FA base top (id 90, featured, `trends`, `۸ دی ۱۴۰۵` existing date-map, ۱۲ دقیقه, cover `/images/blog/thesis-advisor-or-ai-middleman.jpg` 680,608 bytes imageavalai 1376x768 text-free): hero -> CTA1 -> 7 H2 with 40-60-word answers -> table (responsible advisor / AI middleman / AI assistant / AI judge) -> CTA2 -> 5 pitfalls -> voice x4 -> CTA3 -> FAQ x5 -> two-author box + logo. EN+AR in `ThesisAdvisorOrAiMiddleman.ts` (`fa:{}` stub). Registered + pillar.

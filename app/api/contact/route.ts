@@ -31,6 +31,7 @@ export async function POST(request: Request) {
     console.log(JSON.stringify(formattedData, null, 2));
 
     // 1. Send via FormSubmit service directly to diginoron@gmail.com
+    let formSubmitOk = false;
     try {
       const fsRes = await fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
         method: "POST",
@@ -52,7 +53,8 @@ export async function POST(request: Request) {
         })
       });
       const fsData = await fsRes.json().catch(() => null);
-      if (!fsRes.ok || fsData?.success === "false" || fsData?.success === false) {
+      formSubmitOk = fsRes.ok && fsData?.success !== "false" && fsData?.success !== false;
+      if (!formSubmitOk) {
         // e.g. "This form needs Activation" — surfaced in server logs (Vercel > Deployments > Functions)
         console.error("FormSubmit rejected the submission:", JSON.stringify(fsData));
       }
@@ -62,6 +64,7 @@ export async function POST(request: Request) {
 
     // 2. If RESEND_API_KEY is configured in env, also send via Resend
     const resendApiKey = process.env.RESEND_API_KEY;
+    let resendOk = false;
     if (resendApiKey) {
       try {
         await fetch("https://api.resend.com/emails", {
@@ -92,14 +95,20 @@ export async function POST(request: Request) {
             `,
           }),
         });
+        resendOk = true;
       } catch (err) {
         console.error("Resend delivery notice:", err);
       }
     }
 
+    const deliveryOk = formSubmitOk || resendOk;
+
     return NextResponse.json({
-      success: true,
-      message: "درخواست شما با موفقیت ثبت و به ایمیل واحد پشتیبانی دیجی نورون (diginoron@gmail.com) ارسال شد.",
+      success: deliveryOk,
+      message: deliveryOk
+        ? "درخواست شما با موفقیت ثبت و به ایمیل واحد پشتیبانی دیجی نورون (diginoron@gmail.com) ارسال شد."
+        : "ارسال درخواست با مشکل مواجه شد. لطفاً دوباره تلاش کنید یا مستقیماً با ما تماس بگیرید.",
+      ...(deliveryOk ? {} : { error: "delivery_failed" }),
     });
   } catch (error) {
     console.error("Contact API error:", error);

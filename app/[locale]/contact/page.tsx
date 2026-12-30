@@ -16,6 +16,7 @@ export default function ContactPage({ params }: PageProps) {
 
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
@@ -28,50 +29,88 @@ export default function ContactPage({ params }: PageProps) {
     return t.form.subjectOptions[key as keyof typeof t.form.subjectOptions] || key;
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const isValidEmail = (email: string) => {
+    if (!email) return true; // email is optional
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!formData.phone) return;
+    setError(null);
+
+    if (!formData.phone) {
+      setError(t.form.phoneRequiredError || "لطفاً شماره تماس را وارد نمایید.");
+      return;
+    }
+
+    if (!isValidEmail(formData.email)) {
+      setError(t.form.emailInvalidError || "لطفاً یک آدرس ایمیل معتبر وارد نمایید.");
+      return;
+    }
+
     setLoading(true);
 
     const now = new Date().toISOString();
+    let formSubmitOk = false;
+    let apiOk = false;
 
-    // Fire-and-forget: register the request in the background and show the
-    // success message immediately instead of blocking the UI on the
-    // FormSubmit response.
     // 1. Direct AJAX to FormSubmit
-    fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Accept": "application/json",
-      },
-      body: JSON.stringify({
-        _subject: `[DigiNoron - Contact (${locale.toUpperCase()})] Message from ${formData.name || "Visitor"} - ${formData.phone}`,
-        _template: "table",
-        _captcha: "false",
-        "Time": now,
-        "Form": `Contact Page (${locale})`,
-        "Full Name": formData.name,
-        "Phone": formData.phone,
-        "Email": formData.email || "N/A",
-        "Subject": getSubjectLabel(formData.subject),
-        "Message": formData.message || "N/A",
-      }),
-    }).catch((err) => console.error("Form submit error:", err));
+    try {
+      const fsRes = await fetch("https://formsubmit.co/ajax/diginoron@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json",
+        },
+        body: JSON.stringify({
+          _subject: `[DigiNoron - Contact (${locale.toUpperCase()})] Message from ${formData.name || "Visitor"} - ${formData.phone}`,
+          _template: "table",
+          _captcha: "false",
+          "Time": now,
+          "Form": `Contact Page (${locale})`,
+          "Full Name": formData.name,
+          "Phone": formData.phone,
+          "Email": formData.email || "N/A",
+          "Subject": getSubjectLabel(formData.subject),
+          "Message": formData.message || "N/A",
+        }),
+      });
+      const fsData = await fsRes.json().catch(() => null);
+      formSubmitOk = fsRes.ok && fsData?.success !== "false" && fsData?.success !== false;
+      if (!formSubmitOk) {
+        console.error("FormSubmit rejected:", JSON.stringify(fsData));
+      }
+    } catch (err) {
+      console.error("Form submit error:", err);
+    }
 
     // 2. Backup to Next.js API
-    fetch("/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        ...formData,
-        serviceType: getSubjectLabel(formData.subject),
-        formType: `Contact Page (${locale})`,
-      }),
-    }).catch((err) => console.log("Backup API notice:", err));
+    try {
+      const apiRes = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ...formData,
+          serviceType: getSubjectLabel(formData.subject),
+          formType: `Contact Page (${locale})`,
+        }),
+      });
+      const apiData = await apiRes.json().catch(() => null);
+      apiOk = apiRes.ok && apiData?.success !== false;
+      if (!apiOk) {
+        console.error("Backup API returned error:", JSON.stringify(apiData));
+      }
+    } catch (err) {
+      console.log("Backup API notice:", err);
+    }
 
     setLoading(false);
-    setSubmitted(true);
+
+    if (formSubmitOk || apiOk) {
+      setSubmitted(true);
+    } else {
+      setError(t.form.submitError || "ارسال پیام با مشکل مواجه شد. لطفاً دوباره تلاش کنید یا مستقیماً با ما تماس بگیرید.");
+    }
   };
 
   return (
@@ -195,6 +234,11 @@ export default function ContactPage({ params }: PageProps) {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-6">
+                {error && (
+                  <div className="rounded-xl bg-rose-50 p-4 border border-rose-200 text-sm text-rose-800">
+                    {error}
+                  </div>
+                )}
                 <div>
                   <h2 className="text-xl font-bold text-slate-900">
                     {t.form.title}
