@@ -1,5 +1,13 @@
 # Active Context
 
+## Current Focus (2026-12-31) - DONE: Post id 91 `ai-agents-destroying-online-privacy` published (FA + EN + AR, DoD PASS, committed, pushed, live, GSC done)
+- **Topic**: WIRED Dec 30, 2026 (Matt Burgess) "AI Agents Are Destroying Online Privacy in Entirely New Ways" — agents combine email/messages/files/social data + automatic memory ("dreaming", "algorithmic self-portrait" study, Dash/MPI: majority auto-created); third-party senders never consented (Schroeder/EPIC); OpenAI so far only major using memory in personalized ads (advertisers never receive conversations); memory reliability (Anthropic), poisoning (Microsoft), wealth-inference bias (Abdelnabi/ELLIS, pricier options even against instructions).
+- **Post**: FA base top (id 91, featured, `trends`, `۱۰ دی ۱۴۰۵` -> NEW date-map Dec 31, 2026 / ٣١ ديسمبر ٢٠٢٦, ۱۲ دقیقه, cover `/images/blog/ai-agents-online-privacy.jpg` = official WIRED og:image 1280x670, 86,891 bytes): hero -> CTA1 -> 7 H2 with 40-60-word answers -> table (chatbot no memory / editable-memory assistant / connected human-approved agent / autonomous full-access agent) -> CTA2 -> 5 pitfalls -> voice x4 -> CTA3 -> FAQ x5 -> team box with logo only. EN+AR in `AiAgentsDestroyingOnlinePrivacy.ts` (`fa:{}` stub). Registered + pillar.
+- **Validation**: scan-foreign 0; AR Persian-only 0; AR Persian digits 0; tsc 0. DoD detached **PASS** first run (ran=4 failed=0 skipped=1; 4.6s/16.9s/52.8s, 357 pages).
+- **Publishing**: commit `eece16b` "blog: publish AI agents online privacy post (id 91)" (5 files, 660 insertions) pushed to `origin/main`. Vercel: FA 404 first check, all 3 URLs HTTP 200 ~2 min later. Other member's untracked medical-advice post files left untouched.
+- **GSC** (`sc-domain:diginoron.com`, account `google_search_console_sozin-utter`): 3x inspect one batched call -> NEUTRAL / "URL is unknown to Google" x3 + sitemap resubmitted OK.
+- **Next**: none outstanding; next routine picks fresh topic.
+
 ## Current Focus (2026-12-30) - IN PROGRESS: Contact form reliability fix
 - **Problem**: Contact forms (`/fa/contact`, enterprise forms) showed "success" even when email delivery failed (fire-and-forget `fetch()`, API always returned `success: true`, no `.env` → `RESEND_API_KEY` unset).
 - **Fix**: All three form paths now `await` responses, show real errors, validate email format, and API returns accurate `success` status.
