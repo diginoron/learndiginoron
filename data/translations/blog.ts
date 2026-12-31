@@ -87,6 +87,7 @@ import { geminiGemsToSkillsFreeEveryoneTranslation } from "./blog/GeminiGemsToSk
 import { aiImplementationStartsWithTrainingTranslation } from "./blog/AiImplementationStartsWithTraining";
 import { vibePrintingAiHomeManufacturingTranslation } from "./blog/VibePrintingAiHomeManufacturing";
 import { thesisAdvisorOrAiMiddlemanTranslation } from "./blog/ThesisAdvisorOrAiMiddleman";
+import { aiAgentsDestroyingOnlinePrivacyTranslation } from "./blog/AiAgentsDestroyingOnlinePrivacy";
 import { chatgptCodexBuildIphoneAppsOnPhoneTranslation } from "./blog/ChatgptCodexBuildIphoneAppsOnPhone";
 import { sandGrainHologramAntiCounterfeitIdsTranslation } from "./blog/SandGrainHologramAntiCounterfeitIds";
 
@@ -101,6 +102,7 @@ export interface BlogTranslation {
 }
 
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
+  "ai-agents-destroying-online-privacy": aiAgentsDestroyingOnlinePrivacyTranslation,
   "thesis-advisor-or-ai-middleman": thesisAdvisorOrAiMiddlemanTranslation,
   "sand-grain-hologram-anti-counterfeit-ids": sandGrainHologramAntiCounterfeitIdsTranslation,
   "chatgpt-codex-build-iphone-apps-on-phone": chatgptCodexBuildIphoneAppsOnPhoneTranslation,
@@ -193,6 +195,7 @@ export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTransl
 };
 
 export const BLOG_DATE_TRANSLATIONS: Record<string, Record<Locale, string>> = {
+  "۱۰ دی ۱۴۰۵": { en: "December 31, 2026", fa: "۱۰ دی ۱۴۰۵", ar: "٣١ ديسمبر ٢٠٢٦" },
   "۸ دی ۱۴۰۵": { en: "December 29, 2026", fa: "۸ دی ۱۴۰۵", ar: "٢٩ ديسمبر ٢٠٢٦" },
   "۶ دی ۱۴۰۵": { en: "December 27, 2026", fa: "۶ دی ۱۴۰۵", ar: "٢٧ ديسمبر ٢٠٢٦" },
   "۵ دی ۱۴۰۵": { en: "December 26, 2026", fa: "۵ دی ۱۴۰۵", ar: "٢٦ ديسمبر ٢٠٢٦" },
