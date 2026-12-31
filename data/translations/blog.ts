@@ -89,6 +89,7 @@ import { vibePrintingAiHomeManufacturingTranslation } from "./blog/VibePrintingA
 import { thesisAdvisorOrAiMiddlemanTranslation } from "./blog/ThesisAdvisorOrAiMiddleman";
 import { aiAgentsDestroyingOnlinePrivacyTranslation } from "./blog/AiAgentsDestroyingOnlinePrivacy";
 import { aiChatbotsAbandonMedicalAdviceTranslation } from "./blog/AiChatbotsAbandonMedicalAdvice";
+import { neoHumanoidRobotHomeChoresTranslation } from "./blog/NeoHumanoidRobotHomeChores";
 import { chatgptCodexBuildIphoneAppsOnPhoneTranslation } from "./blog/ChatgptCodexBuildIphoneAppsOnPhone";
 import { sandGrainHologramAntiCounterfeitIdsTranslation } from "./blog/SandGrainHologramAntiCounterfeitIds";
 
@@ -105,6 +106,7 @@ export interface BlogTranslation {
 export const BLOG_TRANSLATIONS: Record<string, Record<Locale, Partial<BlogTranslation>>> = {
   "ai-agents-destroying-online-privacy": aiAgentsDestroyingOnlinePrivacyTranslation,
   "ai-chatbots-abandon-medical-advice": aiChatbotsAbandonMedicalAdviceTranslation,
+  "neo-humanoid-robot-home-chores": neoHumanoidRobotHomeChoresTranslation,
   "thesis-advisor-or-ai-middleman": thesisAdvisorOrAiMiddlemanTranslation,
   "sand-grain-hologram-anti-counterfeit-ids": sandGrainHologramAntiCounterfeitIdsTranslation,
   "chatgpt-codex-build-iphone-apps-on-phone": chatgptCodexBuildIphoneAppsOnPhoneTranslation,
