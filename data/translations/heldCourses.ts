@@ -19,6 +19,57 @@ export interface HeldCourseTranslation {
 }
 
 export const HELD_COURSES_TRANSLATIONS: Record<string, Record<Locale, Partial<HeldCourseTranslation>>> = {
+  "held-ai-tiam-network": {
+    en: {
+      title: "Applied AI & Intelligent Agents Course for Tiam Network Company",
+      categoryName: "Organizational Training - Tiam Network",
+      date: "January 2027 (Applied Practical Program)",
+      year: "2027",
+      location: "Tiam Network Training Center (On-Premise & Practical)",
+      city: "Tehran / On-Premise",
+      partner: "Tiam Network Company",
+      instructor: "Dr. Mehran Shirzad",
+      audience: "Technical, Administrative-Executive, Marketing & Sales Teams of Tiam Network",
+      shortDesc: "Applied practical course on AI, AI agents & multi-agents, open-source and professional models, and organizational process automation for technical, administrative, marketing and sales teams.",
+      fullDesc: "This applied practical course was held for technical, administrative-executive, marketing, and sales teams of Tiam Network Company with a focus on practical AI applications, design and implementation of intelligent agents and multi-agents, introduction to open-source and up-to-date professional models, and organizational process automation. Participants learned core and advanced AI concepts, autonomous agent architecture, how to combine open-source and commercial models, and automation strategies for administrative and business processes, and worked hands-on with practical tools.",
+      topics: [
+        "Core and practical AI concepts and large language models",
+        "Types of open-source and professional commercial models and how to combine them",
+        "Architecture and design of autonomous AI Agents",
+        "Design and implementation of multi-agents for organizations",
+        "Application of agents in technical, administrative, marketing and sales departments",
+        "Organizational process automation with AI",
+        "Hands-on training on practical AI tools and live testing in each module",
+      ],
+      achievements: [
+        "Empowering technical, administrative, marketing and sales teams of Tiam Network in leveraging AI",
+        "Designing and implementing specialized agents and multi-agents for organizational processes",
+        "Practical familiarity with open-source and up-to-date professional models and how to optimally choose between them",
+        "Automation of administrative and business processes and reducing time for repetitive tasks",
+        "Drawing an organizational smartification roadmap for Tiam Network departments",
+      ],
+      keyPoints: [
+        {
+          title: "Practical AI Applications",
+          desc: "Getting familiar with real-world AI applications in technical, administrative, marketing and sales departments and learning how to use them in the organization.",
+        },
+        {
+          title: "Agents & Multi-Agents",
+          desc: "Designing intelligent autonomous assistants (AI Agents) and multi-agent systems to automate and support commerce, sales and administrative processes.",
+        },
+        {
+          title: "Open-Source & Professional Models",
+          desc: "Introduction to open-source models and commercial API models, comparing pros and cons of each, and optimal methods for combining and using them in an organizational environment.",
+        },
+        {
+          title: "Process Automation",
+          desc: "Practical approaches to automating repetitive administrative and business processes, reducing human error, and increasing team productivity.",
+        },
+      ],
+    },
+    fa: {},
+    ar: {},
+  },
   "held-ai-asia-water-desalination": {
     en: {
       title: "20-Hour AI Workshop & Specialized Agent Design for Finance, Budgeting & Strategic Planning at Asia Water Desalination Co.",
