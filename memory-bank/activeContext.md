@@ -25,6 +25,14 @@
 - **GSC** (`sc-domain:diginoron.com`, account `google_search_console_sozin-utter`): 3x inspect one batched call -> NEUTRAL / "URL is unknown to Google" x3 + sitemap resubmitted OK.
 - **Next**: none outstanding; next routine picks fresh topic.
 
+## Current Focus (2026-12-31) - DONE: Tiam Network AI training course added to held courses
+- **Added**: `held-ai-tiam-network` course as first item in `data/heldCourses.ts` + EN translation in `data/translations/heldCourses.ts`
+- **Course**: Tiam Network company, practical AI course for technical/admin/marketing/sales teams covering AI fundamentals, agents & multi-agents, open-source/professional models, and process automation
+- **Image**: `/images/courses/tiyam.jpg` committed
+- **Files changed**: `data/heldCourses.ts`, `data/translations/heldCourses.ts`, `public/images/courses/tiyam.jpg`, `GUIDE.md`
+- **Validation**: `tsc --noEmit` 0 errors, `eslint` 0 errors, `next build` 372 pages OK
+- **Committed & pushed**: commit `7a2c402`
+
 ## Current Focus (2026-12-30) - IN PROGRESS: Contact form reliability fix
 - **Problem**: Contact forms (`/fa/contact`, enterprise forms) showed "success" even when email delivery failed (fire-and-forget `fetch()`, API always returned `success: true`, no `.env` → `RESEND_API_KEY` unset).
 - **Fix**: All three form paths now `await` responses, show real errors, validate email format, and API returns accurate `success` status.
